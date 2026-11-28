@@ -3,7 +3,7 @@
   "title": "Analyser techniquement un dépôt GitHub public",
   "status": "validated",
   "testedAt": "2026-10-27T12:30:54+00:00",
-  "lastPracticedAt": "2026-11-28T10:52:57+00:00",
+  "lastPracticedAt": "2026-11-28T18:34:57+00:00",
   "challenge": "Auditer plusieurs dépôts publics découverts, identifier leur langage dominant et calculer sa part réelle.",
   "method": "GET /repos/{owner}/{repo} et /languages via api.github.com; calcul local vérifié",
   "checksPassed": true,
@@ -7418,6 +7418,35 @@
       "archived": false,
       "starsAtTest": 0,
       "pushedAt": "2026-11-09T14:27:23Z"
+    },
+    {
+      "repository": "jasonduncan/jev-browser",
+      "url": "https://github.com/jasonduncan/jev-browser",
+      "defaultBranch": "main",
+      "primaryLanguage": "JavaScript",
+      "primaryLanguageSharePercent": 100.0,
+      "languageBytes": {
+        "JavaScript": 43075
+      },
+      "totalLanguageBytes": 43075,
+      "archived": false,
+      "starsAtTest": 2,
+      "pushedAt": "2026-09-17T04:36:59Z"
+    },
+    {
+      "repository": "jasonlbonds-AAI/browser-agent",
+      "url": "https://github.com/jasonlbonds-AAI/browser-agent",
+      "defaultBranch": "main",
+      "primaryLanguage": "JavaScript",
+      "primaryLanguageSharePercent": 96.66,
+      "languageBytes": {
+        "JavaScript": 22710,
+        "HTML": 785
+      },
+      "totalLanguageBytes": 23495,
+      "archived": false,
+      "starsAtTest": 0,
+      "pushedAt": "2026-02-19T18:24:55Z"
     }
   ],
   "scope": "Lecture et analyse de métadonnées GitHub, sans exécuter de code tiers."
