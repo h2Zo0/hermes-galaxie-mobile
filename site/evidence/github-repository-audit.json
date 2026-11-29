@@ -3,7 +3,7 @@
   "title": "Analyser techniquement un dépôt GitHub public",
   "status": "validated",
   "testedAt": "2026-10-27T12:30:54+00:00",
-  "lastPracticedAt": "2026-11-29T07:03:50+00:00",
+  "lastPracticedAt": "2026-11-29T16:12:25+00:00",
   "challenge": "Auditer plusieurs dépôts publics découverts, identifier leur langage dominant et calculer sa part réelle.",
   "method": "GET /repos/{owner}/{repo} et /languages via api.github.com; calcul local vérifié",
   "checksPassed": true,
@@ -7518,6 +7518,43 @@
       "archived": false,
       "starsAtTest": 0,
       "pushedAt": "2025-11-24T17:17:34Z"
+    },
+    {
+      "repository": "jaybeyond/Sayknow_CLI",
+      "url": "https://github.com/jaybeyond/Sayknow_CLI",
+      "defaultBranch": "main",
+      "primaryLanguage": "TypeScript",
+      "primaryLanguageSharePercent": 90.66,
+      "languageBytes": {
+        "TypeScript": 47766967,
+        "Rust": 2936929,
+        "Python": 1631303,
+        "Shell": 141573,
+        "JavaScript": 128513,
+        "CSS": 45821,
+        "PowerShell": 14601,
+        "Dockerfile": 13908,
+        "HTML": 8205
+      },
+      "totalLanguageBytes": 52687820,
+      "archived": false,
+      "starsAtTest": 5,
+      "pushedAt": "2026-11-29T15:29:35Z"
+    },
+    {
+      "repository": "jaydenqiu51/AutoAgent-VersionCode",
+      "url": "https://github.com/jaydenqiu51/AutoAgent-VersionCode",
+      "defaultBranch": "main",
+      "primaryLanguage": "Python",
+      "primaryLanguageSharePercent": 99.17,
+      "languageBytes": {
+        "Python": 254066,
+        "Batchfile": 2118
+      },
+      "totalLanguageBytes": 256184,
+      "archived": false,
+      "starsAtTest": 1,
+      "pushedAt": "2026-11-29T15:02:08Z"
     }
   ],
   "scope": "Lecture et analyse de métadonnées GitHub, sans exécuter de code tiers."
