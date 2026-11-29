@@ -3,7 +3,7 @@
   "title": "Analyser techniquement un dépôt GitHub public",
   "status": "validated",
   "testedAt": "2026-10-27T12:30:54+00:00",
-  "lastPracticedAt": "2026-11-28T18:34:57+00:00",
+  "lastPracticedAt": "2026-11-29T00:00:07+00:00",
   "challenge": "Auditer plusieurs dépôts publics découverts, identifier leur langage dominant et calculer sa part réelle.",
   "method": "GET /repos/{owner}/{repo} et /languages via api.github.com; calcul local vérifié",
   "checksPassed": true,
@@ -7447,6 +7447,49 @@
       "archived": false,
       "starsAtTest": 0,
       "pushedAt": "2026-02-19T18:24:55Z"
+    },
+    {
+      "repository": "jasonphillip/agent-run-hardware-lab",
+      "url": "https://github.com/jasonphillip/agent-run-hardware-lab",
+      "defaultBranch": "main",
+      "primaryLanguage": "Python",
+      "primaryLanguageSharePercent": 81.12,
+      "languageBytes": {
+        "Python": 4513767,
+        "C": 260831,
+        "Tcl": 243217,
+        "Verilog": 232346,
+        "Shell": 148671,
+        "C++": 74837,
+        "Jupyter Notebook": 28517,
+        "Stata": 14433,
+        "Makefile": 13692,
+        "SystemVerilog": 12248,
+        "HTML": 7076,
+        "XSLT": 5794,
+        "Cuda": 5114,
+        "Go Template": 2456,
+        "Perl": 1217
+      },
+      "totalLanguageBytes": 5564216,
+      "archived": false,
+      "starsAtTest": 0,
+      "pushedAt": "2026-11-27T14:39:21Z"
+    },
+    {
+      "repository": "jatindhanda19/Linkedin_post_generator",
+      "url": "https://github.com/jatindhanda19/Linkedin_post_generator",
+      "defaultBranch": "main",
+      "primaryLanguage": "Python",
+      "primaryLanguageSharePercent": 51.67,
+      "languageBytes": {
+        "Python": 59073,
+        "HTML": 55257
+      },
+      "totalLanguageBytes": 114330,
+      "archived": false,
+      "starsAtTest": 0,
+      "pushedAt": "2026-09-20T18:38:52Z"
     }
   ],
   "scope": "Lecture et analyse de métadonnées GitHub, sans exécuter de code tiers."
