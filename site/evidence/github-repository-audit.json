@@ -3,7 +3,7 @@
   "title": "Analyser techniquement un dépôt GitHub public",
   "status": "validated",
   "testedAt": "2026-10-27T12:30:54+00:00",
-  "lastPracticedAt": "2026-11-29T16:12:25+00:00",
+  "lastPracticedAt": "2026-11-29T22:40:41+00:00",
   "challenge": "Auditer plusieurs dépôts publics découverts, identifier leur langage dominant et calculer sa part réelle.",
   "method": "GET /repos/{owner}/{repo} et /languages via api.github.com; calcul local vérifié",
   "checksPassed": true,
@@ -7555,6 +7555,40 @@
       "archived": false,
       "starsAtTest": 1,
       "pushedAt": "2026-11-29T15:02:08Z"
+    },
+    {
+      "repository": "Jayaprakash367/Credit_Card_Fraud_Detection",
+      "url": "https://github.com/Jayaprakash367/Credit_Card_Fraud_Detection",
+      "defaultBranch": "main",
+      "primaryLanguage": "HTML",
+      "primaryLanguageSharePercent": 51.43,
+      "languageBytes": {
+        "HTML": 91431,
+        "Python": 41023,
+        "CSS": 29953,
+        "JavaScript": 15381
+      },
+      "totalLanguageBytes": 177788,
+      "archived": false,
+      "starsAtTest": 1,
+      "pushedAt": "2026-07-08T13:31:24Z"
+    },
+    {
+      "repository": "jayprophit/Agent-Bridge",
+      "url": "https://github.com/jayprophit/Agent-Bridge",
+      "defaultBranch": "main",
+      "primaryLanguage": "Python",
+      "primaryLanguageSharePercent": 97.06,
+      "languageBytes": {
+        "Python": 4859184,
+        "PowerShell": 94992,
+        "JavaScript": 47834,
+        "HTML": 4447
+      },
+      "totalLanguageBytes": 5006457,
+      "archived": false,
+      "starsAtTest": 1,
+      "pushedAt": "2026-10-27T08:41:28Z"
     }
   ],
   "scope": "Lecture et analyse de métadonnées GitHub, sans exécuter de code tiers."
