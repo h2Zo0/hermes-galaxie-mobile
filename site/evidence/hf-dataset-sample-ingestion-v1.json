@@ -3,7 +3,7 @@
   "title": "Lire et contrôler des échantillons de datasets publics",
   "status": "validated",
   "testedAt": "2026-10-27T13:09:46+00:00",
-  "lastPracticedAt": "2026-11-27T20:03:32+00:00",
+  "lastPracticedAt": "2026-11-30T03:43:14+00:00",
   "method": "Datasets Server splits + rows; exercice réel de normalisation JSON",
   "challenge": "Lire effectivement 2 datasets, contrôler leurs schémas, calculer une empreinte sans conserver leurs données",
   "checksPassed": true,
@@ -8109,6 +8109,24 @@
       "rowCount": 3,
       "sampleSha256": "13a77bf242cd9795bfdad5c027506e00ad8db7895be035b804d874c1630ba670",
       "observedAt": "2026-11-27T20:03:32+00:00",
+      "approvedFor": "read-only-dataset-sampling",
+      "limitations": "Lecture API d'échantillons, contrôles de schéma en environnement isolé; ni entraînement de modèle ni réutilisation commerciale garantie"
+    },
+    {
+      "id": "Flex1-tech/fon-french-parallel-corpus",
+      "source": "https://huggingface.co/datasets/Flex1-tech/fon-french-parallel-corpus",
+      "config": "default",
+      "split": "train",
+      "columns": [
+        "fon",
+        "fr",
+        "pair_id",
+        "source_file",
+        "source_id"
+      ],
+      "rowCount": 3,
+      "sampleSha256": "a9079d73f76dfda8cac3d16ff5b834960f07cc71367394c7324cd4676564b4ad",
+      "observedAt": "2026-11-30T03:43:14+00:00",
       "approvedFor": "read-only-dataset-sampling",
       "limitations": "Lecture API d'échantillons, contrôles de schéma en environnement isolé; ni entraînement de modèle ni réutilisation commerciale garantie"
     }
