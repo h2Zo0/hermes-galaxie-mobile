@@ -3,7 +3,7 @@
   "title": "Analyser techniquement un dépôt GitHub public",
   "status": "validated",
   "testedAt": "2026-10-27T12:30:54+00:00",
-  "lastPracticedAt": "2026-11-30T03:43:02+00:00",
+  "lastPracticedAt": "2026-11-30T14:31:07+00:00",
   "challenge": "Auditer plusieurs dépôts publics découverts, identifier leur langage dominant et calculer sa part réelle.",
   "method": "GET /repos/{owner}/{repo} et /languages via api.github.com; calcul local vérifié",
   "checksPassed": true,
@@ -7623,6 +7623,36 @@
       "archived": false,
       "starsAtTest": 0,
       "pushedAt": "2026-11-27T16:11:53Z"
+    },
+    {
+      "repository": "jas88/MCPsharp",
+      "url": "https://github.com/jas88/MCPsharp",
+      "defaultBranch": "main",
+      "primaryLanguage": "C#",
+      "primaryLanguageSharePercent": 99.37,
+      "languageBytes": {
+        "C#": 4603154,
+        "Python": 28532,
+        "Shell": 717
+      },
+      "totalLanguageBytes": 4632403,
+      "archived": false,
+      "starsAtTest": 0,
+      "pushedAt": "2026-11-30T01:52:58Z"
+    },
+    {
+      "repository": "jaswanth8657/AI_Test_Case_Generator_Agent",
+      "url": "https://github.com/jaswanth8657/AI_Test_Case_Generator_Agent",
+      "defaultBranch": "main",
+      "primaryLanguage": "Python",
+      "primaryLanguageSharePercent": 100.0,
+      "languageBytes": {
+        "Python": 57162
+      },
+      "totalLanguageBytes": 57162,
+      "archived": false,
+      "starsAtTest": 0,
+      "pushedAt": "2026-11-28T17:03:12Z"
     }
   ],
   "scope": "Lecture et analyse de métadonnées GitHub, sans exécuter de code tiers."
