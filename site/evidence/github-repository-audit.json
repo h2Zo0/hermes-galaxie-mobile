@@ -3,7 +3,7 @@
   "title": "Analyser techniquement un dépôt GitHub public",
   "status": "validated",
   "testedAt": "2026-10-27T12:30:54+00:00",
-  "lastPracticedAt": "2026-12-01T04:56:45+00:00",
+  "lastPracticedAt": "2026-12-01T23:34:57+00:00",
   "challenge": "Auditer plusieurs dépôts publics découverts, identifier leur langage dominant et calculer sa part réelle.",
   "method": "GET /repos/{owner}/{repo} et /languages via api.github.com; calcul local vérifié",
   "checksPassed": true,
@@ -7685,6 +7685,52 @@
       "archived": false,
       "starsAtTest": 0,
       "pushedAt": "2026-10-27T17:48:50Z"
+    },
+    {
+      "repository": "JaxxAttax/n8n",
+      "url": "https://github.com/JaxxAttax/n8n",
+      "defaultBranch": "master",
+      "primaryLanguage": "TypeScript",
+      "primaryLanguageSharePercent": 92.2,
+      "languageBytes": {
+        "TypeScript": 139281407,
+        "Vue": 9639886,
+        "JavaScript": 1096516,
+        "SCSS": 361737,
+        "Python": 333126,
+        "Handlebars": 154316,
+        "Shell": 72669,
+        "HTML": 52188,
+        "Dockerfile": 26730,
+        "MDX": 18845,
+        "HCL": 10356,
+        "CSS": 5917,
+        "Mermaid": 2535,
+        "Just": 1672,
+        "Open Policy Agent": 450,
+        "Rich Text Format": 267,
+        "Batchfile": 71
+      },
+      "totalLanguageBytes": 151058688,
+      "archived": false,
+      "starsAtTest": 0,
+      "pushedAt": "2026-10-13T20:04:00Z"
+    },
+    {
+      "repository": "Jay-Sonawane2712000/wealth-management-analytics-qa",
+      "url": "https://github.com/Jay-Sonawane2712000/wealth-management-analytics-qa",
+      "defaultBranch": "main",
+      "primaryLanguage": "Python",
+      "primaryLanguageSharePercent": 96.16,
+      "languageBytes": {
+        "Python": 238844,
+        "R": 9010,
+        "Jupyter Notebook": 537
+      },
+      "totalLanguageBytes": 248391,
+      "archived": false,
+      "starsAtTest": 0,
+      "pushedAt": "2026-10-08T05:33:18Z"
     }
   ],
   "scope": "Lecture et analyse de métadonnées GitHub, sans exécuter de code tiers."

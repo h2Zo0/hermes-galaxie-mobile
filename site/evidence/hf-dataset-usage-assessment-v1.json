@@ -3,7 +3,7 @@
   "title": "Qualifier licence et format de jeux de données IA",
   "status": "validated",
   "testedAt": "2026-10-27T13:09:45+00:00",
-  "lastPracticedAt": "2026-11-27T20:03:29+00:00",
+  "lastPracticedAt": "2026-12-01T23:35:02+00:00",
   "challenge": "Qualifier 2 jeux de données distincts, leur licence déclarée et au moins un format de fichier réellement inventorié.",
   "method": "API Hugging Face datasets, cardData/tags et siblings; aucune donnée confidentielle téléchargée",
   "scope": "Inventaire de formats et droits déclarés, pas audit juridique ni contrôle du contenu.",
@@ -2353,6 +2353,30 @@
         "jsonl"
       ],
       "listedFiles": 10,
+      "access": "public"
+    },
+    {
+      "id": "open-thoughts/OpenThoughts-Agent-v1-SFT",
+      "source": "https://huggingface.co/datasets/open-thoughts/OpenThoughts-Agent-v1-SFT",
+      "observedAt": "2026-12-01T23:35:02+00:00",
+      "declaredLicense": "apache-2.0",
+      "formats": [
+        "parquet"
+      ],
+      "listedFiles": 4,
+      "access": "public"
+    },
+    {
+      "id": "OpenLLM-France/Claire-Dialogue-French-CC-BY-SA",
+      "source": "https://huggingface.co/datasets/OpenLLM-France/Claire-Dialogue-French-CC-BY-SA",
+      "observedAt": "2026-12-01T23:35:02+00:00",
+      "declaredLicense": "cc-by-sa-4.0",
+      "formats": [
+        "csv",
+        "json",
+        "txt"
+      ],
+      "listedFiles": 26,
       "access": "public"
     }
   ]
