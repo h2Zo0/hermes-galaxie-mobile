@@ -3,7 +3,7 @@
   "title": "Classer des modèles IA par tâche et licence déclarée",
   "status": "validated",
   "testedAt": "2026-10-27T13:09:45+00:00",
-  "lastPracticedAt": "2026-12-01T23:35:02+00:00",
+  "lastPracticedAt": "2026-12-02T18:30:46+00:00",
   "challenge": "Classer 2 modèles différents à partir de leur fiche API, avec tâche et licence déclarée vérifiées.",
   "method": "API Hugging Face models, pipeline_tag et cardData/tags; aucun chargement de poids ni inférence",
   "scope": "Qualification des métadonnées de modèles, pas exécution ni comparaison de performances.",
@@ -2915,6 +2915,24 @@
       "declaredLicense": "apache-2.0",
       "access": "public",
       "modelFiles": 8
+    },
+    {
+      "id": "theabbie/needle-pi-coding-agent",
+      "source": "https://huggingface.co/theabbie/needle-pi-coding-agent",
+      "observedAt": "2026-12-02T18:30:46+00:00",
+      "task": "text-generation",
+      "declaredLicense": "mit",
+      "access": "public",
+      "modelFiles": 14
+    },
+    {
+      "id": "thelarryproject/larry-speech-encoder",
+      "source": "https://huggingface.co/thelarryproject/larry-speech-encoder",
+      "observedAt": "2026-12-02T18:30:46+00:00",
+      "task": "automatic-speech-recognition",
+      "declaredLicense": "cc-by-4.0",
+      "access": "public",
+      "modelFiles": 9
     }
   ]
 }
