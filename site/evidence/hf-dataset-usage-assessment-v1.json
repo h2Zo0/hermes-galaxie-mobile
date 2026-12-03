@@ -3,7 +3,7 @@
   "title": "Qualifier licence et format de jeux de données IA",
   "status": "validated",
   "testedAt": "2026-10-27T13:09:45+00:00",
-  "lastPracticedAt": "2026-12-02T18:30:46+00:00",
+  "lastPracticedAt": "2026-12-03T19:53:10+00:00",
   "challenge": "Qualifier 2 jeux de données distincts, leur licence déclarée et au moins un format de fichier réellement inventorié.",
   "method": "API Hugging Face datasets, cardData/tags et siblings; aucune donnée confidentielle téléchargée",
   "scope": "Inventaire de formats et droits déclarés, pas audit juridique ni contrôle du contenu.",
@@ -2386,6 +2386,17 @@
       "declaredLicense": "gpl",
       "formats": [
         "parquet"
+      ],
+      "listedFiles": 6,
+      "access": "public"
+    },
+    {
+      "id": "pyromind/agentic-tool-call-dataset-12k",
+      "source": "https://huggingface.co/datasets/pyromind/agentic-tool-call-dataset-12k",
+      "observedAt": "2026-12-03T19:53:10+00:00",
+      "declaredLicense": "apache-2.0",
+      "formats": [
+        "jsonl"
       ],
       "listedFiles": 6,
       "access": "public"
