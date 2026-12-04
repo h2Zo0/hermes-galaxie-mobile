@@ -3,7 +3,7 @@
   "title": "Analyser techniquement un dépôt GitHub public",
   "status": "validated",
   "testedAt": "2026-10-27T12:30:54+00:00",
-  "lastPracticedAt": "2026-12-04T10:02:08+00:00",
+  "lastPracticedAt": "2026-12-04T18:56:12+00:00",
   "challenge": "Auditer plusieurs dépôts publics découverts, identifier leur langage dominant et calculer sa part réelle.",
   "method": "GET /repos/{owner}/{repo} et /languages via api.github.com; calcul local vérifié",
   "checksPassed": true,
@@ -7803,6 +7803,38 @@
       "archived": false,
       "starsAtTest": 0,
       "pushedAt": "2026-11-28T18:03:02Z"
+    },
+    {
+      "repository": "jack1590/RokuMCP",
+      "url": "https://github.com/jack1590/RokuMCP",
+      "defaultBranch": "master",
+      "primaryLanguage": "TypeScript",
+      "primaryLanguageSharePercent": 97.46,
+      "languageBytes": {
+        "TypeScript": 437693,
+        "JavaScript": 6886,
+        "Shell": 3692,
+        "Brightscript": 812
+      },
+      "totalLanguageBytes": 449083,
+      "archived": false,
+      "starsAtTest": 6,
+      "pushedAt": "2026-12-04T18:26:38Z"
+    },
+    {
+      "repository": "jadhavaakash41074-dev/PaperMind-AI-Multimodal-RAG-System",
+      "url": "https://github.com/jadhavaakash41074-dev/PaperMind-AI-Multimodal-RAG-System",
+      "defaultBranch": "main",
+      "primaryLanguage": "Jupyter Notebook",
+      "primaryLanguageSharePercent": 80.52,
+      "languageBytes": {
+        "Jupyter Notebook": 53325,
+        "Python": 12897
+      },
+      "totalLanguageBytes": 66222,
+      "archived": false,
+      "starsAtTest": 0,
+      "pushedAt": "2026-11-27T08:35:00Z"
     }
   ],
   "scope": "Lecture et analyse de métadonnées GitHub, sans exécuter de code tiers."

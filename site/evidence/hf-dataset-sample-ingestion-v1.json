@@ -3,7 +3,7 @@
   "title": "Lire et contrôler des échantillons de datasets publics",
   "status": "validated",
   "testedAt": "2026-10-27T13:09:46+00:00",
-  "lastPracticedAt": "2026-12-04T10:02:19+00:00",
+  "lastPracticedAt": "2026-12-04T18:56:18+00:00",
   "method": "Datasets Server splits + rows; exercice réel de normalisation JSON",
   "challenge": "Lire effectivement 2 datasets, contrôler leurs schémas, calculer une empreinte sans conserver leurs données",
   "checksPassed": true,
@@ -8197,6 +8197,21 @@
       "rowCount": 3,
       "sampleSha256": "c389e7d6c1ebc36527c94053be35fb77b832a3d39d32d020032908de4470e7e6",
       "observedAt": "2026-12-04T10:02:19+00:00",
+      "approvedFor": "read-only-dataset-sampling",
+      "limitations": "Lecture API d'échantillons, contrôles de schéma en environnement isolé; ni entraînement de modèle ni réutilisation commerciale garantie"
+    },
+    {
+      "id": "HorcruxNo13/toolwear_segmentsai_tools_unprocessed_test",
+      "source": "https://huggingface.co/datasets/HorcruxNo13/toolwear_segmentsai_tools_unprocessed_test",
+      "config": "default",
+      "split": "train",
+      "columns": [
+        "label",
+        "pixel_values"
+      ],
+      "rowCount": 3,
+      "sampleSha256": "14c8c4a7eec12cbf4cd8a4a9a38411cbcb9ac57a24412f8051ca3e9276db3544",
+      "observedAt": "2026-12-04T18:56:18+00:00",
       "approvedFor": "read-only-dataset-sampling",
       "limitations": "Lecture API d'échantillons, contrôles de schéma en environnement isolé; ni entraînement de modèle ni réutilisation commerciale garantie"
     }
