@@ -3,7 +3,7 @@
   "title": "Analyser techniquement un dépôt GitHub public",
   "status": "validated",
   "testedAt": "2026-10-27T12:30:54+00:00",
-  "lastPracticedAt": "2026-12-03T19:53:01+00:00",
+  "lastPracticedAt": "2026-12-04T10:02:08+00:00",
   "challenge": "Auditer plusieurs dépôts publics découverts, identifier leur langage dominant et calculer sa part réelle.",
   "method": "GET /repos/{owner}/{repo} et /languages via api.github.com; calcul local vérifié",
   "checksPassed": true,
@@ -7788,6 +7788,21 @@
       "archived": false,
       "starsAtTest": 0,
       "pushedAt": "2026-11-05T04:34:41Z"
+    },
+    {
+      "repository": "jaideep27-dev/semantic-search-engine",
+      "url": "https://github.com/jaideep27-dev/semantic-search-engine",
+      "defaultBranch": "master",
+      "primaryLanguage": "Python",
+      "primaryLanguageSharePercent": 93.64,
+      "languageBytes": {
+        "Python": 13901,
+        "Dockerfile": 944
+      },
+      "totalLanguageBytes": 14845,
+      "archived": false,
+      "starsAtTest": 0,
+      "pushedAt": "2026-11-28T18:03:02Z"
     }
   ],
   "scope": "Lecture et analyse de métadonnées GitHub, sans exécuter de code tiers."

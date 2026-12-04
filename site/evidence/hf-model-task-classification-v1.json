@@ -3,7 +3,7 @@
   "title": "Classer des modèles IA par tâche et licence déclarée",
   "status": "validated",
   "testedAt": "2026-10-27T13:09:45+00:00",
-  "lastPracticedAt": "2026-12-03T19:53:10+00:00",
+  "lastPracticedAt": "2026-12-04T10:02:16+00:00",
   "challenge": "Classer 2 modèles différents à partir de leur fiche API, avec tâche et licence déclarée vérifiées.",
   "method": "API Hugging Face models, pipeline_tag et cardData/tags; aucun chargement de poids ni inférence",
   "scope": "Qualification des métadonnées de modèles, pas exécution ni comparaison de performances.",
@@ -2951,6 +2951,24 @@
       "declaredLicense": "mit",
       "access": "public",
       "modelFiles": 10
+    },
+    {
+      "id": "sysrobson/Sagui-4B-Vision-Thinking-Code-GGUF",
+      "source": "https://huggingface.co/sysrobson/Sagui-4B-Vision-Thinking-Code-GGUF",
+      "observedAt": "2026-12-04T10:02:16+00:00",
+      "task": "image-text-to-text",
+      "declaredLicense": "apache-2.0",
+      "access": "public",
+      "modelFiles": 33
+    },
+    {
+      "id": "Teluv/Power-point-agent-2b",
+      "source": "https://huggingface.co/Teluv/Power-point-agent-2b",
+      "observedAt": "2026-12-04T10:02:16+00:00",
+      "task": "text-generation",
+      "declaredLicense": "apache-2.0",
+      "access": "public",
+      "modelFiles": 14
     }
   ]
 }

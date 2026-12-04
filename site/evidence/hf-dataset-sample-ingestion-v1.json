@@ -3,7 +3,7 @@
   "title": "Lire et contrôler des échantillons de datasets publics",
   "status": "validated",
   "testedAt": "2026-10-27T13:09:46+00:00",
-  "lastPracticedAt": "2026-12-03T19:53:14+00:00",
+  "lastPracticedAt": "2026-12-04T10:02:19+00:00",
   "method": "Datasets Server splits + rows; exercice réel de normalisation JSON",
   "challenge": "Lire effectivement 2 datasets, contrôler leurs schémas, calculer une empreinte sans conserver leurs données",
   "checksPassed": true,
@@ -8158,6 +8158,45 @@
       "rowCount": 3,
       "sampleSha256": "50be005710772711e1d0cfc091e1c39e1830bc946ea64d2799d76dd63fc8047c",
       "observedAt": "2026-12-03T19:53:14+00:00",
+      "approvedFor": "read-only-dataset-sampling",
+      "limitations": "Lecture API d'échantillons, contrôles de schéma en environnement isolé; ni entraînement de modèle ni réutilisation commerciale garantie"
+    },
+    {
+      "id": "jamescalam/agent-conversations-retrieval-tool",
+      "source": "https://huggingface.co/datasets/jamescalam/agent-conversations-retrieval-tool",
+      "config": "default",
+      "split": "train",
+      "columns": [
+        "messages"
+      ],
+      "rowCount": 3,
+      "sampleSha256": "d65f6c3e1656810270f16b669662ca9bdd2c1e4e89e5badc09c2501ede448851",
+      "observedAt": "2026-12-04T10:02:19+00:00",
+      "approvedFor": "read-only-dataset-sampling",
+      "limitations": "Lecture API d'échantillons, contrôles de schéma en environnement isolé; ni entraînement de modèle ni réutilisation commerciale garantie"
+    },
+    {
+      "id": "jasonzhuyansen/agent-skills-security-grades",
+      "source": "https://huggingface.co/datasets/jasonzhuyansen/agent-skills-security-grades",
+      "config": "default",
+      "split": "train",
+      "columns": [
+        "category",
+        "created_at",
+        "forks",
+        "language",
+        "last_commit_at",
+        "license",
+        "quality_score",
+        "repo_full_name",
+        "score",
+        "security_flags",
+        "security_grade",
+        "stars"
+      ],
+      "rowCount": 3,
+      "sampleSha256": "c389e7d6c1ebc36527c94053be35fb77b832a3d39d32d020032908de4470e7e6",
+      "observedAt": "2026-12-04T10:02:19+00:00",
       "approvedFor": "read-only-dataset-sampling",
       "limitations": "Lecture API d'échantillons, contrôles de schéma en environnement isolé; ni entraînement de modèle ni réutilisation commerciale garantie"
     }
