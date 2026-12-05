@@ -3,7 +3,7 @@
   "title": "Analyser techniquement un dépôt GitHub public",
   "status": "validated",
   "testedAt": "2026-10-27T12:30:54+00:00",
-  "lastPracticedAt": "2026-12-04T18:56:12+00:00",
+  "lastPracticedAt": "2026-12-05T01:37:47+00:00",
   "challenge": "Auditer plusieurs dépôts publics découverts, identifier leur langage dominant et calculer sa part réelle.",
   "method": "GET /repos/{owner}/{repo} et /languages via api.github.com; calcul local vérifié",
   "checksPassed": true,
@@ -7835,6 +7835,21 @@
       "archived": false,
       "starsAtTest": 0,
       "pushedAt": "2026-11-27T08:35:00Z"
+    },
+    {
+      "repository": "jahirulofficial0/automation-blueprint-builder",
+      "url": "https://github.com/jahirulofficial0/automation-blueprint-builder",
+      "defaultBranch": "main",
+      "primaryLanguage": "TypeScript",
+      "primaryLanguageSharePercent": 85.53,
+      "languageBytes": {
+        "TypeScript": 8032,
+        "JavaScript": 1359
+      },
+      "totalLanguageBytes": 9391,
+      "archived": false,
+      "starsAtTest": 1,
+      "pushedAt": "2026-11-25T13:19:06Z"
     }
   ],
   "scope": "Lecture et analyse de métadonnées GitHub, sans exécuter de code tiers."

@@ -3,7 +3,7 @@
   "title": "Classer des modèles IA par tâche et licence déclarée",
   "status": "validated",
   "testedAt": "2026-10-27T13:09:45+00:00",
-  "lastPracticedAt": "2026-12-04T18:56:14+00:00",
+  "lastPracticedAt": "2026-12-05T01:37:53+00:00",
   "challenge": "Classer 2 modèles différents à partir de leur fiche API, avec tâche et licence déclarée vérifiées.",
   "method": "API Hugging Face models, pipeline_tag et cardData/tags; aucun chargement de poids ni inférence",
   "scope": "Qualification des métadonnées de modèles, pas exécution ni comparaison de performances.",
@@ -2987,6 +2987,24 @@
       "declaredLicense": "cc-by-nc-sa-4.0",
       "access": "public",
       "modelFiles": 10
+    },
+    {
+      "id": "suhas9545/Qwen2.5-3B-SWE-Agent-QLoRA",
+      "source": "https://huggingface.co/suhas9545/Qwen2.5-3B-SWE-Agent-QLoRA",
+      "observedAt": "2026-12-05T01:37:53+00:00",
+      "task": "text-generation",
+      "declaredLicense": "apache-2.0",
+      "access": "public",
+      "modelFiles": 11
+    },
+    {
+      "id": "syntriq/lupe-german-reranker-small",
+      "source": "https://huggingface.co/syntriq/lupe-german-reranker-small",
+      "observedAt": "2026-12-05T01:37:53+00:00",
+      "task": "text-ranking",
+      "declaredLicense": "apache-2.0",
+      "access": "public",
+      "modelFiles": 11
     }
   ]
 }
