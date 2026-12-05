@@ -3,7 +3,7 @@
   "title": "Lire et contrôler des échantillons de datasets publics",
   "status": "validated",
   "testedAt": "2026-10-27T13:09:46+00:00",
-  "lastPracticedAt": "2026-12-05T01:38:00+00:00",
+  "lastPracticedAt": "2026-12-05T09:46:53+00:00",
   "method": "Datasets Server splits + rows; exercice réel de normalisation JSON",
   "challenge": "Lire effectivement 2 datasets, contrôler leurs schémas, calculer une empreinte sans conserver leurs données",
   "checksPassed": true,
@@ -8261,6 +8261,21 @@
       "rowCount": 3,
       "sampleSha256": "8270981dc4524f38f5bb4ac77b28d68623417af6822323e1e718b8acafe78ce9",
       "observedAt": "2026-12-05T01:38:00+00:00",
+      "approvedFor": "read-only-dataset-sampling",
+      "limitations": "Lecture API d'échantillons, contrôles de schéma en environnement isolé; ni entraînement de modèle ni réutilisation commerciale garantie"
+    },
+    {
+      "id": "CATIE-AQ/french_book_reviews_fr_prompt_sentiment_analysis",
+      "source": "https://huggingface.co/datasets/CATIE-AQ/french_book_reviews_fr_prompt_sentiment_analysis",
+      "config": "default",
+      "split": "train",
+      "columns": [
+        "inputs",
+        "targets"
+      ],
+      "rowCount": 3,
+      "sampleSha256": "2e135ac8e726787465fe3ed5c2bd232b231e1b3281f9e52c3d3bfb933df4780c",
+      "observedAt": "2026-12-05T09:46:53+00:00",
       "approvedFor": "read-only-dataset-sampling",
       "limitations": "Lecture API d'échantillons, contrôles de schéma en environnement isolé; ni entraînement de modèle ni réutilisation commerciale garantie"
     }
