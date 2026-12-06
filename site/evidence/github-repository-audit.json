@@ -3,7 +3,7 @@
   "title": "Analyser techniquement un dépôt GitHub public",
   "status": "validated",
   "testedAt": "2026-10-27T12:30:54+00:00",
-  "lastPracticedAt": "2026-12-06T00:27:11+00:00",
+  "lastPracticedAt": "2026-12-06T16:57:25+00:00",
   "challenge": "Auditer plusieurs dépôts publics découverts, identifier leur langage dominant et calculer sa part réelle.",
   "method": "GET /repos/{owner}/{repo} et /languages via api.github.com; calcul local vérifié",
   "checksPassed": true,
@@ -7903,6 +7903,20 @@
       "archived": false,
       "starsAtTest": 0,
       "pushedAt": "2026-12-05T15:55:11Z"
+    },
+    {
+      "repository": "JawadSher/RAG",
+      "url": "https://github.com/JawadSher/RAG",
+      "defaultBranch": "main",
+      "primaryLanguage": "Python",
+      "primaryLanguageSharePercent": 100.0,
+      "languageBytes": {
+        "Python": 13785
+      },
+      "totalLanguageBytes": 13785,
+      "archived": false,
+      "starsAtTest": 0,
+      "pushedAt": "2026-12-06T10:04:36Z"
     }
   ],
   "scope": "Lecture et analyse de métadonnées GitHub, sans exécuter de code tiers."
