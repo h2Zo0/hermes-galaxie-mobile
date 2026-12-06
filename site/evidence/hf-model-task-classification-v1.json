@@ -3,7 +3,7 @@
   "title": "Classer des modèles IA par tâche et licence déclarée",
   "status": "validated",
   "testedAt": "2026-10-27T13:09:45+00:00",
-  "lastPracticedAt": "2026-12-06T00:27:20+00:00",
+  "lastPracticedAt": "2026-12-06T08:00:02+00:00",
   "challenge": "Classer 2 modèles différents à partir de leur fiche API, avec tâche et licence déclarée vérifiées.",
   "method": "API Hugging Face models, pipeline_tag et cardData/tags; aucun chargement de poids ni inférence",
   "scope": "Qualification des métadonnées de modèles, pas exécution ni comparaison de performances.",
@@ -3059,6 +3059,24 @@
       "declaredLicense": "apache-2.0",
       "access": "public",
       "modelFiles": 15
+    },
+    {
+      "id": "sarulab-speech/DialogueSidon2",
+      "source": "https://huggingface.co/sarulab-speech/DialogueSidon2",
+      "observedAt": "2026-12-06T08:00:02+00:00",
+      "task": "audio-to-audio",
+      "declaredLicense": "cc-by-nc-4.0",
+      "access": "public",
+      "modelFiles": 10
+    },
+    {
+      "id": "sarulab-speech/UTMOST",
+      "source": "https://huggingface.co/sarulab-speech/UTMOST",
+      "observedAt": "2026-12-06T08:00:02+00:00",
+      "task": "audio-classification",
+      "declaredLicense": "cc-by-nc-4.0",
+      "access": "public",
+      "modelFiles": 6
     }
   ]
 }

@@ -3,7 +3,7 @@
   "title": "Lire et contrôler des échantillons de datasets publics",
   "status": "validated",
   "testedAt": "2026-10-27T13:09:46+00:00",
-  "lastPracticedAt": "2026-12-06T00:27:24+00:00",
+  "lastPracticedAt": "2026-12-06T08:00:05+00:00",
   "method": "Datasets Server splits + rows; exercice réel de normalisation JSON",
   "challenge": "Lire effectivement 2 datasets, contrôler leurs schémas, calculer une empreinte sans conserver leurs données",
   "checksPassed": true,
@@ -8322,6 +8322,28 @@
       "rowCount": 3,
       "sampleSha256": "2ec133004eccc771c7040b8b781c0b6de1470e6dc3ab53be2c7e5f05b8ba9389",
       "observedAt": "2026-12-06T00:27:24+00:00",
+      "approvedFor": "read-only-dataset-sampling",
+      "limitations": "Lecture API d'échantillons, contrôles de schéma en environnement isolé; ni entraînement de modèle ni réutilisation commerciale garantie"
+    },
+    {
+      "id": "freds0/cml_tts_dataset_french",
+      "source": "https://huggingface.co/datasets/freds0/cml_tts_dataset_french",
+      "config": "default",
+      "split": "train",
+      "columns": [
+        "audio",
+        "client_id",
+        "duration",
+        "filename",
+        "filesize",
+        "levenshtein",
+        "num_words",
+        "transcript",
+        "transcript_wav2vec"
+      ],
+      "rowCount": 3,
+      "sampleSha256": "7edc03489a73d8dcc4c1c2b9ea96cd3beae36608addf6a3e7e8a65bcb5693ab2",
+      "observedAt": "2026-12-06T08:00:05+00:00",
       "approvedFor": "read-only-dataset-sampling",
       "limitations": "Lecture API d'échantillons, contrôles de schéma en environnement isolé; ni entraînement de modèle ni réutilisation commerciale garantie"
     }
