@@ -3,7 +3,7 @@
   "title": "Qualifier licence et format de jeux de données IA",
   "status": "validated",
   "testedAt": "2026-10-27T13:09:45+00:00",
-  "lastPracticedAt": "2026-12-05T18:28:12+00:00",
+  "lastPracticedAt": "2026-12-06T00:27:20+00:00",
   "challenge": "Qualifier 2 jeux de données distincts, leur licence déclarée et au moins un format de fichier réellement inventorié.",
   "method": "API Hugging Face datasets, cardData/tags et siblings; aucune donnée confidentielle téléchargée",
   "scope": "Inventaire de formats et droits déclarés, pas audit juridique ni contrôle du contenu.",
@@ -2469,6 +2469,31 @@
         "csv"
       ],
       "listedFiles": 8,
+      "access": "public"
+    },
+    {
+      "id": "MHkhan50/toolguard-agent-benchmark",
+      "source": "https://huggingface.co/datasets/MHkhan50/toolguard-agent-benchmark",
+      "observedAt": "2026-12-06T00:27:20+00:00",
+      "declaredLicense": "cc-by-4.0",
+      "formats": [
+        "csv",
+        "json"
+      ],
+      "listedFiles": 9,
+      "access": "public"
+    },
+    {
+      "id": "mohamed12ahmed/AgentForge-Bench",
+      "source": "https://huggingface.co/datasets/mohamed12ahmed/AgentForge-Bench",
+      "observedAt": "2026-12-06T00:27:20+00:00",
+      "declaredLicense": "mit",
+      "formats": [
+        "csv",
+        "json",
+        "txt"
+      ],
+      "listedFiles": 2268,
       "access": "public"
     }
   ]

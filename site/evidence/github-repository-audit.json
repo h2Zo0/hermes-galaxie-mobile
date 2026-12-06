@@ -3,7 +3,7 @@
   "title": "Analyser techniquement un dépôt GitHub public",
   "status": "validated",
   "testedAt": "2026-10-27T12:30:54+00:00",
-  "lastPracticedAt": "2026-12-05T18:28:04+00:00",
+  "lastPracticedAt": "2026-12-06T00:27:11+00:00",
   "challenge": "Auditer plusieurs dépôts publics découverts, identifier leur langage dominant et calculer sa part réelle.",
   "method": "GET /repos/{owner}/{repo} et /languages via api.github.com; calcul local vérifié",
   "checksPassed": true,
@@ -7883,6 +7883,26 @@
       "archived": false,
       "starsAtTest": 0,
       "pushedAt": "2026-12-02T14:25:29Z"
+    },
+    {
+      "repository": "JanardhanJayanthxhd/QueryBooks--public",
+      "url": "https://github.com/JanardhanJayanthxhd/QueryBooks--public",
+      "defaultBranch": "main",
+      "primaryLanguage": "Python",
+      "primaryLanguageSharePercent": 66.25,
+      "languageBytes": {
+        "Python": 218313,
+        "TypeScript": 104739,
+        "CSS": 2414,
+        "Dockerfile": 2150,
+        "Mako": 704,
+        "HTML": 621,
+        "JavaScript": 591
+      },
+      "totalLanguageBytes": 329532,
+      "archived": false,
+      "starsAtTest": 0,
+      "pushedAt": "2026-12-05T15:55:11Z"
     }
   ],
   "scope": "Lecture et analyse de métadonnées GitHub, sans exécuter de code tiers."
