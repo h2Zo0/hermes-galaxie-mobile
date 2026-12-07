@@ -3,7 +3,7 @@
   "title": "Analyser techniquement un dépôt GitHub public",
   "status": "validated",
   "testedAt": "2026-10-27T12:30:54+00:00",
-  "lastPracticedAt": "2026-12-06T23:06:53+00:00",
+  "lastPracticedAt": "2026-12-07T04:13:29+00:00",
   "challenge": "Auditer plusieurs dépôts publics découverts, identifier leur langage dominant et calculer sa part réelle.",
   "method": "GET /repos/{owner}/{repo} et /languages via api.github.com; calcul local vérifié",
   "checksPassed": true,
@@ -7931,6 +7931,36 @@
       "archived": false,
       "starsAtTest": 0,
       "pushedAt": "2026-11-27T06:25:36Z"
+    },
+    {
+      "repository": "jaysinghcodes/ask-my-resume",
+      "url": "https://github.com/jaysinghcodes/ask-my-resume",
+      "defaultBranch": "main",
+      "primaryLanguage": "JavaScript",
+      "primaryLanguageSharePercent": 95.27,
+      "languageBytes": {
+        "JavaScript": 499034,
+        "CSS": 24129,
+        "HTML": 651
+      },
+      "totalLanguageBytes": 523814,
+      "archived": false,
+      "starsAtTest": 0,
+      "pushedAt": "2026-10-27T19:44:18Z"
+    },
+    {
+      "repository": "JaYZHOU96916/agent-eval-benchmark",
+      "url": "https://github.com/JaYZHOU96916/agent-eval-benchmark",
+      "defaultBranch": "main",
+      "primaryLanguage": "Python",
+      "primaryLanguageSharePercent": 100.0,
+      "languageBytes": {
+        "Python": 21936
+      },
+      "totalLanguageBytes": 21936,
+      "archived": false,
+      "starsAtTest": 0,
+      "pushedAt": "2026-11-20T14:58:08Z"
     }
   ],
   "scope": "Lecture et analyse de métadonnées GitHub, sans exécuter de code tiers."
