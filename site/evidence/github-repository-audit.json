@@ -3,7 +3,7 @@
   "title": "Analyser techniquement un dépôt GitHub public",
   "status": "validated",
   "testedAt": "2026-10-27T12:30:54+00:00",
-  "lastPracticedAt": "2026-12-07T04:13:29+00:00",
+  "lastPracticedAt": "2026-12-07T15:43:08+00:00",
   "challenge": "Auditer plusieurs dépôts publics découverts, identifier leur langage dominant et calculer sa part réelle.",
   "method": "GET /repos/{owner}/{repo} et /languages via api.github.com; calcul local vérifié",
   "checksPassed": true,
@@ -7961,6 +7961,36 @@
       "archived": false,
       "starsAtTest": 0,
       "pushedAt": "2026-11-20T14:58:08Z"
+    },
+    {
+      "repository": "jazgogmain-png/SocialUploader",
+      "url": "https://github.com/jazgogmain-png/SocialUploader",
+      "defaultBranch": "main",
+      "primaryLanguage": "Kotlin",
+      "primaryLanguageSharePercent": 100.0,
+      "languageBytes": {
+        "Kotlin": 33871
+      },
+      "totalLanguageBytes": 33871,
+      "archived": false,
+      "starsAtTest": 0,
+      "pushedAt": "2026-02-08T08:11:02Z"
+    },
+    {
+      "repository": "jazzman3/Enterprise_RAG_Knowledge_Intelligence_Platform",
+      "url": "https://github.com/jazzman3/Enterprise_RAG_Knowledge_Intelligence_Platform",
+      "defaultBranch": "main",
+      "primaryLanguage": "Python",
+      "primaryLanguageSharePercent": 83.41,
+      "languageBytes": {
+        "Python": 28134,
+        "HTML": 5045,
+        "Dockerfile": 550
+      },
+      "totalLanguageBytes": 33729,
+      "archived": false,
+      "starsAtTest": 1,
+      "pushedAt": "2026-11-10T22:01:27Z"
     }
   ],
   "scope": "Lecture et analyse de métadonnées GitHub, sans exécuter de code tiers."
