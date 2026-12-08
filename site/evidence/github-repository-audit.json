@@ -3,7 +3,7 @@
   "title": "Analyser techniquement un dépôt GitHub public",
   "status": "validated",
   "testedAt": "2026-10-27T12:30:54+00:00",
-  "lastPracticedAt": "2026-12-08T04:38:30+00:00",
+  "lastPracticedAt": "2026-12-08T15:55:32+00:00",
   "challenge": "Auditer plusieurs dépôts publics découverts, identifier leur langage dominant et calculer sa part réelle.",
   "method": "GET /repos/{owner}/{repo} et /languages via api.github.com; calcul local vérifié",
   "checksPassed": true,
@@ -8021,6 +8021,37 @@
       "archived": false,
       "starsAtTest": 0,
       "pushedAt": "2026-12-04T06:26:54Z"
+    },
+    {
+      "repository": "JCode-JCode/jwebs",
+      "url": "https://github.com/JCode-JCode/jwebs",
+      "defaultBranch": "main",
+      "primaryLanguage": "Python",
+      "primaryLanguageSharePercent": 100.0,
+      "languageBytes": {
+        "Python": 292068
+      },
+      "totalLanguageBytes": 292068,
+      "archived": false,
+      "starsAtTest": 5,
+      "pushedAt": "2026-09-16T19:13:13Z"
+    },
+    {
+      "repository": "jcvalerio/moneywiz-mcp-server",
+      "url": "https://github.com/jcvalerio/moneywiz-mcp-server",
+      "defaultBranch": "main",
+      "primaryLanguage": "Python",
+      "primaryLanguageSharePercent": 96.76,
+      "languageBytes": {
+        "Python": 778851,
+        "C": 12753,
+        "Shell": 8447,
+        "Makefile": 4873
+      },
+      "totalLanguageBytes": 804924,
+      "archived": false,
+      "starsAtTest": 15,
+      "pushedAt": "2026-12-07T01:16:12Z"
     }
   ],
   "scope": "Lecture et analyse de métadonnées GitHub, sans exécuter de code tiers."
