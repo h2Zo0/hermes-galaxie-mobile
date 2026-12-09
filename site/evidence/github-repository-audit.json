@@ -3,7 +3,7 @@
   "title": "Analyser techniquement un dépôt GitHub public",
   "status": "validated",
   "testedAt": "2026-10-27T12:30:54+00:00",
-  "lastPracticedAt": "2026-12-09T01:43:49+00:00",
+  "lastPracticedAt": "2026-12-09T13:44:16+00:00",
   "challenge": "Auditer plusieurs dépôts publics découverts, identifier leur langage dominant et calculer sa part réelle.",
   "method": "GET /repos/{owner}/{repo} et /languages via api.github.com; calcul local vérifié",
   "checksPassed": true,
@@ -8085,6 +8085,39 @@
       "archived": false,
       "starsAtTest": 0,
       "pushedAt": "2026-12-01T22:46:28Z"
+    },
+    {
+      "repository": "jean10m/ASIE-Account-State-Intelligence-Engine",
+      "url": "https://github.com/jean10m/ASIE-Account-State-Intelligence-Engine",
+      "defaultBranch": "main",
+      "primaryLanguage": "Python",
+      "primaryLanguageSharePercent": 50.45,
+      "languageBytes": {
+        "Python": 34941,
+        "HTML": 34319
+      },
+      "totalLanguageBytes": 69260,
+      "archived": false,
+      "starsAtTest": 0,
+      "pushedAt": "2026-03-04T14:34:32Z"
+    },
+    {
+      "repository": "jedarden/NEEDLE",
+      "url": "https://github.com/jedarden/NEEDLE",
+      "defaultBranch": "main",
+      "primaryLanguage": "Rust",
+      "primaryLanguageSharePercent": 92.02,
+      "languageBytes": {
+        "Rust": 14185123,
+        "Shell": 998748,
+        "Python": 223585,
+        "Awk": 5715,
+        "Makefile": 2219
+      },
+      "totalLanguageBytes": 15415390,
+      "archived": false,
+      "starsAtTest": 33,
+      "pushedAt": "2026-12-07T22:23:22Z"
     }
   ],
   "scope": "Lecture et analyse de métadonnées GitHub, sans exécuter de code tiers."
