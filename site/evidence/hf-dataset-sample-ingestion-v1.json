@@ -3,7 +3,7 @@
   "title": "Lire et contrôler des échantillons de datasets publics",
   "status": "validated",
   "testedAt": "2026-10-27T13:09:46+00:00",
-  "lastPracticedAt": "2026-12-08T15:55:47+00:00",
+  "lastPracticedAt": "2026-12-09T01:44:01+00:00",
   "method": "Datasets Server splits + rows; exercice réel de normalisation JSON",
   "challenge": "Lire effectivement 2 datasets, contrôler leurs schémas, calculer une empreinte sans conserver leurs données",
   "checksPassed": true,
@@ -8405,6 +8405,29 @@
       "rowCount": 3,
       "sampleSha256": "b74d9b2cdf692780eb674d31e9ea1cf03f3e453b25f43d3f968023f17804317e",
       "observedAt": "2026-12-08T15:55:47+00:00",
+      "approvedFor": "read-only-dataset-sampling",
+      "limitations": "Lecture API d'échantillons, contrôles de schéma en environnement isolé; ni entraînement de modèle ni réutilisation commerciale garantie"
+    },
+    {
+      "id": "gangel/agent-sbx-slayer-tool-calling",
+      "source": "https://huggingface.co/datasets/gangel/agent-sbx-slayer-tool-calling",
+      "config": "dataset04",
+      "split": "train",
+      "columns": [
+        "case_id",
+        "kind",
+        "loss_spans",
+        "messages",
+        "n_tokens",
+        "session_id",
+        "split",
+        "target",
+        "text",
+        "tools"
+      ],
+      "rowCount": 3,
+      "sampleSha256": "2a0282e8a8db8ee8d90c8de56278a378f0c8bab58d63ae2042724b89a90181de",
+      "observedAt": "2026-12-09T01:44:01+00:00",
       "approvedFor": "read-only-dataset-sampling",
       "limitations": "Lecture API d'échantillons, contrôles de schéma en environnement isolé; ni entraînement de modèle ni réutilisation commerciale garantie"
     }

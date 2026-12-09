@@ -3,7 +3,7 @@
   "title": "Qualifier licence et format de jeux de données IA",
   "status": "validated",
   "testedAt": "2026-10-27T13:09:45+00:00",
-  "lastPracticedAt": "2026-12-06T16:57:34+00:00",
+  "lastPracticedAt": "2026-12-09T01:43:56+00:00",
   "challenge": "Qualifier 2 jeux de données distincts, leur licence déclarée et au moins un format de fichier réellement inventorié.",
   "method": "API Hugging Face datasets, cardData/tags et siblings; aucune donnée confidentielle téléchargée",
   "scope": "Inventaire de formats et droits déclarés, pas audit juridique ni contrôle du contenu.",
@@ -2528,6 +2528,17 @@
         "txt"
       ],
       "listedFiles": 122,
+      "access": "public"
+    },
+    {
+      "id": "open-athena/nemotron-gym-agentic-indirect-prompt-injection",
+      "source": "https://huggingface.co/datasets/open-athena/nemotron-gym-agentic-indirect-prompt-injection",
+      "observedAt": "2026-12-09T01:43:56+00:00",
+      "declaredLicense": "apache-2.0",
+      "formats": [
+        "parquet"
+      ],
+      "listedFiles": 3,
       "access": "public"
     }
   ]

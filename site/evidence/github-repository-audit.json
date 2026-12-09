@@ -3,7 +3,7 @@
   "title": "Analyser techniquement un dépôt GitHub public",
   "status": "validated",
   "testedAt": "2026-10-27T12:30:54+00:00",
-  "lastPracticedAt": "2026-12-08T15:55:32+00:00",
+  "lastPracticedAt": "2026-12-09T01:43:49+00:00",
   "challenge": "Auditer plusieurs dépôts publics découverts, identifier leur langage dominant et calculer sa part réelle.",
   "method": "GET /repos/{owner}/{repo} et /languages via api.github.com; calcul local vérifié",
   "checksPassed": true,
@@ -8052,6 +8052,39 @@
       "archived": false,
       "starsAtTest": 15,
       "pushedAt": "2026-12-07T01:16:12Z"
+    },
+    {
+      "repository": "jdgiles26/mcp-siem-hunter",
+      "url": "https://github.com/jdgiles26/mcp-siem-hunter",
+      "defaultBranch": "main",
+      "primaryLanguage": "HTML",
+      "primaryLanguageSharePercent": 46.29,
+      "languageBytes": {
+        "HTML": 9138,
+        "TypeScript": 6337,
+        "JavaScript": 3802,
+        "Python": 462
+      },
+      "totalLanguageBytes": 19739,
+      "archived": false,
+      "starsAtTest": 0,
+      "pushedAt": "2026-11-01T03:23:39Z"
+    },
+    {
+      "repository": "jdhanson/nyt-library-automation",
+      "url": "https://github.com/jdhanson/nyt-library-automation",
+      "defaultBranch": "main",
+      "primaryLanguage": "Python",
+      "primaryLanguageSharePercent": 82.02,
+      "languageBytes": {
+        "Python": 29358,
+        "Shell": 4123,
+        "Dockerfile": 2313
+      },
+      "totalLanguageBytes": 35794,
+      "archived": false,
+      "starsAtTest": 0,
+      "pushedAt": "2026-12-01T22:46:28Z"
     }
   ],
   "scope": "Lecture et analyse de métadonnées GitHub, sans exécuter de code tiers."
