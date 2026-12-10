@@ -3,7 +3,7 @@
   "title": "Analyser techniquement un dépôt GitHub public",
   "status": "validated",
   "testedAt": "2026-10-27T12:30:54+00:00",
-  "lastPracticedAt": "2026-12-09T13:44:16+00:00",
+  "lastPracticedAt": "2026-12-10T04:42:05+00:00",
   "challenge": "Auditer plusieurs dépôts publics découverts, identifier leur langage dominant et calculer sa part réelle.",
   "method": "GET /repos/{owner}/{repo} et /languages via api.github.com; calcul local vérifié",
   "checksPassed": true,
@@ -8118,6 +8118,43 @@
       "archived": false,
       "starsAtTest": 33,
       "pushedAt": "2026-12-07T22:23:22Z"
+    },
+    {
+      "repository": "Jedi-On-the-Fly/Heartbeat",
+      "url": "https://github.com/Jedi-On-the-Fly/Heartbeat",
+      "defaultBranch": "main",
+      "primaryLanguage": "Shell",
+      "primaryLanguageSharePercent": 38.91,
+      "languageBytes": {
+        "Shell": 781687,
+        "Python": 664077,
+        "JavaScript": 562217,
+        "Dockerfile": 768
+      },
+      "totalLanguageBytes": 2008749,
+      "archived": false,
+      "starsAtTest": 1,
+      "pushedAt": "2026-10-26T13:37:07Z"
+    },
+    {
+      "repository": "jeetjain1204/social-media-automation",
+      "url": "https://github.com/jeetjain1204/social-media-automation",
+      "defaultBranch": "main",
+      "primaryLanguage": "Dart",
+      "primaryLanguageSharePercent": 58.12,
+      "languageBytes": {
+        "Dart": 831348,
+        "TypeScript": 339580,
+        "HTML": 149094,
+        "PLpgSQL": 93950,
+        "CSS": 10510,
+        "JavaScript": 5743,
+        "Kotlin": 118
+      },
+      "totalLanguageBytes": 1430343,
+      "archived": false,
+      "starsAtTest": 0,
+      "pushedAt": "2026-02-06T13:16:37Z"
     }
   ],
   "scope": "Lecture et analyse de métadonnées GitHub, sans exécuter de code tiers."
