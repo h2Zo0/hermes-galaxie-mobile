@@ -3,7 +3,7 @@
   "title": "Qualifier licence et format de jeux de données IA",
   "status": "validated",
   "testedAt": "2026-10-27T13:09:45+00:00",
-  "lastPracticedAt": "2026-12-09T01:43:56+00:00",
+  "lastPracticedAt": "2026-12-10T20:16:48+00:00",
   "challenge": "Qualifier 2 jeux de données distincts, leur licence déclarée et au moins un format de fichier réellement inventorié.",
   "method": "API Hugging Face datasets, cardData/tags et siblings; aucune donnée confidentielle téléchargée",
   "scope": "Inventaire de formats et droits déclarés, pas audit juridique ni contrôle du contenu.",
@@ -2537,6 +2537,17 @@
       "declaredLicense": "apache-2.0",
       "formats": [
         "parquet"
+      ],
+      "listedFiles": 3,
+      "access": "public"
+    },
+    {
+      "id": "Pinkstack/RobloxAgent-toolreason-v1-2500",
+      "source": "https://huggingface.co/datasets/Pinkstack/RobloxAgent-toolreason-v1-2500",
+      "observedAt": "2026-12-10T20:16:48+00:00",
+      "declaredLicense": "apache-2.0",
+      "formats": [
+        "jsonl"
       ],
       "listedFiles": 3,
       "access": "public"

@@ -3,7 +3,7 @@
   "title": "Analyser techniquement un dépôt GitHub public",
   "status": "validated",
   "testedAt": "2026-10-27T12:30:54+00:00",
-  "lastPracticedAt": "2026-12-10T04:42:05+00:00",
+  "lastPracticedAt": "2026-12-10T20:16:44+00:00",
   "challenge": "Auditer plusieurs dépôts publics découverts, identifier leur langage dominant et calculer sa part réelle.",
   "method": "GET /repos/{owner}/{repo} et /languages via api.github.com; calcul local vérifié",
   "checksPassed": true,
@@ -8155,6 +8155,36 @@
       "archived": false,
       "starsAtTest": 0,
       "pushedAt": "2026-02-06T13:16:37Z"
+    },
+    {
+      "repository": "JEEVANHENRYDSOUZA/provenance-aware-rag",
+      "url": "https://github.com/JEEVANHENRYDSOUZA/provenance-aware-rag",
+      "defaultBranch": "main",
+      "primaryLanguage": "HTML",
+      "primaryLanguageSharePercent": 93.58,
+      "languageBytes": {
+        "HTML": 15391398,
+        "Jupyter Notebook": 1055059
+      },
+      "totalLanguageBytes": 16446457,
+      "archived": false,
+      "starsAtTest": 0,
+      "pushedAt": "2026-12-03T19:43:20Z"
+    },
+    {
+      "repository": "jeffbai996/operator",
+      "url": "https://github.com/jeffbai996/operator",
+      "defaultBranch": "main",
+      "primaryLanguage": "Python",
+      "primaryLanguageSharePercent": 69.63,
+      "languageBytes": {
+        "Python": 144794,
+        "JavaScript": 63148
+      },
+      "totalLanguageBytes": 207942,
+      "archived": false,
+      "starsAtTest": 0,
+      "pushedAt": "2026-11-01T00:34:37Z"
     }
   ],
   "scope": "Lecture et analyse de métadonnées GitHub, sans exécuter de code tiers."
