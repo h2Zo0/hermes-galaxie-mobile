@@ -3,7 +3,7 @@
   "title": "Analyser techniquement un dépôt GitHub public",
   "status": "validated",
   "testedAt": "2026-10-27T12:30:54+00:00",
-  "lastPracticedAt": "2026-12-11T10:23:30+00:00",
+  "lastPracticedAt": "2026-12-12T03:38:42+00:00",
   "challenge": "Auditer plusieurs dépôts publics découverts, identifier leur langage dominant et calculer sa part réelle.",
   "method": "GET /repos/{owner}/{repo} et /languages via api.github.com; calcul local vérifié",
   "checksPassed": true,
@@ -8220,6 +8220,36 @@
       "archived": false,
       "starsAtTest": 0,
       "pushedAt": "2026-11-17T20:22:56Z"
+    },
+    {
+      "repository": "jeffswizz/swizzconcepts-portfolio.",
+      "url": "https://github.com/jeffswizz/swizzconcepts-portfolio.",
+      "defaultBranch": "main",
+      "primaryLanguage": "TypeScript",
+      "primaryLanguageSharePercent": 98.98,
+      "languageBytes": {
+        "TypeScript": 395120,
+        "HTML": 3050,
+        "CSS": 1033
+      },
+      "totalLanguageBytes": 399203,
+      "archived": false,
+      "starsAtTest": 0,
+      "pushedAt": "2026-11-24T14:56:16Z"
+    },
+    {
+      "repository": "jegadeesh17/SoftwareEngineeringAgents",
+      "url": "https://github.com/jegadeesh17/SoftwareEngineeringAgents",
+      "defaultBranch": "main",
+      "primaryLanguage": "Python",
+      "primaryLanguageSharePercent": 100.0,
+      "languageBytes": {
+        "Python": 120879
+      },
+      "totalLanguageBytes": 120879,
+      "archived": false,
+      "starsAtTest": 1,
+      "pushedAt": "2026-11-22T08:54:43Z"
     }
   ],
   "scope": "Lecture et analyse de métadonnées GitHub, sans exécuter de code tiers."

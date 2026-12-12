@@ -3,7 +3,7 @@
   "title": "Classer des modèles IA par tâche et licence déclarée",
   "status": "validated",
   "testedAt": "2026-10-27T13:09:45+00:00",
-  "lastPracticedAt": "2026-12-11T10:23:35+00:00",
+  "lastPracticedAt": "2026-12-12T03:38:50+00:00",
   "challenge": "Classer 2 modèles différents à partir de leur fiche API, avec tâche et licence déclarée vérifiées.",
   "method": "API Hugging Face models, pipeline_tag et cardData/tags; aucun chargement de poids ni inférence",
   "scope": "Qualification des métadonnées de modèles, pas exécution ni comparaison de performances.",
@@ -3266,6 +3266,24 @@
       "declaredLicense": "apache-2.0",
       "access": "public",
       "modelFiles": 4
+    },
+    {
+      "id": "Rakushaking/Qwen3-4b-SFT-Agent-d10",
+      "source": "https://huggingface.co/Rakushaking/Qwen3-4b-SFT-Agent-d10",
+      "observedAt": "2026-12-12T03:38:50+00:00",
+      "task": "text-generation",
+      "declaredLicense": "apache-2.0",
+      "access": "public",
+      "modelFiles": 14
+    },
+    {
+      "id": "RedHatAI/bge-reranker-v2-m3",
+      "source": "https://huggingface.co/RedHatAI/bge-reranker-v2-m3",
+      "observedAt": "2026-12-12T03:38:50+00:00",
+      "task": "text-classification",
+      "declaredLicense": "apache-2.0",
+      "access": "public",
+      "modelFiles": 13
     }
   ]
 }
