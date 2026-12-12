@@ -1,17 +1,17 @@
 {
   "name": "NOVENS CORE — GALAXIE VIVANTE",
-  "asOf": "2026-12-12T03:38:33+00:00",
-  "polledAt": "2026-12-12T03:38:33+00:00",
-  "resourceCount": 10633,
+  "asOf": "2026-12-12T18:55:34+00:00",
+  "polledAt": "2026-12-12T18:55:34+00:00",
+  "resourceCount": 10673,
   "categoryCounts": {
-    "github": 7637,
-    "models": 1276,
-    "datasets": 852,
+    "github": 7673,
+    "models": 1277,
+    "datasets": 855,
     "spaces": 868
   },
   "verifiedSkills": 419,
   "netProfitEuro": 0.0,
-  "growth24h": 142,
+  "growth24h": 133,
   "history": [
     {
       "date": "2026-10-26T22:30:41+01:00",
@@ -1648,6 +1648,12 @@
     {
       "date": "2026-12-12T03:38:33+00:00",
       "resources": 10633,
+      "verified": 419,
+      "profit": 0.0
+    },
+    {
+      "date": "2026-12-12T18:55:34+00:00",
+      "resources": 10673,
       "verified": 419,
       "profit": 0.0
     }
@@ -4251,6 +4257,13 @@
       "firstSeen": "2026-11-20T08:33:30+00:00"
     },
     {
+      "id": "datasets:hyperbots-inc/synthetic-document-packets",
+      "category": "datasets",
+      "name": "hyperbots-inc/synthetic-document-packets",
+      "url": "https://huggingface.co/datasets/hyperbots-inc/synthetic-document-packets",
+      "firstSeen": "2026-12-12T18:55:34+00:00"
+    },
+    {
       "id": "datasets:hyperbots-inc/synthetic-invoice-extraction",
       "category": "datasets",
       "name": "hyperbots-inc/synthetic-invoice-extraction",
@@ -4347,6 +4360,13 @@
       "name": "IO-AIR/max-toolkit",
       "url": "https://huggingface.co/datasets/IO-AIR/max-toolkit",
       "firstSeen": "2026-12-11T10:23:23+00:00"
+    },
+    {
+      "id": "datasets:ipartzix/document",
+      "category": "datasets",
+      "name": "ipartzix/document",
+      "url": "https://huggingface.co/datasets/ipartzix/document",
+      "firstSeen": "2026-12-12T18:55:34+00:00"
     },
     {
       "id": "datasets:irds/msmarco-document",
@@ -6505,6 +6525,13 @@
       "firstSeen": "2026-11-21T23:53:09+00:00"
     },
     {
+      "id": "datasets:reactive-labs/engineering-documents",
+      "category": "datasets",
+      "name": "reactive-labs/engineering-documents",
+      "url": "https://huggingface.co/datasets/reactive-labs/engineering-documents",
+      "firstSeen": "2026-12-12T18:55:34+00:00"
+    },
+    {
       "id": "datasets:reddit-tools-HF/dataset-creator-reddit-bestofredditorupdates",
       "category": "datasets",
       "name": "reddit-tools-HF/dataset-creator-reddit-bestofredditorupdates",
@@ -7702,6 +7729,13 @@
       "firstSeen": "2026-10-27T22:26:16+00:00"
     },
     {
+      "id": "github:0xKunalsharma/MetaProbe",
+      "category": "github",
+      "name": "0xKunalsharma/MetaProbe",
+      "url": "https://github.com/0xKunalsharma/MetaProbe",
+      "firstSeen": "2026-12-12T18:55:34+00:00"
+    },
+    {
       "id": "github:0xMihirK/hercules-mcp",
       "category": "github",
       "name": "0xMihirK/hercules-mcp",
@@ -7952,6 +7986,13 @@
       "name": "3-14vo/multi-agent-code-generator",
       "url": "https://github.com/3-14vo/multi-agent-code-generator",
       "firstSeen": "2026-10-27T20:44:22+00:00"
+    },
+    {
+      "id": "github:3122990283-crypto/CAAE-Evaluator-FinVeri-Bench",
+      "category": "github",
+      "name": "3122990283-crypto/CAAE-Evaluator-FinVeri-Bench",
+      "url": "https://github.com/3122990283-crypto/CAAE-Evaluator-FinVeri-Bench",
+      "firstSeen": "2026-12-12T18:55:34+00:00"
     },
     {
       "id": "github:3192673546/windows-agent-mcp-lab",
@@ -8750,6 +8791,13 @@
       "name": "abhay-gupta-dev/Retrieval-augmented-generation-knowledge-assistant",
       "url": "https://github.com/abhay-gupta-dev/Retrieval-augmented-generation-knowledge-assistant",
       "firstSeen": "2026-11-06T02:44:16+00:00"
+    },
+    {
+      "id": "github:Abhay2003h/LLM_Security",
+      "category": "github",
+      "name": "Abhay2003h/LLM_Security",
+      "url": "https://github.com/Abhay2003h/LLM_Security",
+      "firstSeen": "2026-12-12T18:55:34+00:00"
     },
     {
       "id": "github:abhaykrishnagiridhar/PashuPlan",
@@ -12567,6 +12615,13 @@
       "firstSeen": "2026-12-03T19:52:50+00:00"
     },
     {
+      "id": "github:Anjaliramalingam/gridlens",
+      "category": "github",
+      "name": "Anjaliramalingam/gridlens",
+      "url": "https://github.com/Anjaliramalingam/gridlens",
+      "firstSeen": "2026-12-12T18:55:34+00:00"
+    },
+    {
       "id": "github:Anjub004/dot-lab",
       "category": "github",
       "name": "Anjub004/dot-lab",
@@ -13617,6 +13672,13 @@
       "firstSeen": "2026-10-27T16:16:41+00:00"
     },
     {
+      "id": "github:apoorvbits/text2sql-bird-difficulty",
+      "category": "github",
+      "name": "apoorvbits/text2sql-bird-difficulty",
+      "url": "https://github.com/apoorvbits/text2sql-bird-difficulty",
+      "firstSeen": "2026-12-12T18:55:34+00:00"
+    },
+    {
       "id": "github:apparcora-app/ultron-memory-agent",
       "category": "github",
       "name": "apparcora-app/ultron-memory-agent",
@@ -14191,6 +14253,13 @@
       "firstSeen": "2026-11-18T20:44:08+00:00"
     },
     {
+      "id": "github:Aryan-Kaisth/lifelike-llm",
+      "category": "github",
+      "name": "Aryan-Kaisth/lifelike-llm",
+      "url": "https://github.com/Aryan-Kaisth/lifelike-llm",
+      "firstSeen": "2026-12-12T18:55:34+00:00"
+    },
+    {
       "id": "github:aryanbhattaraidev-wq/devPilot",
       "category": "github",
       "name": "aryanbhattaraidev-wq/devPilot",
@@ -14385,6 +14454,13 @@
       "name": "Ashokask2006/DevPilot-AI-project",
       "url": "https://github.com/Ashokask2006/DevPilot-AI-project",
       "firstSeen": "2026-11-05T01:52:06+00:00"
+    },
+    {
+      "id": "github:Ashokkunchala/agentic-ai-lab",
+      "category": "github",
+      "name": "Ashokkunchala/agentic-ai-lab",
+      "url": "https://github.com/Ashokkunchala/agentic-ai-lab",
+      "firstSeen": "2026-12-12T18:55:34+00:00"
     },
     {
       "id": "github:ashrithanarne/sentinel-agent",
@@ -15736,6 +15812,13 @@
       "name": "baibhav7355/Process_mining_Automation",
       "url": "https://github.com/baibhav7355/Process_mining_Automation",
       "firstSeen": "2026-10-27T21:04:38+00:00"
+    },
+    {
+      "id": "github:baidu-frontier-research/OmegaUse-OfficeVal",
+      "category": "github",
+      "name": "baidu-frontier-research/OmegaUse-OfficeVal",
+      "url": "https://github.com/baidu-frontier-research/OmegaUse-OfficeVal",
+      "firstSeen": "2026-12-12T18:55:34+00:00"
     },
     {
       "id": "github:baitouwuya/dsh-mcp-server",
@@ -17584,6 +17667,13 @@
       "name": "bytedance/PatchEval",
       "url": "https://github.com/bytedance/PatchEval",
       "firstSeen": "2026-10-27T22:38:23+00:00"
+    },
+    {
+      "id": "github:byterpp/repo-fixer-agent",
+      "category": "github",
+      "name": "byterpp/repo-fixer-agent",
+      "url": "https://github.com/byterpp/repo-fixer-agent",
+      "firstSeen": "2026-12-12T18:55:34+00:00"
     },
     {
       "id": "github:bythewayz66-glitch/agent-harness",
@@ -19763,6 +19853,13 @@
       "firstSeen": "2026-11-30T03:42:54+00:00"
     },
     {
+      "id": "github:crownie-hub/sandbox-monitor-probe",
+      "category": "github",
+      "name": "crownie-hub/sandbox-monitor-probe",
+      "url": "https://github.com/crownie-hub/sandbox-monitor-probe",
+      "firstSeen": "2026-12-12T18:55:34+00:00"
+    },
+    {
       "id": "github:crstian19/radcheck-bench-es",
       "category": "github",
       "name": "crstian19/radcheck-bench-es",
@@ -20041,6 +20138,13 @@
       "name": "daanialmirza5/Rag-forge-ai",
       "url": "https://github.com/daanialmirza5/Rag-forge-ai",
       "firstSeen": "2026-10-27T22:07:25+00:00"
+    },
+    {
+      "id": "github:dacalin/aifactory",
+      "category": "github",
+      "name": "dacalin/aifactory",
+      "url": "https://github.com/dacalin/aifactory",
+      "firstSeen": "2026-12-12T18:55:34+00:00"
     },
     {
       "id": "github:dadadadavin/auto-thread",
@@ -27946,6 +28050,13 @@
       "firstSeen": "2026-10-29T02:50:47+00:00"
     },
     {
+      "id": "github:hunter-xue/llm_benchmark",
+      "category": "github",
+      "name": "hunter-xue/llm_benchmark",
+      "url": "https://github.com/hunter-xue/llm_benchmark",
+      "firstSeen": "2026-12-12T18:55:34+00:00"
+    },
+    {
       "id": "github:huRashidy/Repeats_Benchmark",
       "category": "github",
       "name": "huRashidy/Repeats_Benchmark",
@@ -29388,6 +29499,13 @@
       "firstSeen": "2026-10-27T17:17:41+00:00"
     },
     {
+      "id": "github:Ivangao23/FactorialCore",
+      "category": "github",
+      "name": "Ivangao23/FactorialCore",
+      "url": "https://github.com/Ivangao23/FactorialCore",
+      "firstSeen": "2026-12-12T18:55:34+00:00"
+    },
+    {
       "id": "github:IvanMukherjee/fraud_detection_SQL_project",
       "category": "github",
       "name": "IvanMukherjee/fraud_detection_SQL_project",
@@ -29645,6 +29763,13 @@
       "name": "jahnavi-sh/Database_Design_Car_Rental_Business",
       "url": "https://github.com/jahnavi-sh/Database_Design_Car_Rental_Business",
       "firstSeen": "2026-10-27T15:37:05+00:00"
+    },
+    {
+      "id": "github:jaideep-mahala/reasonbench-llm",
+      "category": "github",
+      "name": "jaideep-mahala/reasonbench-llm",
+      "url": "https://github.com/jaideep-mahala/reasonbench-llm",
+      "firstSeen": "2026-12-12T18:55:34+00:00"
     },
     {
       "id": "github:jaideep27-dev/semantic-search-engine",
@@ -29997,6 +30122,13 @@
       "firstSeen": "2026-11-30T14:30:55+00:00"
     },
     {
+      "id": "github:JaswanthN-1512/ModelBench-AI",
+      "category": "github",
+      "name": "JaswanthN-1512/ModelBench-AI",
+      "url": "https://github.com/JaswanthN-1512/ModelBench-AI",
+      "firstSeen": "2026-12-12T18:55:34+00:00"
+    },
+    {
       "id": "github:jatindhanda19/Linkedin_post_generator",
       "category": "github",
       "name": "jatindhanda19/Linkedin_post_generator",
@@ -30212,6 +30344,13 @@
       "name": "jcvalerio/moneywiz-mcp-server",
       "url": "https://github.com/jcvalerio/moneywiz-mcp-server",
       "firstSeen": "2026-11-03T07:54:48+00:00"
+    },
+    {
+      "id": "github:jcvhrocker-glitch/llm-benchmark-studio",
+      "category": "github",
+      "name": "jcvhrocker-glitch/llm-benchmark-studio",
+      "url": "https://github.com/jcvhrocker-glitch/llm-benchmark-studio",
+      "firstSeen": "2026-12-12T18:55:34+00:00"
     },
     {
       "id": "github:jdgiles26/mcp-siem-hunter",
@@ -30779,6 +30918,13 @@
       "name": "jlwestsr/LV_DCP",
       "url": "https://github.com/jlwestsr/LV_DCP",
       "firstSeen": "2026-10-27T22:38:23+00:00"
+    },
+    {
+      "id": "github:jmagly/matric-eval",
+      "category": "github",
+      "name": "jmagly/matric-eval",
+      "url": "https://github.com/jmagly/matric-eval",
+      "firstSeen": "2026-12-12T18:55:34+00:00"
     },
     {
       "id": "github:jmiaie/pliamem-public",
@@ -32930,6 +33076,13 @@
       "firstSeen": "2026-10-27T20:44:22+00:00"
     },
     {
+      "id": "github:kishanraj460/llm-evaluation-dashboard",
+      "category": "github",
+      "name": "kishanraj460/llm-evaluation-dashboard",
+      "url": "https://github.com/kishanraj460/llm-evaluation-dashboard",
+      "firstSeen": "2026-12-12T18:55:34+00:00"
+    },
+    {
       "id": "github:kishanth-m/Quantum-Council",
       "category": "github",
       "name": "kishanth-m/Quantum-Council",
@@ -34286,6 +34439,13 @@
       "name": "leotavares21/ai-knowledge-base",
       "url": "https://github.com/leotavares21/ai-knowledge-base",
       "firstSeen": "2026-11-29T22:40:35+00:00"
+    },
+    {
+      "id": "github:leotyndale/mental-health-over-refusal-bench",
+      "category": "github",
+      "name": "leotyndale/mental-health-over-refusal-bench",
+      "url": "https://github.com/leotyndale/mental-health-over-refusal-bench",
+      "firstSeen": "2026-12-12T18:55:34+00:00"
     },
     {
       "id": "github:lequangtoanthang/vn-propfin-llm-benchmark",
@@ -37331,6 +37491,13 @@
       "name": "michealswolski/365-whitepaper-agent",
       "url": "https://github.com/michealswolski/365-whitepaper-agent",
       "firstSeen": "2026-10-27T22:38:23+00:00"
+    },
+    {
+      "id": "github:micheledpierri/Medical-LLM-Benchmark",
+      "category": "github",
+      "name": "micheledpierri/Medical-LLM-Benchmark",
+      "url": "https://github.com/micheledpierri/Medical-LLM-Benchmark",
+      "firstSeen": "2026-12-12T18:55:34+00:00"
     },
     {
       "id": "github:microsoft/benchmark-qed",
@@ -42226,6 +42393,13 @@
       "firstSeen": "2026-10-27T21:04:38+00:00"
     },
     {
+      "id": "github:omprakash0224/LLM-Evaluation",
+      "category": "github",
+      "name": "omprakash0224/LLM-Evaluation",
+      "url": "https://github.com/omprakash0224/LLM-Evaluation",
+      "firstSeen": "2026-12-12T18:55:34+00:00"
+    },
+    {
       "id": "github:OmRenuse12/Clipping",
       "category": "github",
       "name": "OmRenuse12/Clipping",
@@ -44571,6 +44745,13 @@
       "firstSeen": "2026-10-27T22:38:23+00:00"
     },
     {
+      "id": "github:Pravir-005/lmbench",
+      "category": "github",
+      "name": "Pravir-005/lmbench",
+      "url": "https://github.com/Pravir-005/lmbench",
+      "firstSeen": "2026-12-12T18:55:34+00:00"
+    },
+    {
       "id": "github:prayer168/MASERS",
       "category": "github",
       "name": "prayer168/MASERS",
@@ -44989,6 +45170,13 @@
       "name": "Purna-hub/RAG-Conflict-Gates",
       "url": "https://github.com/Purna-hub/RAG-Conflict-Gates",
       "firstSeen": "2026-12-09T01:43:40+00:00"
+    },
+    {
+      "id": "github:Purna-hub/RAG-Conflict-Gates_V1",
+      "category": "github",
+      "name": "Purna-hub/RAG-Conflict-Gates_V1",
+      "url": "https://github.com/Purna-hub/RAG-Conflict-Gates_V1",
+      "firstSeen": "2026-12-12T18:55:34+00:00"
     },
     {
       "id": "github:PurpleHaze2320/mcp-ecosystem-scanner",
@@ -46846,6 +47034,13 @@
       "firstSeen": "2026-10-27T18:18:34+00:00"
     },
     {
+      "id": "github:rizafahmi/capy-evals",
+      "category": "github",
+      "name": "rizafahmi/capy-evals",
+      "url": "https://github.com/rizafahmi/capy-evals",
+      "firstSeen": "2026-12-12T18:55:34+00:00"
+    },
+    {
       "id": "github:rizafahmi/eval_leaderboard",
       "category": "github",
       "name": "rizafahmi/eval_leaderboard",
@@ -47434,6 +47629,13 @@
       "firstSeen": "2026-11-22T12:21:42+00:00"
     },
     {
+      "id": "github:rothlis18/gain-of_function",
+      "category": "github",
+      "name": "rothlis18/gain-of_function",
+      "url": "https://github.com/rothlis18/gain-of_function",
+      "firstSeen": "2026-12-12T18:55:34+00:00"
+    },
+    {
       "id": "github:rothlis18/lying_governments",
       "category": "github",
       "name": "rothlis18/lying_governments",
@@ -47901,6 +48103,13 @@
       "name": "rylsherdamz-rgb/stellarFlow",
       "url": "https://github.com/rylsherdamz-rgb/stellarFlow",
       "firstSeen": "2026-10-27T22:26:16+00:00"
+    },
+    {
+      "id": "github:RYOITABASHI/radeon-vii-llm-benchmarks",
+      "category": "github",
+      "name": "RYOITABASHI/radeon-vii-llm-benchmarks",
+      "url": "https://github.com/RYOITABASHI/radeon-vii-llm-benchmarks",
+      "firstSeen": "2026-12-12T18:55:34+00:00"
     },
     {
       "id": "github:ryunzz/sb_hacks",
@@ -49989,6 +50198,13 @@
       "firstSeen": "2026-10-27T15:37:05+00:00"
     },
     {
+      "id": "github:sezgiozrn/cfpb-complaint-routing-eval",
+      "category": "github",
+      "name": "sezgiozrn/cfpb-complaint-routing-eval",
+      "url": "https://github.com/sezgiozrn/cfpb-complaint-routing-eval",
+      "firstSeen": "2026-12-12T18:55:34+00:00"
+    },
+    {
       "id": "github:Sfedfcv/redesigned-pancake",
       "category": "github",
       "name": "Sfedfcv/redesigned-pancake",
@@ -50652,6 +50868,13 @@
       "name": "shirurabhi0295-bot/TripFlow360-AI---LangGraph-Multi-Agent-Travel-Planner",
       "url": "https://github.com/shirurabhi0295-bot/TripFlow360-AI---LangGraph-Multi-Agent-Travel-Planner",
       "firstSeen": "2026-11-20T23:11:17+00:00"
+    },
+    {
+      "id": "github:ShiruvatiNarasimha/river-matching-bench",
+      "category": "github",
+      "name": "ShiruvatiNarasimha/river-matching-bench",
+      "url": "https://github.com/ShiruvatiNarasimha/river-matching-bench",
+      "firstSeen": "2026-12-12T18:55:34+00:00"
     },
     {
       "id": "github:shiv-ansh007/-Production-RAG-System-with-Rigorous-Evaluation",
@@ -52649,6 +52872,13 @@
       "firstSeen": "2026-10-27T22:38:23+00:00"
     },
     {
+      "id": "github:Sriram-5566/adaptive-rag-evaluation-platform",
+      "category": "github",
+      "name": "Sriram-5566/adaptive-rag-evaluation-platform",
+      "url": "https://github.com/Sriram-5566/adaptive-rag-evaluation-platform",
+      "firstSeen": "2026-12-12T18:55:34+00:00"
+    },
+    {
       "id": "github:SriRamkunamsetty/amd-swecrew",
       "category": "github",
       "name": "SriRamkunamsetty/amd-swecrew",
@@ -54602,6 +54832,13 @@
       "firstSeen": "2026-10-27T13:09:33+00:00"
     },
     {
+      "id": "github:tasmiafirdose/Riddles-Charades-benchmark",
+      "category": "github",
+      "name": "tasmiafirdose/Riddles-Charades-benchmark",
+      "url": "https://github.com/tasmiafirdose/Riddles-Charades-benchmark",
+      "firstSeen": "2026-12-12T18:55:34+00:00"
+    },
+    {
       "id": "github:tasnem-tech/business-workflow-automation",
       "category": "github",
       "name": "tasnem-tech/business-workflow-automation",
@@ -54945,6 +55182,13 @@
       "firstSeen": "2026-10-27T13:09:33+00:00"
     },
     {
+      "id": "github:teoobarca/SlovakBench",
+      "category": "github",
+      "name": "teoobarca/SlovakBench",
+      "url": "https://github.com/teoobarca/SlovakBench",
+      "firstSeen": "2026-12-12T18:55:34+00:00"
+    },
+    {
       "id": "github:TeoSlayer/shell.online",
       "category": "github",
       "name": "TeoSlayer/shell.online",
@@ -55230,6 +55474,13 @@
       "name": "thehenrylabsdev/lyra",
       "url": "https://github.com/thehenrylabsdev/lyra",
       "firstSeen": "2026-12-02T18:30:27+00:00"
+    },
+    {
+      "id": "github:ThejaswiSri/llm-evaluation-metrics",
+      "category": "github",
+      "name": "ThejaswiSri/llm-evaluation-metrics",
+      "url": "https://github.com/ThejaswiSri/llm-evaluation-metrics",
+      "firstSeen": "2026-12-12T18:55:34+00:00"
     },
     {
       "id": "github:thekennethgo/ragsimplified",
@@ -58214,6 +58465,13 @@
       "firstSeen": "2026-10-27T22:58:24+00:00"
     },
     {
+      "id": "github:vislupus/llm-coding-benchmarks",
+      "category": "github",
+      "name": "vislupus/llm-coding-benchmarks",
+      "url": "https://github.com/vislupus/llm-coding-benchmarks",
+      "firstSeen": "2026-12-12T18:55:34+00:00"
+    },
+    {
       "id": "github:VissotoFlavio/mysql-mcp-server",
       "category": "github",
       "name": "VissotoFlavio/mysql-mcp-server",
@@ -58310,6 +58568,20 @@
       "name": "vivekiitb2708/agent-function-calling-benchmark",
       "url": "https://github.com/vivekiitb2708/agent-function-calling-benchmark",
       "firstSeen": "2026-12-08T15:55:21+00:00"
+    },
+    {
+      "id": "github:vivekiitb2708/llm-evaluation-lab-v2",
+      "category": "github",
+      "name": "vivekiitb2708/llm-evaluation-lab-v2",
+      "url": "https://github.com/vivekiitb2708/llm-evaluation-lab-v2",
+      "firstSeen": "2026-12-12T18:55:34+00:00"
+    },
+    {
+      "id": "github:vivekiitb2708/llm-factuality-auditor",
+      "category": "github",
+      "name": "vivekiitb2708/llm-factuality-auditor",
+      "url": "https://github.com/vivekiitb2708/llm-factuality-auditor",
+      "firstSeen": "2026-12-12T18:55:34+00:00"
     },
     {
       "id": "github:vivekkasturi/agentic-travel-planner",
@@ -59255,6 +59527,13 @@
       "name": "xcl1989/CrabAgent",
       "url": "https://github.com/xcl1989/CrabAgent",
       "firstSeen": "2026-10-27T15:56:21+00:00"
+    },
+    {
+      "id": "github:xedotech/project-ymir",
+      "category": "github",
+      "name": "xedotech/project-ymir",
+      "url": "https://github.com/xedotech/project-ymir",
+      "firstSeen": "2026-12-12T18:55:34+00:00"
     },
     {
       "id": "github:XelWorks/JobGraph",
@@ -65296,6 +65575,13 @@
       "name": "lakshay57112/agents-course-final-agent",
       "url": "https://huggingface.co/lakshay57112/agents-course-final-agent",
       "firstSeen": "2026-11-12T08:52:53+00:00"
+    },
+    {
+      "id": "models:language-ml-lab/translation-azb-fa",
+      "category": "models",
+      "name": "language-ml-lab/translation-azb-fa",
+      "url": "https://huggingface.co/language-ml-lab/translation-azb-fa",
+      "firstSeen": "2026-12-12T18:55:34+00:00"
     },
     {
       "id": "models:latentastronaut/open-vision-banana-comfyui",
@@ -76089,9 +76375,9 @@
   "cloud": {
     "agent": "Éclaireur NOVENS CORE",
     "execution": "GitHub Actions",
-    "lastMissionAt": "2026-12-12T03:38:33+00:00",
+    "lastMissionAt": "2026-12-12T18:55:34+00:00",
     "missionStatus": "succès",
-    "newResources": 93,
+    "newResources": 40,
     "errors": 0,
     "nextScheduled": "Toutes les 10 minutes si GitHub Actions disponible",
     "machineIndependence": true
@@ -76102,10 +76388,10 @@
       "title": "Classer des modèles IA par tâche et licence déclarée",
       "status": "validated",
       "validatedAt": "2026-10-27T13:09:45+00:00",
-      "lastPracticedAt": "2026-12-12T03:38:50+00:00",
-      "practiceCount": 364,
+      "lastPracticedAt": "2026-12-12T18:55:49+00:00",
+      "practiceCount": 366,
       "proofPath": "evidence/hf-model-task-classification-v1.json",
-      "proofSha256": "a8b5ed8e997e80e67aea084e79fd67bca8efe9f7dbea3c82cc881d21e7778cbb",
+      "proofSha256": "4a1b4df57b2d8710fd7d6800df099d788e45c6cf6befeaf083d673153e22383d",
       "resourcesTested": [
         "https://huggingface.co/agentionai/Qwen3.8-27B-AP-GGUF",
         "https://huggingface.co/agentionai/Signal-3.8-27B",
@@ -76470,7 +76756,9 @@
         "https://huggingface.co/pyannote/overlapped-speech-detection",
         "https://huggingface.co/qaqab/Qwen3.8-27B-Uncensored-Q4_K_M-Vision-GGUF",
         "https://huggingface.co/Rakushaking/Qwen3-4b-SFT-Agent-d10",
-        "https://huggingface.co/RedHatAI/bge-reranker-v2-m3"
+        "https://huggingface.co/RedHatAI/bge-reranker-v2-m3",
+        "https://huggingface.co/Respair/Tsukasa_Speech",
+        "https://huggingface.co/ryderwishart/chantless-icl-translation-gguf"
       ]
     },
     {
@@ -76716,10 +77004,10 @@
       "title": "Diagnostiquer le runtime de démonstrations IA",
       "status": "validated",
       "validatedAt": "2026-10-27T13:09:45+00:00",
-      "lastPracticedAt": "2026-12-12T03:38:50+00:00",
-      "practiceCount": 530,
+      "lastPracticedAt": "2026-12-12T18:55:49+00:00",
+      "practiceCount": 532,
       "proofPath": "evidence/hf-space-runtime-diagnostics-v1.json",
-      "proofSha256": "1a460a2b873eb27475975df255003471be28d64464cacac9c32a633b115d73ea",
+      "proofSha256": "555a00a4c79508832d80bfb632236461979556192ba48e6886fcb5d17d9f667d",
       "resourcesTested": [
         "https://huggingface.co/spaces/Aarya003/Financial-Analyst-Agent",
         "https://huggingface.co/spaces/AceVikings/repro-learning-human-robot-collaboration-via-heterogeneous-agent-lyapunov-policy-optimizatio",
@@ -77250,7 +77538,9 @@
         "https://huggingface.co/spaces/Ragio/endometrial_disease_prediction",
         "https://huggingface.co/spaces/Ragio/survival",
         "https://huggingface.co/spaces/Kishorekumarl/Multi-AgentCustomer-Support",
-        "https://huggingface.co/spaces/lewtun/scaling-rl-from-one-agent-to-many"
+        "https://huggingface.co/spaces/lewtun/scaling-rl-from-one-agent-to-many",
+        "https://huggingface.co/spaces/llamaindex/ocria-nano-1",
+        "https://huggingface.co/spaces/LoneWolfgang/Abalone-RAG-Demo"
       ]
     },
     {
@@ -85114,14 +85404,32 @@
       }
     },
     {
+      "id": "dataset:CyberMax-tools/kevscope-cve-kev-epss-daily",
+      "title": "Lire le dataset CyberMax-tools/kevscope-cve-kev-epss-daily",
+      "status": "validated",
+      "validatedAt": "2026-12-12T03:38:54+00:00",
+      "proofPath": "evidence/hf-dataset-sample-ingestion-v1.json",
+      "proofSha256": "da7315d8e0e2799f62d5904b7526b20647b0a3b11d60185455e952c8e62cf8c0",
+      "resourcesTested": [
+        "https://huggingface.co/datasets/CyberMax-tools/kevscope-cve-kev-epss-daily"
+      ],
+      "practiceCount": 1,
+      "handler": "hf-dataset-sample-readonly",
+      "scope": "read-only-dataset-sampling",
+      "call": {
+        "tool": "novens_capabilities_invoke",
+        "capability_id": "dataset:CyberMax-tools/kevscope-cve-kev-epss-daily"
+      }
+    },
+    {
       "id": "github-repository-technical-audit-v1",
       "title": "Analyser techniquement un dépôt GitHub public",
       "status": "validated",
       "validatedAt": "2026-10-27T12:30:54+00:00",
-      "lastPracticedAt": "2026-12-12T03:38:42+00:00",
-      "practiceCount": 494,
+      "lastPracticedAt": "2026-12-12T18:55:43+00:00",
+      "practiceCount": 496,
       "proofPath": "evidence/github-repository-audit.json",
-      "proofSha256": "8643119260fce822635d59835a5212a0bb026a455c8cf511af7efc695904354d",
+      "proofSha256": "7aacd7076212312888d6bd05d584cd2af76630e010314de9445f9d0780da449c",
       "resourcesTested": [
         "https://github.com/0jre/runne",
         "https://github.com/0xMihirK/hercules-mcp",
@@ -85616,310 +85924,13 @@
         "https://github.com/jeffhajewski/quipu",
         "https://github.com/jeffreywlai/meta-ads-mcp",
         "https://github.com/jeffswizz/swizzconcepts-portfolio.",
-        "https://github.com/jegadeesh17/SoftwareEngineeringAgents"
+        "https://github.com/jegadeesh17/SoftwareEngineeringAgents",
+        "https://github.com/JaswanthN-1512/ModelBench-AI",
+        "https://github.com/jcvhrocker-glitch/llm-benchmark-studio"
       ]
-    },
-    {
-      "id": "dataset:CyberMax-tools/kevscope-cve-kev-epss-daily",
-      "title": "Lire le dataset CyberMax-tools/kevscope-cve-kev-epss-daily",
-      "status": "validated",
-      "validatedAt": "2026-12-12T03:38:54+00:00",
-      "proofPath": "evidence/hf-dataset-sample-ingestion-v1.json",
-      "proofSha256": "da7315d8e0e2799f62d5904b7526b20647b0a3b11d60185455e952c8e62cf8c0",
-      "resourcesTested": [
-        "https://huggingface.co/datasets/CyberMax-tools/kevscope-cve-kev-epss-daily"
-      ],
-      "practiceCount": 1,
-      "handler": "hf-dataset-sample-readonly",
-      "scope": "read-only-dataset-sampling",
-      "call": {
-        "tool": "novens_capabilities_invoke",
-        "capability_id": "dataset:CyberMax-tools/kevscope-cve-kev-epss-daily"
-      }
     }
   ],
   "capabilityTrials": [
-    {
-      "date": "2026-12-03T19:53:01+00:00",
-      "skillId": "github-repository-technical-audit-v1",
-      "result": "reinforced",
-      "reportsPassed": 2,
-      "reportsRequired": 1,
-      "totalVerifiedExercises": 465,
-      "failures": [
-        {
-          "repository": "janessa2297/make-automation-projects",
-          "reason": "ValueError"
-        },
-        {
-          "repository": "janessa2297/zapier-automation-projects",
-          "reason": "ValueError"
-        },
-        {
-          "repository": "janinelurenana/banking-fraud-detection-analytics",
-          "reason": "ValueError"
-        },
-        {
-          "repository": "jarredkotzin/saddlepartners",
-          "reason": "HTTPError"
-        },
-        {
-          "repository": "jashminkrdas1985/healthcare_agent",
-          "reason": "ValueError"
-        },
-        {
-          "repository": "JasonExumeDS/ai-document-retrieval",
-          "reason": "ValueError"
-        },
-        {
-          "repository": "jasonphillip/tychon-quantum-sensing",
-          "reason": "ValueError"
-        },
-        {
-          "repository": "jasoos-labs/releases",
-          "reason": "ValueError"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-03T19:53:10+00:00",
-      "skillId": "hf-model-task-classification-v1",
-      "result": "reinforced",
-      "reportsPassed": 2,
-      "reportsRequired": 1,
-      "totalVerifiedExercises": 327,
-      "failures": [
-        {
-          "id": "SuperAI2-Machima/mt5-small-translation_english-thai",
-          "reason": "ValueError"
-        },
-        {
-          "id": "SuperAI2-Machima/mt5-small-translation_thai-english",
-          "reason": "ValueError"
-        },
-        {
-          "id": "surajvbangera/mediclaim_embedding",
-          "reason": "ValueError"
-        },
-        {
-          "id": "SvyatoslavA/model_awara_text_classification",
-          "reason": "ValueError"
-        },
-        {
-          "id": "Swing/text_generation",
-          "reason": "ValueError"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-03T19:53:10+00:00",
-      "skillId": "hf-dataset-usage-assessment-v1",
-      "result": "reinforced",
-      "reportsPassed": 1,
-      "reportsRequired": 1,
-      "totalVerifiedExercises": 212,
-      "failures": [
-        {
-          "id": "PaulineSanchez/Translation_words_and_sentences_english_french",
-          "reason": "ValueError"
-        },
-        {
-          "id": "pinecone/yt-transcriptions",
-          "reason": "ValueError"
-        },
-        {
-          "id": "pku-pcni-lab/Multi-modal_dataset_for_Multi-Vehicle_Sensing_Aided_Precoding",
-          "reason": "ValueError"
-        },
-        {
-          "id": "PleIAs/French-PD-Newspapers",
-          "reason": "ValueError"
-        },
-        {
-          "id": "PleIAs/French-Science-Commons",
-          "reason": "ValueError"
-        },
-        {
-          "id": "pnadel/npi_all_transcripts",
-          "reason": "ValueError"
-        },
-        {
-          "id": "pnadel/npi_transcripts_index",
-          "reason": "ValueError"
-        },
-        {
-          "id": "ponzimaxi/transcriptions",
-          "reason": "ValueError"
-        },
-        {
-          "id": "Poulpidot/FrenchHateSpeechSuperset",
-          "reason": "ValueError"
-        },
-        {
-          "id": "pranjali97/french_translated_snli",
-          "reason": "ValueError"
-        },
-        {
-          "id": "PranjayK/AI-in-Accounting",
-          "reason": "ValueError"
-        },
-        {
-          "id": "prince-canuma/accentsDB-with-transcripts",
-          "reason": "ValueError"
-        },
-        {
-          "id": "procit005/vehicles1",
-          "reason": "HTTPError"
-        },
-        {
-          "id": "procit005/vehicles11",
-          "reason": "HTTPError"
-        },
-        {
-          "id": "procit005/vehicles12",
-          "reason": "HTTPError"
-        },
-        {
-          "id": "psetinek/3Blue1Brown_transcripts",
-          "reason": "ValueError"
-        },
-        {
-          "id": "pvisnrt/french-snli",
-          "reason": "ValueError"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-03T19:53:10+00:00",
-      "skillId": "hf-space-runtime-diagnostics-v1",
-      "result": "reinforced",
-      "reportsPassed": 2,
-      "reportsRequired": 1,
-      "totalVerifiedExercises": 492,
-      "failures": [
-        {
-          "id": "muddasser/Memory_Augmented_RAG",
-          "reason": "HTTPError"
-        },
-        {
-          "id": "nezuhub/ai-agent",
-          "reason": "HTTPError"
-        },
-        {
-          "id": "NITISHRG15102007/rag-context-optimizer",
-          "reason": "JSONDecodeError"
-        },
-        {
-          "id": "Princemauryabsdhsff/prince-hermes-agent",
-          "reason": "HTTPError"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-03T19:53:14+00:00",
-      "skillId": "hf-dataset-sample-ingestion-v1",
-      "result": "reinforced",
-      "reportsPassed": 1,
-      "reportsRequired": 1,
-      "failedResources": [
-        {
-          "id": "hf-doc-build/doc-build-dev",
-          "error": "HTTPError",
-          "detail": "HTTP Error 501: Not Implemented"
-        },
-        {
-          "id": "hkust-nlp/Toolathlon",
-          "error": "HTTPError",
-          "detail": "HTTP Error 401: Unauthorized"
-        },
-        {
-          "id": "honlzl/invoice",
-          "error": "HTTPError",
-          "detail": "HTTP Error 501: Not Implemented"
-        },
-        {
-          "id": "hyacinthum/Vehicle_Dataset",
-          "error": "HTTPError",
-          "detail": "HTTP Error 501: Not Implemented"
-        },
-        {
-          "id": "irds/msmarco-document",
-          "error": "HTTPError",
-          "detail": "HTTP Error 501: Not Implemented"
-        },
-        {
-          "id": "irds/msmarco-document-v2",
-          "error": "HTTPError",
-          "detail": "HTTP Error 501: Not Implemented"
-        },
-        {
-          "id": "irds/msmarco-document-v2_trec-dl-2019",
-          "error": "HTTPError",
-          "detail": "HTTP Error 501: Not Implemented"
-        },
-        {
-          "id": "irds/msmarco-document-v2_trec-dl-2019_judged",
-          "error": "HTTPError",
-          "detail": "HTTP Error 501: Not Implemented"
-        },
-        {
-          "id": "irds/msmarco-document-v2_trec-dl-2020",
-          "error": "HTTPError",
-          "detail": "HTTP Error 501: Not Implemented"
-        },
-        {
-          "id": "irds/msmarco-document-v2_trec-dl-2020_judged",
-          "error": "HTTPError",
-          "detail": "HTTP Error 501: Not Implemented"
-        },
-        {
-          "id": "irds/msmarco-document_trec-dl-hard",
-          "error": "HTTPError",
-          "detail": "HTTP Error 501: Not Implemented"
-        },
-        {
-          "id": "irds/msmarco-document_trec-dl-hard_fold1",
-          "error": "HTTPError",
-          "detail": "HTTP Error 501: Not Implemented"
-        },
-        {
-          "id": "irds/msmarco-document_trec-dl-hard_fold2",
-          "error": "HTTPError",
-          "detail": "HTTP Error 501: Not Implemented"
-        },
-        {
-          "id": "irds/msmarco-document_trec-dl-hard_fold3",
-          "error": "HTTPError",
-          "detail": "HTTP Error 501: Not Implemented"
-        },
-        {
-          "id": "irds/msmarco-document_trec-dl-hard_fold4",
-          "error": "HTTPError",
-          "detail": "HTTP Error 501: Not Implemented"
-        },
-        {
-          "id": "irds/msmarco-document_trec-dl-hard_fold5",
-          "error": "HTTPError",
-          "detail": "HTTP Error 501: Not Implemented"
-        },
-        {
-          "id": "ITNovaML/invoices-donut-data-v1",
-          "error": "HTTPError",
-          "detail": "HTTP Error 401: Unauthorized"
-        },
-        {
-          "id": "ituperceptron/turkish-tool-calling",
-          "error": "HTTPError",
-          "detail": "HTTP Error 422: Unprocessable Content"
-        },
-        {
-          "id": "jaimal-test/test-transcript",
-          "error": "HTTPError",
-          "detail": "HTTP Error 501: Not Implemented"
-        }
-      ],
-      "totalVerifiedExercises": 400
-    },
     {
       "date": "2026-12-04T10:02:08+00:00",
       "skillId": "github-repository-technical-audit-v1",
@@ -91241,25 +91252,294 @@
         }
       ],
       "totalVerifiedExercises": 414
+    },
+    {
+      "date": "2026-12-12T18:55:43+00:00",
+      "skillId": "github-repository-technical-audit-v1",
+      "result": "reinforced",
+      "reportsPassed": 2,
+      "reportsRequired": 1,
+      "totalVerifiedExercises": 496,
+      "failures": [
+        {
+          "repository": "jarredkotzin/saddlepartners",
+          "reason": "HTTPError"
+        },
+        {
+          "repository": "jashminkrdas1985/healthcare_agent",
+          "reason": "ValueError"
+        },
+        {
+          "repository": "JasonExumeDS/ai-document-retrieval",
+          "reason": "ValueError"
+        },
+        {
+          "repository": "jasonphillip/tychon-quantum-sensing",
+          "reason": "ValueError"
+        },
+        {
+          "repository": "jasoos-labs/releases",
+          "reason": "ValueError"
+        },
+        {
+          "repository": "jaydubya818/factory-pilot",
+          "reason": "ValueError"
+        },
+        {
+          "repository": "jayeshmahawer/awesome-ai-automation-tools",
+          "reason": "ValueError"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-12T18:55:49+00:00",
+      "skillId": "hf-model-task-classification-v1",
+      "result": "reinforced",
+      "reportsPassed": 2,
+      "reportsRequired": 1,
+      "totalVerifiedExercises": 366,
+      "failures": [
+        {
+          "id": "raicoon2k/Qwen3.5-9B-MTP-SWE-Agent-GGUF",
+          "reason": "ValueError"
+        },
+        {
+          "id": "rayschwartz/new-text-classifications",
+          "reason": "ValueError"
+        },
+        {
+          "id": "rayschwartz/text-classification",
+          "reason": "ValueError"
+        },
+        {
+          "id": "rhaymison/transcription-portuguese-legal-whisper-peft",
+          "reason": "ValueError"
+        },
+        {
+          "id": "RMSnow/SpeechJudge-GRM",
+          "reason": "ValueError"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-12T18:55:49+00:00",
+      "skillId": "hf-dataset-usage-assessment-v1",
+      "result": "no-new-evidence",
+      "reportsPassed": 0,
+      "reportsRequired": 1,
+      "totalVerifiedExercises": 226,
+      "failures": [
+        {
+          "id": "matallanas/yannic-kilcher-transcript",
+          "reason": "ValueError"
+        },
+        {
+          "id": "matallanas/yannick-kilcher-transcript-wav",
+          "reason": "ValueError"
+        },
+        {
+          "id": "materials-toolkits/materials-project",
+          "reason": "ValueError"
+        },
+        {
+          "id": "maureille/agentic-pcap",
+          "reason": "JSONDecodeError"
+        },
+        {
+          "id": "Maurus/ToolBench",
+          "reason": "ValueError"
+        },
+        {
+          "id": "MaxDevv/real-pi-coding-agent-traces-sessions",
+          "reason": "ValueError"
+        },
+        {
+          "id": "MaziyarPanahi/Jev-Agent-Tool-Decisions-180K",
+          "reason": "ValueError"
+        },
+        {
+          "id": "MaziyarPanahi/Jev-Agent-Trace-Audit-100K",
+          "reason": "ValueError"
+        },
+        {
+          "id": "McGill-NLP/agent-reward-bench",
+          "reason": "JSONDecodeError"
+        },
+        {
+          "id": "mdahba/noor_professional_accounting",
+          "reason": "ValueError"
+        },
+        {
+          "id": "mesolitica/google-image-malaysian-vehicle-dedup",
+          "reason": "ValueError"
+        },
+        {
+          "id": "mesolitica/google-image-malaysian-vehicle-synthetic-qa",
+          "reason": "ValueError"
+        },
+        {
+          "id": "michsethowusu/bambara-french_sentence-pairs",
+          "reason": "ValueError"
+        },
+        {
+          "id": "michsethowusu/french-fulah_sentence-pairs",
+          "reason": "ValueError"
+        },
+        {
+          "id": "michsethowusu/french-lingala_sentence-pairs",
+          "reason": "ValueError"
+        },
+        {
+          "id": "Mikivis/AgentPlanningbBenchmark",
+          "reason": "ValueError"
+        },
+        {
+          "id": "mikuhhn1239/novel-agent-sft-dataset",
+          "reason": "JSONDecodeError"
+        },
+        {
+          "id": "Minbyul/AgentMercury-corpus-all",
+          "reason": "ValueError"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-12T18:55:49+00:00",
+      "skillId": "hf-space-runtime-diagnostics-v1",
+      "result": "reinforced",
+      "reportsPassed": 2,
+      "reportsRequired": 1,
+      "totalVerifiedExercises": 532,
+      "failures": []
+    },
+    {
+      "date": "2026-12-12T18:55:55+00:00",
+      "skillId": "hf-dataset-sample-ingestion-v1",
+      "result": "no-new-evidence",
+      "reportsPassed": 0,
+      "reportsRequired": 1,
+      "failedResources": [
+        {
+          "id": "CCRss/agents-as-jds-llm-data",
+          "error": "HTTPError",
+          "detail": "HTTP Error 401: Unauthorized"
+        },
+        {
+          "id": "chainyo/rvl-cdip-invoice",
+          "error": "HTTPError",
+          "detail": "HTTP Error 422: Unprocessable Content"
+        },
+        {
+          "id": "Chennzi/agentic-forecasting-results",
+          "error": "HTTPError",
+          "detail": "HTTP Error 401: Unauthorized"
+        },
+        {
+          "id": "clem/autonlp-data-french_word_detection",
+          "error": "HTTPError",
+          "detail": "HTTP Error 501: Not Implemented"
+        },
+        {
+          "id": "ClimatePolicyRadar/all-document-text-data",
+          "error": "HTTPError",
+          "detail": "HTTP Error 401: Unauthorized"
+        },
+        {
+          "id": "clip-benchmark/wds_vtab-kitti_closest_vehicle_distance",
+          "error": "HTTPError",
+          "detail": "HTTP Error 501: Not Implemented"
+        },
+        {
+          "id": "CollovLabs/mm-toolsandbox-traces",
+          "error": "HTTPError",
+          "detail": "HTTP Error 401: Unauthorized"
+        },
+        {
+          "id": "Cooperative-AI-Foundation/inter-agent-influence-eval",
+          "error": "HTTPError",
+          "detail": "HTTP Error 401: Unauthorized"
+        },
+        {
+          "id": "csdc-atl/query-document-retrieval-full",
+          "error": "HTTPError",
+          "detail": "HTTP Error 401: Unauthorized"
+        },
+        {
+          "id": "cx-cmu/agent_trajectories",
+          "error": "HTTPError",
+          "detail": "HTTP Error 401: Unauthorized"
+        },
+        {
+          "id": "dakr-pandas/tool-calling-conversations-mwtxhc00",
+          "error": "HTTPError",
+          "detail": "HTTP Error 401: Unauthorized"
+        },
+        {
+          "id": "danigunawan/invoices-donut-data-v1",
+          "error": "HTTPError",
+          "detail": "HTTP Error 501: Not Implemented"
+        },
+        {
+          "id": "darkknight25/Forensic_Toolkit_Dataset",
+          "error": "HTTPError",
+          "detail": "HTTP Error 501: Not Implemented"
+        },
+        {
+          "id": "DataStudio/OCR_documents_bluir_part_01",
+          "error": "HTTPError",
+          "detail": "HTTP Error 401: Unauthorized"
+        },
+        {
+          "id": "DataStudio/OCR_documents_bluir_part_03",
+          "error": "HTTPError",
+          "detail": "HTTP Error 401: Unauthorized"
+        },
+        {
+          "id": "DatoricAI/computer-use-agent-traces-250k",
+          "error": "HTTPError",
+          "detail": "HTTP Error 401: Unauthorized"
+        },
+        {
+          "id": "deansmile123/Agentic_SLAM",
+          "error": "HTTPError",
+          "detail": "HTTP Error 501: Not Implemented"
+        },
+        {
+          "id": "DeepNLP/Multi-Agents-Parallel-Orchestration-Dataset",
+          "error": "HTTPError",
+          "detail": "HTTP Error 501: Not Implemented"
+        },
+        {
+          "id": "devadilbashir/vehicle-classification",
+          "error": "HTTPError",
+          "detail": "HTTP Error 501: Not Implemented"
+        },
+        {
+          "id": "devjirawat8/Air_Vehicle",
+          "error": "HTTPError",
+          "detail": "HTTP Error 501: Not Implemented"
+        }
+      ],
+      "totalVerifiedExercises": 414
     }
   ],
   "lastCapabilityVerification": {
-    "date": "2026-12-12T03:38:54+00:00",
+    "date": "2026-12-12T18:55:55+00:00",
     "skillId": "hf-dataset-sample-ingestion-v1",
-    "result": "reinforced"
+    "result": "no-new-evidence"
   },
   "discovery": {
-    "cursor": 265,
+    "cursor": 266,
     "capacity": 20000,
-    "lastBatch": 93,
+    "lastBatch": 40,
     "newByCategory": {
-      "github": 67,
-      "models": 0,
-      "datasets": 15,
-      "spaces": 11
+      "github": 36,
+      "models": 1,
+      "datasets": 3,
+      "spaces": 0
     },
     "queriesLastRun": 7,
-    "totalSearchCycles": 265,
+    "totalSearchCycles": 266,
     "lastErrors": []
   },
   "approvedResources": [
