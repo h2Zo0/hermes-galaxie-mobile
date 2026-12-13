@@ -3,7 +3,7 @@
   "title": "Analyser techniquement un dépôt GitHub public",
   "status": "validated",
   "testedAt": "2026-10-27T12:30:54+00:00",
-  "lastPracticedAt": "2026-12-13T07:54:11+00:00",
+  "lastPracticedAt": "2026-12-13T23:35:13+00:00",
   "challenge": "Auditer plusieurs dépôts publics découverts, identifier leur langage dominant et calculer sa part réelle.",
   "method": "GET /repos/{owner}/{repo} et /languages via api.github.com; calcul local vérifié",
   "checksPassed": true,
@@ -8312,6 +8312,37 @@
       "archived": false,
       "starsAtTest": 0,
       "pushedAt": "2026-08-28T18:51:06Z"
+    },
+    {
+      "repository": "Jemil-Patel/Agentic-Research-Copilot",
+      "url": "https://github.com/Jemil-Patel/Agentic-Research-Copilot",
+      "defaultBranch": "main",
+      "primaryLanguage": "Python",
+      "primaryLanguageSharePercent": 77.78,
+      "languageBytes": {
+        "Python": 64154,
+        "JavaScript": 10891,
+        "CSS": 7073,
+        "HTML": 360
+      },
+      "totalLanguageBytes": 82478,
+      "archived": false,
+      "starsAtTest": 0,
+      "pushedAt": "2026-09-30T07:41:49Z"
+    },
+    {
+      "repository": "jenadiusnicholaus/intPay",
+      "url": "https://github.com/jenadiusnicholaus/intPay",
+      "defaultBranch": "main",
+      "primaryLanguage": "Python",
+      "primaryLanguageSharePercent": 100.0,
+      "languageBytes": {
+        "Python": 15507
+      },
+      "totalLanguageBytes": 15507,
+      "archived": false,
+      "starsAtTest": 0,
+      "pushedAt": "2023-06-19T13:49:39Z"
     }
   ],
   "scope": "Lecture et analyse de métadonnées GitHub, sans exécuter de code tiers."
