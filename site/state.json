@@ -1,17 +1,17 @@
 {
   "name": "NOVENS CORE — GALAXIE VIVANTE",
-  "asOf": "2026-12-12T18:55:34+00:00",
-  "polledAt": "2026-12-12T18:55:34+00:00",
-  "resourceCount": 10673,
+  "asOf": "2026-12-13T07:54:04+00:00",
+  "polledAt": "2026-12-13T07:54:04+00:00",
+  "resourceCount": 10701,
   "categoryCounts": {
     "github": 7673,
-    "models": 1277,
-    "datasets": 855,
-    "spaces": 868
+    "models": 1298,
+    "datasets": 857,
+    "spaces": 873
   },
   "verifiedSkills": 419,
   "netProfitEuro": 0.0,
-  "growth24h": 133,
+  "growth24h": 68,
   "history": [
     {
       "date": "2026-10-26T22:30:41+01:00",
@@ -1654,6 +1654,12 @@
     {
       "date": "2026-12-12T18:55:34+00:00",
       "resources": 10673,
+      "verified": 419,
+      "profit": 0.0
+    },
+    {
+      "date": "2026-12-13T07:54:04+00:00",
+      "resources": 10701,
       "verified": 419,
       "profit": 0.0
     }
@@ -7279,6 +7285,20 @@
       "name": "vbokaeian/Vehicles",
       "url": "https://huggingface.co/datasets/vbokaeian/Vehicles",
       "firstSeen": "2026-10-27T15:56:21+00:00"
+    },
+    {
+      "id": "datasets:vedraval/invoice-ocr-donut-eval",
+      "category": "datasets",
+      "name": "vedraval/invoice-ocr-donut-eval",
+      "url": "https://huggingface.co/datasets/vedraval/invoice-ocr-donut-eval",
+      "firstSeen": "2026-12-13T07:54:04+00:00"
+    },
+    {
+      "id": "datasets:vedraval/task3-invoice-ocr-demo",
+      "category": "datasets",
+      "name": "vedraval/task3-invoice-ocr-demo",
+      "url": "https://huggingface.co/datasets/vedraval/task3-invoice-ocr-demo",
+      "firstSeen": "2026-12-13T07:54:04+00:00"
     },
     {
       "id": "datasets:vekkt/french_CEFR",
@@ -62833,6 +62853,13 @@
       "firstSeen": "2026-10-28T19:59:36+00:00"
     },
     {
+      "id": "models:coder543/fluid-speech-pro-glade",
+      "category": "models",
+      "name": "coder543/fluid-speech-pro-glade",
+      "url": "https://huggingface.co/coder543/fluid-speech-pro-glade",
+      "firstSeen": "2026-12-13T07:54:04+00:00"
+    },
+    {
       "id": "models:coder543/nemotron-speech-streaming-en-0.6b-glade",
       "category": "models",
       "name": "coder543/nemotron-speech-streaming-en-0.6b-glade",
@@ -64044,6 +64071,20 @@
       "firstSeen": "2026-12-05T01:37:41+00:00"
     },
     {
+      "id": "models:handy-computer/granite-speech-5.0-470m-turboctc-gguf",
+      "category": "models",
+      "name": "handy-computer/granite-speech-5.0-470m-turboctc-gguf",
+      "url": "https://huggingface.co/handy-computer/granite-speech-5.0-470m-turboctc-gguf",
+      "firstSeen": "2026-12-13T07:54:04+00:00"
+    },
+    {
+      "id": "models:handy-computer/granite-speech-5.0-470m-turboctc-nc-gguf",
+      "category": "models",
+      "name": "handy-computer/granite-speech-5.0-470m-turboctc-nc-gguf",
+      "url": "https://huggingface.co/handy-computer/granite-speech-5.0-470m-turboctc-nc-gguf",
+      "firstSeen": "2026-12-13T07:54:04+00:00"
+    },
+    {
       "id": "models:haoheliu/audiosr_speech",
       "category": "models",
       "name": "haoheliu/audiosr_speech",
@@ -64247,6 +64288,13 @@
       "firstSeen": "2026-10-30T18:47:13+00:00"
     },
     {
+      "id": "models:Horizon-Labs/multilingual-hate-speech-base",
+      "category": "models",
+      "name": "Horizon-Labs/multilingual-hate-speech-base",
+      "url": "https://huggingface.co/Horizon-Labs/multilingual-hate-speech-base",
+      "firstSeen": "2026-12-13T07:54:04+00:00"
+    },
+    {
       "id": "models:Horizon-Labs/multilingual-reranker-base",
       "category": "models",
       "name": "Horizon-Labs/multilingual-reranker-base",
@@ -64324,6 +64372,13 @@
       "firstSeen": "2026-11-25T18:11:13+00:00"
     },
     {
+      "id": "models:Hui519/speechllm-as-judge-qwen25omni",
+      "category": "models",
+      "name": "Hui519/speechllm-as-judge-qwen25omni",
+      "url": "https://huggingface.co/Hui519/speechllm-as-judge-qwen25omni",
+      "firstSeen": "2026-12-13T07:54:04+00:00"
+    },
+    {
       "id": "models:huihui-ai/Huihui-DeepSeek-V4-Flash-Vision-Exp-abliterated-GGUF",
       "category": "models",
       "name": "huihui-ai/Huihui-DeepSeek-V4-Flash-Vision-Exp-abliterated-GGUF",
@@ -64392,6 +64447,13 @@
       "name": "IAmFlyingMonkey/roberta-base-model-korean-text-tag-classification",
       "url": "https://huggingface.co/IAmFlyingMonkey/roberta-base-model-korean-text-tag-classification",
       "firstSeen": "2026-11-01T18:36:21+00:00"
+    },
+    {
+      "id": "models:ibm-granite/granite-4.0-1b-speech",
+      "category": "models",
+      "name": "ibm-granite/granite-4.0-1b-speech",
+      "url": "https://huggingface.co/ibm-granite/granite-4.0-1b-speech",
+      "firstSeen": "2026-12-13T07:54:04+00:00"
     },
     {
       "id": "models:ibm-granite/granite-4.0-3b-vision",
@@ -64478,6 +64540,20 @@
       "firstSeen": "2026-10-27T13:28:19+00:00"
     },
     {
+      "id": "models:ibm-granite/granite-speech-3.2-8b",
+      "category": "models",
+      "name": "ibm-granite/granite-speech-3.2-8b",
+      "url": "https://huggingface.co/ibm-granite/granite-speech-3.2-8b",
+      "firstSeen": "2026-12-13T07:54:04+00:00"
+    },
+    {
+      "id": "models:ibm-granite/granite-speech-3.3-2b",
+      "category": "models",
+      "name": "ibm-granite/granite-speech-3.3-2b",
+      "url": "https://huggingface.co/ibm-granite/granite-speech-3.3-2b",
+      "firstSeen": "2026-12-13T07:54:04+00:00"
+    },
+    {
       "id": "models:ibm-granite/granite-speech-3.3-8b",
       "category": "models",
       "name": "ibm-granite/granite-speech-3.3-8b",
@@ -64490,6 +64566,13 @@
       "name": "ibm-granite/granite-speech-4.1-2b",
       "url": "https://huggingface.co/ibm-granite/granite-speech-4.1-2b",
       "firstSeen": "2026-11-13T18:06:01+00:00"
+    },
+    {
+      "id": "models:ibm-granite/granite-speech-4.1-2b-GGUF",
+      "category": "models",
+      "name": "ibm-granite/granite-speech-4.1-2b-GGUF",
+      "url": "https://huggingface.co/ibm-granite/granite-speech-4.1-2b-GGUF",
+      "firstSeen": "2026-12-13T07:54:04+00:00"
     },
     {
       "id": "models:ibm-granite/granite-speech-4.1-2b-nar",
@@ -64833,6 +64916,13 @@
       "name": "JamieBradfield/Spark-X2.6-4B-AgentFast",
       "url": "https://huggingface.co/JamieBradfield/Spark-X2.6-4B-AgentFast",
       "firstSeen": "2026-11-07T19:23:33+00:00"
+    },
+    {
+      "id": "models:janek230806/visec-speechcue-lora",
+      "category": "models",
+      "name": "janek230806/visec-speechcue-lora",
+      "url": "https://huggingface.co/janek230806/visec-speechcue-lora",
+      "firstSeen": "2026-12-13T07:54:04+00:00"
     },
     {
       "id": "models:Jaume/gemma-2b-embeddings",
@@ -65472,6 +65562,13 @@
       "firstSeen": "2026-10-27T17:17:41+00:00"
     },
     {
+      "id": "models:kitsumed/yolov8m_seg-speech-bubble",
+      "category": "models",
+      "name": "kitsumed/yolov8m_seg-speech-bubble",
+      "url": "https://huggingface.co/kitsumed/yolov8m_seg-speech-bubble",
+      "firstSeen": "2026-12-13T07:54:04+00:00"
+    },
+    {
       "id": "models:KRAFTON/A.X-K2-Raon-Speech-21B-A3B",
       "category": "models",
       "name": "KRAFTON/A.X-K2-Raon-Speech-21B-A3B",
@@ -65554,6 +65651,13 @@
       "name": "lablup/GLM-5.3-Flash-DFlash2-Agentic",
       "url": "https://huggingface.co/lablup/GLM-5.3-Flash-DFlash2-Agentic",
       "firstSeen": "2026-11-25T07:39:10+00:00"
+    },
+    {
+      "id": "models:laion/larger_clap_music_and_speech",
+      "category": "models",
+      "name": "laion/larger_clap_music_and_speech",
+      "url": "https://huggingface.co/laion/larger_clap_music_and_speech",
+      "firstSeen": "2026-12-13T07:54:04+00:00"
     },
     {
       "id": "models:laion/speech-artifact-detectors",
@@ -66858,6 +66962,20 @@
       "firstSeen": "2026-11-04T16:22:58+00:00"
     },
     {
+      "id": "models:NAMAA-Space/Cohere-Speech-Tashkeel-3",
+      "category": "models",
+      "name": "NAMAA-Space/Cohere-Speech-Tashkeel-3",
+      "url": "https://huggingface.co/NAMAA-Space/Cohere-Speech-Tashkeel-3",
+      "firstSeen": "2026-12-13T07:54:04+00:00"
+    },
+    {
+      "id": "models:NAMAA-Space/Cohere-Speech-Tashkeel-3-Nano",
+      "category": "models",
+      "name": "NAMAA-Space/Cohere-Speech-Tashkeel-3-Nano",
+      "url": "https://huggingface.co/NAMAA-Space/Cohere-Speech-Tashkeel-3-Nano",
+      "firstSeen": "2026-12-13T07:54:04+00:00"
+    },
+    {
       "id": "models:Nampfiev1995/pvad-speechbrain-ft",
       "category": "models",
       "name": "Nampfiev1995/pvad-speechbrain-ft",
@@ -67255,6 +67373,13 @@
       "name": "OfflineBase/Nemotron-3.5-Bolt-E4B-Vision-GGUF",
       "url": "https://huggingface.co/OfflineBase/Nemotron-3.5-Bolt-E4B-Vision-GGUF",
       "firstSeen": "2026-11-03T01:11:18+00:00"
+    },
+    {
+      "id": "models:ogkalu/comic-speech-bubble-detector-yolov8m",
+      "category": "models",
+      "name": "ogkalu/comic-speech-bubble-detector-yolov8m",
+      "url": "https://huggingface.co/ogkalu/comic-speech-bubble-detector-yolov8m",
+      "firstSeen": "2026-12-13T07:54:04+00:00"
     },
     {
       "id": "models:ohadlanger/signwriting_transcription_repo",
@@ -68440,11 +68565,25 @@
       "firstSeen": "2026-11-15T20:13:57+00:00"
     },
     {
+      "id": "models:sarulab-speech/MT-Sidon",
+      "category": "models",
+      "name": "sarulab-speech/MT-Sidon",
+      "url": "https://huggingface.co/sarulab-speech/MT-Sidon",
+      "firstSeen": "2026-12-13T07:54:04+00:00"
+    },
+    {
       "id": "models:sarulab-speech/sidon-v0.1",
       "category": "models",
       "name": "sarulab-speech/sidon-v0.1",
       "url": "https://huggingface.co/sarulab-speech/sidon-v0.1",
       "firstSeen": "2026-11-04T16:22:58+00:00"
+    },
+    {
+      "id": "models:sarulab-speech/SpatialCLAP",
+      "category": "models",
+      "name": "sarulab-speech/SpatialCLAP",
+      "url": "https://huggingface.co/sarulab-speech/SpatialCLAP",
+      "firstSeen": "2026-12-13T07:54:04+00:00"
     },
     {
       "id": "models:sarulab-speech/UTMOST",
@@ -68900,6 +69039,20 @@
       "name": "sonic-speech/parakeet-tdt-0.6b-v3",
       "url": "https://huggingface.co/sonic-speech/parakeet-tdt-0.6b-v3",
       "firstSeen": "2026-11-04T16:22:58+00:00"
+    },
+    {
+      "id": "models:speech-uk/frame-vad-marblenet-v2.0-ft-uk-ru-en",
+      "category": "models",
+      "name": "speech-uk/frame-vad-marblenet-v2.0-ft-uk-ru-en",
+      "url": "https://huggingface.co/speech-uk/frame-vad-marblenet-v2.0-ft-uk-ru-en",
+      "firstSeen": "2026-12-13T07:54:04+00:00"
+    },
+    {
+      "id": "models:speech-uk/w2v-bert-v6",
+      "category": "models",
+      "name": "speech-uk/w2v-bert-v6",
+      "url": "https://huggingface.co/speech-uk/w2v-bert-v6",
+      "firstSeen": "2026-12-13T07:54:04+00:00"
     },
     {
       "id": "models:SpeechAntiSpoofingBenchmarks/random-baseline-asas",
@@ -69777,6 +69930,13 @@
       "firstSeen": "2026-11-17T14:39:06+00:00"
     },
     {
+      "id": "models:vertox-ai/speech-text-data-aligners",
+      "category": "models",
+      "name": "vertox-ai/speech-text-data-aligners",
+      "url": "https://huggingface.co/vertox-ai/speech-text-data-aligners",
+      "firstSeen": "2026-12-13T07:54:04+00:00"
+    },
+    {
       "id": "models:vespa-engine/embeddinggemma-2-ONNX",
       "category": "models",
       "name": "vespa-engine/embeddinggemma-2-ONNX",
@@ -69796,6 +69956,13 @@
       "name": "vesteinn/german-icelandic-translation",
       "url": "https://huggingface.co/vesteinn/german-icelandic-translation",
       "firstSeen": "2026-10-27T15:56:21+00:00"
+    },
+    {
+      "id": "models:vidit04/boring-speech",
+      "category": "models",
+      "name": "vidit04/boring-speech",
+      "url": "https://huggingface.co/vidit04/boring-speech",
+      "firstSeen": "2026-12-13T07:54:04+00:00"
     },
     {
       "id": "models:VietAI/envit5-translation",
@@ -72689,6 +72856,13 @@
       "firstSeen": "2026-12-01T04:56:37+00:00"
     },
     {
+      "id": "spaces:hugging-apps/himalaya-ocr",
+      "category": "spaces",
+      "name": "hugging-apps/himalaya-ocr",
+      "url": "https://huggingface.co/spaces/hugging-apps/himalaya-ocr",
+      "firstSeen": "2026-12-13T07:54:04+00:00"
+    },
+    {
       "id": "spaces:hugging-apps/jdopensource-joyai-video-edit",
       "category": "spaces",
       "name": "hugging-apps/jdopensource-joyai-video-edit",
@@ -72981,6 +73155,13 @@
       "name": "Isra1122/agentshield-kya-gatekeeper",
       "url": "https://huggingface.co/spaces/Isra1122/agentshield-kya-gatekeeper",
       "firstSeen": "2026-11-20T01:12:16+00:00"
+    },
+    {
+      "id": "spaces:ivrit-ai/hebrew-handwriting-ocr-leaderboard",
+      "category": "spaces",
+      "name": "ivrit-ai/hebrew-handwriting-ocr-leaderboard",
+      "url": "https://huggingface.co/spaces/ivrit-ai/hebrew-handwriting-ocr-leaderboard",
+      "firstSeen": "2026-12-13T07:54:04+00:00"
     },
     {
       "id": "spaces:ivrit-ai/hebrew-transcription-leaderboard",
@@ -73830,6 +74011,13 @@
       "firstSeen": "2026-10-27T15:21:32+00:00"
     },
     {
+      "id": "spaces:mrrtmob/kiri-ocr",
+      "category": "spaces",
+      "name": "mrrtmob/kiri-ocr",
+      "url": "https://huggingface.co/spaces/mrrtmob/kiri-ocr",
+      "firstSeen": "2026-12-13T07:54:04+00:00"
+    },
+    {
       "id": "spaces:msapp30/Sewer_Systems_Automation",
       "category": "spaces",
       "name": "msapp30/Sewer_Systems_Automation",
@@ -74488,6 +74676,13 @@
       "firstSeen": "2026-10-27T13:09:33+00:00"
     },
     {
+      "id": "spaces:prithivMLmods/DeepSeek-OCR-2-Unlimited-OCR",
+      "category": "spaces",
+      "name": "prithivMLmods/DeepSeek-OCR-2-Unlimited-OCR",
+      "url": "https://huggingface.co/spaces/prithivMLmods/DeepSeek-OCR-2-Unlimited-OCR",
+      "firstSeen": "2026-12-13T07:54:04+00:00"
+    },
+    {
       "id": "spaces:prithivMLmods/GLM-OCR-Demo",
       "category": "spaces",
       "name": "prithivMLmods/GLM-OCR-Demo",
@@ -75053,6 +75248,13 @@
       "name": "RobotJelly/Text_Or_Image-To-Image_Search",
       "url": "https://huggingface.co/spaces/RobotJelly/Text_Or_Image-To-Image_Search",
       "firstSeen": "2026-10-27T16:16:41+00:00"
+    },
+    {
+      "id": "spaces:Rohmsdje/ocria-nano-1-demo",
+      "category": "spaces",
+      "name": "Rohmsdje/ocria-nano-1-demo",
+      "url": "https://huggingface.co/spaces/Rohmsdje/ocria-nano-1-demo",
+      "firstSeen": "2026-12-13T07:54:04+00:00"
     },
     {
       "id": "spaces:Ron0420/EfficientNetV2_Deepfakes_Video_Detector",
@@ -76375,9 +76577,9 @@
   "cloud": {
     "agent": "Éclaireur NOVENS CORE",
     "execution": "GitHub Actions",
-    "lastMissionAt": "2026-12-12T18:55:34+00:00",
+    "lastMissionAt": "2026-12-13T07:54:04+00:00",
     "missionStatus": "succès",
-    "newResources": 40,
+    "newResources": 28,
     "errors": 0,
     "nextScheduled": "Toutes les 10 minutes si GitHub Actions disponible",
     "machineIndependence": true
@@ -76388,10 +76590,10 @@
       "title": "Classer des modèles IA par tâche et licence déclarée",
       "status": "validated",
       "validatedAt": "2026-10-27T13:09:45+00:00",
-      "lastPracticedAt": "2026-12-12T18:55:49+00:00",
-      "practiceCount": 366,
+      "lastPracticedAt": "2026-12-13T07:54:17+00:00",
+      "practiceCount": 368,
       "proofPath": "evidence/hf-model-task-classification-v1.json",
-      "proofSha256": "4a1b4df57b2d8710fd7d6800df099d788e45c6cf6befeaf083d673153e22383d",
+      "proofSha256": "593503597b9554ea223279c19c855b3e2c3cd5fece41607294b5061f08f808e7",
       "resourcesTested": [
         "https://huggingface.co/agentionai/Qwen3.8-27B-AP-GGUF",
         "https://huggingface.co/agentionai/Signal-3.8-27B",
@@ -76758,7 +76960,9 @@
         "https://huggingface.co/Rakushaking/Qwen3-4b-SFT-Agent-d10",
         "https://huggingface.co/RedHatAI/bge-reranker-v2-m3",
         "https://huggingface.co/Respair/Tsukasa_Speech",
-        "https://huggingface.co/ryderwishart/chantless-icl-translation-gguf"
+        "https://huggingface.co/ryderwishart/chantless-icl-translation-gguf",
+        "https://huggingface.co/PeterAM4/Qwen3-Embedding-0.6B-GGUF",
+        "https://huggingface.co/pltobing/streaming-speech-translation"
       ]
     },
     {
@@ -76766,10 +76970,10 @@
       "title": "Qualifier licence et format de jeux de données IA",
       "status": "validated",
       "validatedAt": "2026-10-27T13:09:45+00:00",
-      "lastPracticedAt": "2026-12-12T03:38:50+00:00",
-      "practiceCount": 226,
+      "lastPracticedAt": "2026-12-13T07:54:17+00:00",
+      "practiceCount": 227,
       "proofPath": "evidence/hf-dataset-usage-assessment-v1.json",
-      "proofSha256": "3c7a5f076db3eecafd45fc9fb7d15fbe205a394c67eb044422262d8db16020e0",
+      "proofSha256": "a64404885c2c527aa86ee81018f768bb7890719e44c879555f657372c2268a70",
       "resourcesTested": [
         "https://huggingface.co/datasets/11-47/autonomous-ai-agents-multi-agent-swarms-2026",
         "https://huggingface.co/datasets/AdityaaXD/Multi-Agent_Reinforcement_Learning_Trading_System_Data",
@@ -76996,7 +77200,8 @@
         "https://huggingface.co/datasets/muzafferardauslu/vehicle-3dgs",
         "https://huggingface.co/datasets/open-athena/nemotron-gym-agentic-indirect-prompt-injection",
         "https://huggingface.co/datasets/Pinkstack/RobloxAgent-toolreason-v1-2500",
-        "https://huggingface.co/datasets/MHkhan50/ambiguous-tool-outcome-episodes"
+        "https://huggingface.co/datasets/MHkhan50/ambiguous-tool-outcome-episodes",
+        "https://huggingface.co/datasets/Motif-Technologies/agenttracer"
       ]
     },
     {
@@ -77004,10 +77209,10 @@
       "title": "Diagnostiquer le runtime de démonstrations IA",
       "status": "validated",
       "validatedAt": "2026-10-27T13:09:45+00:00",
-      "lastPracticedAt": "2026-12-12T18:55:49+00:00",
-      "practiceCount": 532,
+      "lastPracticedAt": "2026-12-13T07:54:17+00:00",
+      "practiceCount": 534,
       "proofPath": "evidence/hf-space-runtime-diagnostics-v1.json",
-      "proofSha256": "555a00a4c79508832d80bfb632236461979556192ba48e6886fcb5d17d9f667d",
+      "proofSha256": "7ac6b18818306f6f5a82a74d8b5e4d4866945ac154039eb1b493a4dd226b67d1",
       "resourcesTested": [
         "https://huggingface.co/spaces/Aarya003/Financial-Analyst-Agent",
         "https://huggingface.co/spaces/AceVikings/repro-learning-human-robot-collaboration-via-heterogeneous-agent-lyapunov-policy-optimizatio",
@@ -77540,7 +77745,9 @@
         "https://huggingface.co/spaces/Kishorekumarl/Multi-AgentCustomer-Support",
         "https://huggingface.co/spaces/lewtun/scaling-rl-from-one-agent-to-many",
         "https://huggingface.co/spaces/llamaindex/ocria-nano-1",
-        "https://huggingface.co/spaces/LoneWolfgang/Abalone-RAG-Demo"
+        "https://huggingface.co/spaces/LoneWolfgang/Abalone-RAG-Demo",
+        "https://huggingface.co/spaces/MagmaStudios/AI-Desk-Agent",
+        "https://huggingface.co/spaces/mrrtmob/kiri-ocr"
       ]
     },
     {
@@ -85426,10 +85633,10 @@
       "title": "Analyser techniquement un dépôt GitHub public",
       "status": "validated",
       "validatedAt": "2026-10-27T12:30:54+00:00",
-      "lastPracticedAt": "2026-12-12T18:55:43+00:00",
-      "practiceCount": 496,
+      "lastPracticedAt": "2026-12-13T07:54:11+00:00",
+      "practiceCount": 498,
       "proofPath": "evidence/github-repository-audit.json",
-      "proofSha256": "7aacd7076212312888d6bd05d584cd2af76630e010314de9445f9d0780da449c",
+      "proofSha256": "01ebb3bd5cb6c6908c8d15b4fc095acba909695cbf9b4e1cc89d7edd2cfda367",
       "resourcesTested": [
         "https://github.com/0jre/runne",
         "https://github.com/0xMihirK/hercules-mcp",
@@ -85926,282 +86133,13 @@
         "https://github.com/jeffswizz/swizzconcepts-portfolio.",
         "https://github.com/jegadeesh17/SoftwareEngineeringAgents",
         "https://github.com/JaswanthN-1512/ModelBench-AI",
-        "https://github.com/jcvhrocker-glitch/llm-benchmark-studio"
+        "https://github.com/jcvhrocker-glitch/llm-benchmark-studio",
+        "https://github.com/jelorniejarrett/social-media-autoposter",
+        "https://github.com/JelteO/thesis-irregular-neighborhood"
       ]
     }
   ],
   "capabilityTrials": [
-    {
-      "date": "2026-12-04T10:02:08+00:00",
-      "skillId": "github-repository-technical-audit-v1",
-      "result": "reinforced",
-      "reportsPassed": 1,
-      "reportsRequired": 1,
-      "totalVerifiedExercises": 466,
-      "failures": [
-        {
-          "repository": "jahnavi-sh/Database_Design_Car_Rental_Business",
-          "reason": "ValueError"
-        },
-        {
-          "repository": "JaimeenMakavana/prompts-registry",
-          "reason": "ValueError"
-        },
-        {
-          "repository": "jaindik/mcpfolio",
-          "reason": "ValueError"
-        },
-        {
-          "repository": "Jakpot23/Pay-As-You-Go",
-          "reason": "ValueError"
-        },
-        {
-          "repository": "jamesh716/dropship-automation-tool",
-          "reason": "ValueError"
-        },
-        {
-          "repository": "janessa2297/make-automation-projects",
-          "reason": "ValueError"
-        },
-        {
-          "repository": "janessa2297/zapier-automation-projects",
-          "reason": "ValueError"
-        },
-        {
-          "repository": "janinelurenana/banking-fraud-detection-analytics",
-          "reason": "ValueError"
-        },
-        {
-          "repository": "jarredkotzin/saddlepartners",
-          "reason": "HTTPError"
-        },
-        {
-          "repository": "jashminkrdas1985/healthcare_agent",
-          "reason": "ValueError"
-        },
-        {
-          "repository": "JasonExumeDS/ai-document-retrieval",
-          "reason": "ValueError"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-04T10:02:16+00:00",
-      "skillId": "hf-model-task-classification-v1",
-      "result": "reinforced",
-      "reportsPassed": 2,
-      "reportsRequired": 1,
-      "totalVerifiedExercises": 329,
-      "failures": [
-        {
-          "id": "taide/embeddinggemma-GTAIDE-300m-2605",
-          "reason": "ValueError"
-        },
-        {
-          "id": "TeichAI/Gemma-4-31B-Fable-5-Agent-Distill-LoRA",
-          "reason": "ValueError"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-04T10:02:16+00:00",
-      "skillId": "hf-dataset-usage-assessment-v1",
-      "result": "reinforced",
-      "reportsPassed": 1,
-      "reportsRequired": 1,
-      "totalVerifiedExercises": 213,
-      "failures": [
-        {
-          "id": "PleIAs/French-PD-Newspapers",
-          "reason": "ValueError"
-        },
-        {
-          "id": "PleIAs/French-Science-Commons",
-          "reason": "ValueError"
-        },
-        {
-          "id": "pnadel/npi_all_transcripts",
-          "reason": "ValueError"
-        },
-        {
-          "id": "pnadel/npi_transcripts_index",
-          "reason": "ValueError"
-        },
-        {
-          "id": "ponzimaxi/transcriptions",
-          "reason": "ValueError"
-        },
-        {
-          "id": "Poulpidot/FrenchHateSpeechSuperset",
-          "reason": "ValueError"
-        },
-        {
-          "id": "pranjali97/french_translated_snli",
-          "reason": "ValueError"
-        },
-        {
-          "id": "PranjayK/AI-in-Accounting",
-          "reason": "ValueError"
-        },
-        {
-          "id": "prince-canuma/accentsDB-with-transcripts",
-          "reason": "ValueError"
-        },
-        {
-          "id": "procit005/vehicles1",
-          "reason": "HTTPError"
-        },
-        {
-          "id": "procit005/vehicles11",
-          "reason": "HTTPError"
-        },
-        {
-          "id": "procit005/vehicles12",
-          "reason": "HTTPError"
-        },
-        {
-          "id": "psetinek/3Blue1Brown_transcripts",
-          "reason": "ValueError"
-        },
-        {
-          "id": "pvisnrt/french-snli",
-          "reason": "ValueError"
-        },
-        {
-          "id": "qingy2024/TED-Transcripts",
-          "reason": "ValueError"
-        },
-        {
-          "id": "quccili/invoice",
-          "reason": "ValueError"
-        },
-        {
-          "id": "rakesh-ai/Medical_Transcription",
-          "reason": "ValueError"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-04T10:02:16+00:00",
-      "skillId": "hf-space-runtime-diagnostics-v1",
-      "result": "reinforced",
-      "reportsPassed": 2,
-      "reportsRequired": 1,
-      "totalVerifiedExercises": 494,
-      "failures": [
-        {
-          "id": "muddasser/Memory_Augmented_RAG",
-          "reason": "HTTPError"
-        },
-        {
-          "id": "nezuhub/ai-agent",
-          "reason": "HTTPError"
-        },
-        {
-          "id": "NITISHRG15102007/rag-context-optimizer",
-          "reason": "JSONDecodeError"
-        },
-        {
-          "id": "Princemauryabsdhsff/prince-hermes-agent",
-          "reason": "HTTPError"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-04T10:02:19+00:00",
-      "skillId": "hf-dataset-sample-ingestion-v1",
-      "result": "reinforced",
-      "reportsPassed": 2,
-      "reportsRequired": 1,
-      "failedResources": [
-        {
-          "id": "hyacinthum/Vehicle_Dataset",
-          "error": "HTTPError",
-          "detail": "HTTP Error 501: Not Implemented"
-        },
-        {
-          "id": "irds/msmarco-document",
-          "error": "HTTPError",
-          "detail": "HTTP Error 501: Not Implemented"
-        },
-        {
-          "id": "irds/msmarco-document-v2",
-          "error": "HTTPError",
-          "detail": "HTTP Error 501: Not Implemented"
-        },
-        {
-          "id": "irds/msmarco-document-v2_trec-dl-2019",
-          "error": "HTTPError",
-          "detail": "HTTP Error 501: Not Implemented"
-        },
-        {
-          "id": "irds/msmarco-document-v2_trec-dl-2019_judged",
-          "error": "HTTPError",
-          "detail": "HTTP Error 501: Not Implemented"
-        },
-        {
-          "id": "irds/msmarco-document-v2_trec-dl-2020",
-          "error": "HTTPError",
-          "detail": "HTTP Error 501: Not Implemented"
-        },
-        {
-          "id": "irds/msmarco-document-v2_trec-dl-2020_judged",
-          "error": "HTTPError",
-          "detail": "HTTP Error 501: Not Implemented"
-        },
-        {
-          "id": "irds/msmarco-document_trec-dl-hard",
-          "error": "HTTPError",
-          "detail": "HTTP Error 501: Not Implemented"
-        },
-        {
-          "id": "irds/msmarco-document_trec-dl-hard_fold1",
-          "error": "HTTPError",
-          "detail": "HTTP Error 501: Not Implemented"
-        },
-        {
-          "id": "irds/msmarco-document_trec-dl-hard_fold2",
-          "error": "HTTPError",
-          "detail": "HTTP Error 501: Not Implemented"
-        },
-        {
-          "id": "irds/msmarco-document_trec-dl-hard_fold3",
-          "error": "HTTPError",
-          "detail": "HTTP Error 501: Not Implemented"
-        },
-        {
-          "id": "irds/msmarco-document_trec-dl-hard_fold4",
-          "error": "HTTPError",
-          "detail": "HTTP Error 501: Not Implemented"
-        },
-        {
-          "id": "irds/msmarco-document_trec-dl-hard_fold5",
-          "error": "HTTPError",
-          "detail": "HTTP Error 501: Not Implemented"
-        },
-        {
-          "id": "ITNovaML/invoices-donut-data-v1",
-          "error": "HTTPError",
-          "detail": "HTTP Error 401: Unauthorized"
-        },
-        {
-          "id": "ituperceptron/turkish-tool-calling",
-          "error": "HTTPError",
-          "detail": "HTTP Error 422: Unprocessable Content"
-        },
-        {
-          "id": "jaimal-test/test-transcript",
-          "error": "HTTPError",
-          "detail": "HTTP Error 501: Not Implemented"
-        },
-        {
-          "id": "James4Ever0/computer_agent_reinforcement_learning_trajectory_seagent_ai_assistant_tools_agent_mcp",
-          "error": "HTTPError",
-          "detail": "HTTP Error 501: Not Implemented"
-        }
-      ],
-      "totalVerifiedExercises": 402
-    },
     {
       "date": "2026-12-04T18:56:12+00:00",
       "skillId": "github-repository-technical-audit-v1",
@@ -91521,25 +91459,282 @@
         }
       ],
       "totalVerifiedExercises": 414
+    },
+    {
+      "date": "2026-12-13T07:54:11+00:00",
+      "skillId": "github-repository-technical-audit-v1",
+      "result": "reinforced",
+      "reportsPassed": 2,
+      "reportsRequired": 1,
+      "totalVerifiedExercises": 498,
+      "failures": [
+        {
+          "repository": "JasonExumeDS/ai-document-retrieval",
+          "reason": "ValueError"
+        },
+        {
+          "repository": "jasonphillip/tychon-quantum-sensing",
+          "reason": "ValueError"
+        },
+        {
+          "repository": "jasoos-labs/releases",
+          "reason": "ValueError"
+        },
+        {
+          "repository": "jaydubya818/factory-pilot",
+          "reason": "ValueError"
+        },
+        {
+          "repository": "jayeshmahawer/awesome-ai-automation-tools",
+          "reason": "ValueError"
+        },
+        {
+          "repository": "jdot274/agentic-computer-browser-template",
+          "reason": "ValueError"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-13T07:54:17+00:00",
+      "skillId": "hf-model-task-classification-v1",
+      "result": "reinforced",
+      "reportsPassed": 2,
+      "reportsRequired": 1,
+      "totalVerifiedExercises": 368,
+      "failures": [
+        {
+          "id": "peterjwms/whisper-base-lyric-transcription",
+          "reason": "ValueError"
+        },
+        {
+          "id": "philschmid/custom-pipeline-text-classification",
+          "reason": "ValueError"
+        },
+        {
+          "id": "phruut/Qwen3.8-Flash-Next-mtp-ngram-vision-dflash2-exl3",
+          "reason": "ValueError"
+        },
+        {
+          "id": "PixelML/Ergo-Vision-MoonViT-Projector",
+          "reason": "ValueError"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-13T07:54:17+00:00",
+      "skillId": "hf-dataset-usage-assessment-v1",
+      "result": "reinforced",
+      "reportsPassed": 1,
+      "reportsRequired": 1,
+      "totalVerifiedExercises": 227,
+      "failures": [
+        {
+          "id": "MaziyarPanahi/Jev-Agent-Tool-Decisions-180K",
+          "reason": "ValueError"
+        },
+        {
+          "id": "MaziyarPanahi/Jev-Agent-Trace-Audit-100K",
+          "reason": "ValueError"
+        },
+        {
+          "id": "McGill-NLP/agent-reward-bench",
+          "reason": "JSONDecodeError"
+        },
+        {
+          "id": "mdahba/noor_professional_accounting",
+          "reason": "ValueError"
+        },
+        {
+          "id": "mesolitica/google-image-malaysian-vehicle-dedup",
+          "reason": "ValueError"
+        },
+        {
+          "id": "mesolitica/google-image-malaysian-vehicle-synthetic-qa",
+          "reason": "ValueError"
+        },
+        {
+          "id": "michsethowusu/bambara-french_sentence-pairs",
+          "reason": "ValueError"
+        },
+        {
+          "id": "michsethowusu/french-fulah_sentence-pairs",
+          "reason": "ValueError"
+        },
+        {
+          "id": "michsethowusu/french-lingala_sentence-pairs",
+          "reason": "ValueError"
+        },
+        {
+          "id": "Mikivis/AgentPlanningbBenchmark",
+          "reason": "ValueError"
+        },
+        {
+          "id": "mikuhhn1239/novel-agent-sft-dataset",
+          "reason": "JSONDecodeError"
+        },
+        {
+          "id": "Minbyul/AgentMercury-corpus-all",
+          "reason": "ValueError"
+        },
+        {
+          "id": "mlx-community/hermes-reasoning-tool-use",
+          "reason": "ValueError"
+        },
+        {
+          "id": "Mme-Box/vehicles",
+          "reason": "ValueError"
+        },
+        {
+          "id": "molmohsen/awesome-ai-agent-papers",
+          "reason": "ValueError"
+        },
+        {
+          "id": "morzel85/synthetic-medical-document-recognition-benchmark",
+          "reason": "JSONDecodeError"
+        },
+        {
+          "id": "moumeneb1/French_arpa_lm",
+          "reason": "ValueError"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-13T07:54:17+00:00",
+      "skillId": "hf-space-runtime-diagnostics-v1",
+      "result": "reinforced",
+      "reportsPassed": 2,
+      "reportsRequired": 1,
+      "totalVerifiedExercises": 534,
+      "failures": []
+    },
+    {
+      "date": "2026-12-13T07:54:21+00:00",
+      "skillId": "hf-dataset-sample-ingestion-v1",
+      "result": "no-new-evidence",
+      "reportsPassed": 0,
+      "reportsRequired": 1,
+      "failedResources": [
+        {
+          "id": "clem/autonlp-data-french_word_detection",
+          "error": "HTTPError",
+          "detail": "HTTP Error 501: Not Implemented"
+        },
+        {
+          "id": "ClimatePolicyRadar/all-document-text-data",
+          "error": "HTTPError",
+          "detail": "HTTP Error 401: Unauthorized"
+        },
+        {
+          "id": "clip-benchmark/wds_vtab-kitti_closest_vehicle_distance",
+          "error": "HTTPError",
+          "detail": "HTTP Error 501: Not Implemented"
+        },
+        {
+          "id": "CollovLabs/mm-toolsandbox-traces",
+          "error": "HTTPError",
+          "detail": "HTTP Error 401: Unauthorized"
+        },
+        {
+          "id": "Cooperative-AI-Foundation/inter-agent-influence-eval",
+          "error": "HTTPError",
+          "detail": "HTTP Error 401: Unauthorized"
+        },
+        {
+          "id": "csdc-atl/query-document-retrieval-full",
+          "error": "HTTPError",
+          "detail": "HTTP Error 401: Unauthorized"
+        },
+        {
+          "id": "cx-cmu/agent_trajectories",
+          "error": "HTTPError",
+          "detail": "HTTP Error 401: Unauthorized"
+        },
+        {
+          "id": "dakr-pandas/tool-calling-conversations-mwtxhc00",
+          "error": "HTTPError",
+          "detail": "HTTP Error 401: Unauthorized"
+        },
+        {
+          "id": "danigunawan/invoices-donut-data-v1",
+          "error": "HTTPError",
+          "detail": "HTTP Error 501: Not Implemented"
+        },
+        {
+          "id": "darkknight25/Forensic_Toolkit_Dataset",
+          "error": "HTTPError",
+          "detail": "HTTP Error 501: Not Implemented"
+        },
+        {
+          "id": "DataStudio/OCR_documents_bluir_part_01",
+          "error": "HTTPError",
+          "detail": "HTTP Error 401: Unauthorized"
+        },
+        {
+          "id": "DataStudio/OCR_documents_bluir_part_03",
+          "error": "HTTPError",
+          "detail": "HTTP Error 401: Unauthorized"
+        },
+        {
+          "id": "DatoricAI/computer-use-agent-traces-250k",
+          "error": "HTTPError",
+          "detail": "HTTP Error 401: Unauthorized"
+        },
+        {
+          "id": "deansmile123/Agentic_SLAM",
+          "error": "HTTPError",
+          "detail": "HTTP Error 501: Not Implemented"
+        },
+        {
+          "id": "DeepNLP/Multi-Agents-Parallel-Orchestration-Dataset",
+          "error": "HTTPError",
+          "detail": "HTTP Error 501: Not Implemented"
+        },
+        {
+          "id": "devadilbashir/vehicle-classification",
+          "error": "HTTPError",
+          "detail": "HTTP Error 501: Not Implemented"
+        },
+        {
+          "id": "devjirawat8/Air_Vehicle",
+          "error": "HTTPError",
+          "detail": "HTTP Error 501: Not Implemented"
+        },
+        {
+          "id": "devpatel18042004/receipts-invoices-bank-statements",
+          "error": "HTTPError",
+          "detail": "HTTP Error 501: Not Implemented"
+        },
+        {
+          "id": "dmayhem93/toolformer_raw_v0",
+          "error": "HTTPError",
+          "detail": "HTTP Error 501: Not Implemented"
+        },
+        {
+          "id": "Dream-Folding-Bench/casp17-agent-sessions",
+          "error": "ValueError",
+          "detail": "Aucune partition accessible"
+        }
+      ],
+      "totalVerifiedExercises": 414
     }
   ],
   "lastCapabilityVerification": {
-    "date": "2026-12-12T18:55:55+00:00",
+    "date": "2026-12-13T07:54:21+00:00",
     "skillId": "hf-dataset-sample-ingestion-v1",
     "result": "no-new-evidence"
   },
   "discovery": {
-    "cursor": 266,
+    "cursor": 267,
     "capacity": 20000,
-    "lastBatch": 40,
+    "lastBatch": 28,
     "newByCategory": {
-      "github": 36,
-      "models": 1,
-      "datasets": 3,
-      "spaces": 0
+      "github": 0,
+      "models": 21,
+      "datasets": 2,
+      "spaces": 5
     },
     "queriesLastRun": 7,
-    "totalSearchCycles": 266,
+    "totalSearchCycles": 267,
     "lastErrors": []
   },
   "approvedResources": [
