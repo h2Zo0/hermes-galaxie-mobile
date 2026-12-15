@@ -3,7 +3,7 @@
   "title": "Analyser techniquement un dépôt GitHub public",
   "status": "validated",
   "testedAt": "2026-10-27T12:30:54+00:00",
-  "lastPracticedAt": "2026-12-14T10:59:11+00:00",
+  "lastPracticedAt": "2026-12-15T08:25:40+00:00",
   "challenge": "Auditer plusieurs dépôts publics découverts, identifier leur langage dominant et calculer sa part réelle.",
   "method": "GET /repos/{owner}/{repo} et /languages via api.github.com; calcul local vérifié",
   "checksPassed": true,
@@ -8372,6 +8372,53 @@
       "archived": false,
       "starsAtTest": 0,
       "pushedAt": "2026-10-28T06:19:31Z"
+    },
+    {
+      "repository": "Jenniskamboj/Transaction-Analysis-And-Fraud-Detection-System",
+      "url": "https://github.com/Jenniskamboj/Transaction-Analysis-And-Fraud-Detection-System",
+      "defaultBranch": "main",
+      "primaryLanguage": "Python",
+      "primaryLanguageSharePercent": 94.82,
+      "languageBytes": {
+        "Python": 74895419,
+        "Cython": 2586903,
+        "C": 738459,
+        "C++": 591144,
+        "TypeScript": 52454,
+        "Fortran": 33225,
+        "Meson": 32332,
+        "PowerShell": 25697,
+        "CSS": 23740,
+        "Go Template": 8715,
+        "Batchfile": 1422,
+        "HTML": 584,
+        "Dockerfile": 272,
+        "Smarty": 127
+      },
+      "totalLanguageBytes": 78990493,
+      "archived": false,
+      "starsAtTest": 0,
+      "pushedAt": "2026-11-30T14:36:57Z"
+    },
+    {
+      "repository": "jentic/jentic-api-scorecard",
+      "url": "https://github.com/jentic/jentic-api-scorecard",
+      "defaultBranch": "main",
+      "primaryLanguage": "TypeScript",
+      "primaryLanguageSharePercent": 68.96,
+      "languageBytes": {
+        "TypeScript": 322453,
+        "JavaScript": 79853,
+        "Python": 40068,
+        "Shell": 11790,
+        "HTML": 7610,
+        "Dockerfile": 4857,
+        "CSS": 979
+      },
+      "totalLanguageBytes": 467610,
+      "archived": false,
+      "starsAtTest": 23,
+      "pushedAt": "2026-12-14T23:05:23Z"
     }
   ],
   "scope": "Lecture et analyse de métadonnées GitHub, sans exécuter de code tiers."
