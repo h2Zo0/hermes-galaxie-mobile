@@ -3,7 +3,7 @@
   "title": "Analyser techniquement un dépôt GitHub public",
   "status": "validated",
   "testedAt": "2026-10-27T12:30:54+00:00",
-  "lastPracticedAt": "2026-12-16T14:57:48+00:00",
+  "lastPracticedAt": "2026-12-16T22:31:20+00:00",
   "challenge": "Auditer plusieurs dépôts publics découverts, identifier leur langage dominant et calculer sa part réelle.",
   "method": "GET /repos/{owner}/{repo} et /languages via api.github.com; calcul local vérifié",
   "checksPassed": true,
@@ -8462,6 +8462,37 @@
       "archived": false,
       "starsAtTest": 0,
       "pushedAt": "2026-12-13T18:33:02Z"
+    },
+    {
+      "repository": "jagruthiig/RAGLab",
+      "url": "https://github.com/jagruthiig/RAGLab",
+      "defaultBranch": "main",
+      "primaryLanguage": "Python",
+      "primaryLanguageSharePercent": 99.81,
+      "languageBytes": {
+        "Python": 475492,
+        "Dockerfile": 925
+      },
+      "totalLanguageBytes": 476417,
+      "archived": false,
+      "starsAtTest": 0,
+      "pushedAt": "2026-12-14T09:15:52Z"
+    },
+    {
+      "repository": "jaideep-mahala/reasonbench-llm",
+      "url": "https://github.com/jaideep-mahala/reasonbench-llm",
+      "defaultBranch": "main",
+      "primaryLanguage": "Python",
+      "primaryLanguageSharePercent": 92.46,
+      "languageBytes": {
+        "Python": 26342,
+        "Shell": 1815,
+        "Dockerfile": 332
+      },
+      "totalLanguageBytes": 28489,
+      "archived": false,
+      "starsAtTest": 0,
+      "pushedAt": "2026-12-05T16:51:54Z"
     }
   ],
   "scope": "Lecture et analyse de métadonnées GitHub, sans exécuter de code tiers."
