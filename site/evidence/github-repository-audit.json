@@ -3,7 +3,7 @@
   "title": "Analyser techniquement un dépôt GitHub public",
   "status": "validated",
   "testedAt": "2026-10-27T12:30:54+00:00",
-  "lastPracticedAt": "2026-12-16T03:52:47+00:00",
+  "lastPracticedAt": "2026-12-16T14:57:48+00:00",
   "challenge": "Auditer plusieurs dépôts publics découverts, identifier leur langage dominant et calculer sa part réelle.",
   "method": "GET /repos/{owner}/{repo} et /languages via api.github.com; calcul local vérifié",
   "checksPassed": true,
@@ -8447,6 +8447,21 @@
       "archived": false,
       "starsAtTest": 12,
       "pushedAt": "2026-12-14T16:12:17Z"
+    },
+    {
+      "repository": "JakubManikowski1/lf_content_mcp",
+      "url": "https://github.com/JakubManikowski1/lf_content_mcp",
+      "defaultBranch": "main",
+      "primaryLanguage": "JavaScript",
+      "primaryLanguageSharePercent": 51.7,
+      "languageBytes": {
+        "JavaScript": 33132,
+        "TypeScript": 30953
+      },
+      "totalLanguageBytes": 64085,
+      "archived": false,
+      "starsAtTest": 0,
+      "pushedAt": "2026-12-13T18:33:02Z"
     }
   ],
   "scope": "Lecture et analyse de métadonnées GitHub, sans exécuter de code tiers."
