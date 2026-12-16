@@ -3,7 +3,7 @@
   "title": "Classer des modèles IA par tâche et licence déclarée",
   "status": "validated",
   "testedAt": "2026-10-27T13:09:45+00:00",
-  "lastPracticedAt": "2026-12-15T08:25:44+00:00",
+  "lastPracticedAt": "2026-12-16T03:52:56+00:00",
   "challenge": "Classer 2 modèles différents à partir de leur fiche API, avec tâche et licence déclarée vérifiées.",
   "method": "API Hugging Face models, pipeline_tag et cardData/tags; aucun chargement de poids ni inférence",
   "scope": "Qualification des métadonnées de modèles, pas exécution ni comparaison de performances.",
@@ -3374,6 +3374,24 @@
       "declaredLicense": "mit",
       "access": "public",
       "modelFiles": 27
+    },
+    {
+      "id": "ngxson/Devstral-Small-Vision-2505-GGUF",
+      "source": "https://huggingface.co/ngxson/Devstral-Small-Vision-2505-GGUF",
+      "observedAt": "2026-12-16T03:52:56+00:00",
+      "task": "image-text-to-text",
+      "declaredLicense": "apache-2.0",
+      "access": "public",
+      "modelFiles": 4
+    },
+    {
+      "id": "Nicolassuez/granite-speech-5.0-470m-turboctc-onnx",
+      "source": "https://huggingface.co/Nicolassuez/granite-speech-5.0-470m-turboctc-onnx",
+      "observedAt": "2026-12-16T03:52:56+00:00",
+      "task": "automatic-speech-recognition",
+      "declaredLicense": "apache-2.0",
+      "access": "public",
+      "modelFiles": 8
     }
   ]
 }
