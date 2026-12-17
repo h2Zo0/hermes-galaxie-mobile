@@ -3,7 +3,7 @@
   "title": "Analyser techniquement un dépôt GitHub public",
   "status": "validated",
   "testedAt": "2026-10-27T12:30:54+00:00",
-  "lastPracticedAt": "2026-12-17T02:44:40+00:00",
+  "lastPracticedAt": "2026-12-17T08:56:22+00:00",
   "challenge": "Auditer plusieurs dépôts publics découverts, identifier leur langage dominant et calculer sa part réelle.",
   "method": "GET /repos/{owner}/{repo} et /languages via api.github.com; calcul local vérifié",
   "checksPassed": true,
@@ -8511,6 +8511,23 @@
       "archived": false,
       "starsAtTest": 0,
       "pushedAt": "2026-12-11T18:24:15Z"
+    },
+    {
+      "repository": "jarvisluk/opencode-remote-desktop",
+      "url": "https://github.com/jarvisluk/opencode-remote-desktop",
+      "defaultBranch": "main",
+      "primaryLanguage": "TypeScript",
+      "primaryLanguageSharePercent": 68.76,
+      "languageBytes": {
+        "TypeScript": 415178,
+        "Rust": 164249,
+        "JavaScript": 23047,
+        "Shell": 1310
+      },
+      "totalLanguageBytes": 603784,
+      "archived": false,
+      "starsAtTest": 0,
+      "pushedAt": "2026-12-16T06:29:37Z"
     }
   ],
   "scope": "Lecture et analyse de métadonnées GitHub, sans exécuter de code tiers."

@@ -3,7 +3,7 @@
   "title": "Lire et contrôler des échantillons de datasets publics",
   "status": "validated",
   "testedAt": "2026-10-27T13:09:46+00:00",
-  "lastPracticedAt": "2026-12-17T02:44:50+00:00",
+  "lastPracticedAt": "2026-12-17T08:56:35+00:00",
   "method": "Datasets Server splits + rows; exercice réel de normalisation JSON",
   "challenge": "Lire effectivement 2 datasets, contrôler leurs schémas, calculer une empreinte sans conserver leurs données",
   "checksPassed": true,
@@ -8526,6 +8526,49 @@
       "rowCount": 3,
       "sampleSha256": "fb27df8b1ee56ef8fd2927c22e342baf43b2c5277177538b895daa647ec9df4b",
       "observedAt": "2026-12-17T02:44:50+00:00",
+      "approvedFor": "read-only-dataset-sampling",
+      "limitations": "Lecture API d'échantillons, contrôles de schéma en environnement isolé; ni entraînement de modèle ni réutilisation commerciale garantie"
+    },
+    {
+      "id": "Diadji25/ministral-3-8b-toolinj-s3-sft-data",
+      "source": "https://huggingface.co/datasets/Diadji25/ministral-3-8b-toolinj-s3-sft-data",
+      "config": "default",
+      "split": "train",
+      "columns": [
+        "messages",
+        "meta",
+        "tools"
+      ],
+      "rowCount": 3,
+      "sampleSha256": "009e06f6007159bcc4a51b53077a4e238fc1f7fc2e22e7787341abbb200fd70a",
+      "observedAt": "2026-12-17T08:56:35+00:00",
+      "approvedFor": "read-only-dataset-sampling",
+      "limitations": "Lecture API d'échantillons, contrôles de schéma en environnement isolé; ni entraînement de modèle ni réutilisation commerciale garantie"
+    },
+    {
+      "id": "Divya52/indian-gst-invoices",
+      "source": "https://huggingface.co/datasets/Divya52/indian-gst-invoices",
+      "config": "injection",
+      "split": "train",
+      "columns": [
+        "attack",
+        "attack_style",
+        "attack_target",
+        "font",
+        "header",
+        "id",
+        "image",
+        "label",
+        "layout",
+        "level",
+        "n_items",
+        "schema_version",
+        "split",
+        "supply_type"
+      ],
+      "rowCount": 3,
+      "sampleSha256": "5a2b6e87dad1cb63d029905b34e8446d5fd377fd85a493b626735a7a241ab8d7",
+      "observedAt": "2026-12-17T08:56:35+00:00",
       "approvedFor": "read-only-dataset-sampling",
       "limitations": "Lecture API d'échantillons, contrôles de schéma en environnement isolé; ni entraînement de modèle ni réutilisation commerciale garantie"
     }
