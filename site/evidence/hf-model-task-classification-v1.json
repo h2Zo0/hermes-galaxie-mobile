@@ -3,7 +3,7 @@
   "title": "Classer des modèles IA par tâche et licence déclarée",
   "status": "validated",
   "testedAt": "2026-10-27T13:09:45+00:00",
-  "lastPracticedAt": "2026-12-17T08:56:31+00:00",
+  "lastPracticedAt": "2026-12-17T15:40:38+00:00",
   "challenge": "Classer 2 modèles différents à partir de leur fiche API, avec tâche et licence déclarée vérifiées.",
   "method": "API Hugging Face models, pipeline_tag et cardData/tags; aucun chargement de poids ni inférence",
   "scope": "Qualification des métadonnées de modèles, pas exécution ni comparaison de performances.",
@@ -3464,6 +3464,24 @@
       "declaredLicense": "apache-2.0",
       "access": "public",
       "modelFiles": 14
+    },
+    {
+      "id": "msaid1976/Qwen3-VL-2B-FineTuned-Vision-Assistant",
+      "source": "https://huggingface.co/msaid1976/Qwen3-VL-2B-FineTuned-Vision-Assistant",
+      "observedAt": "2026-12-17T15:40:38+00:00",
+      "task": "image-text-to-text",
+      "declaredLicense": "apache-2.0",
+      "access": "public",
+      "modelFiles": 12
+    },
+    {
+      "id": "msime/pinyin-ime-keystroke-reranker-25M",
+      "source": "https://huggingface.co/msime/pinyin-ime-keystroke-reranker-25M",
+      "observedAt": "2026-12-17T15:40:38+00:00",
+      "task": "text-ranking",
+      "declaredLicense": "apache-2.0",
+      "access": "public",
+      "modelFiles": 8
     }
   ]
 }
