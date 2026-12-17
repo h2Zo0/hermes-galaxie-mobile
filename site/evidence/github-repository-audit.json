@@ -3,7 +3,7 @@
   "title": "Analyser techniquement un dépôt GitHub public",
   "status": "validated",
   "testedAt": "2026-10-27T12:30:54+00:00",
-  "lastPracticedAt": "2026-12-17T08:56:22+00:00",
+  "lastPracticedAt": "2026-12-17T19:58:54+00:00",
   "challenge": "Auditer plusieurs dépôts publics découverts, identifier leur langage dominant et calculer sa part réelle.",
   "method": "GET /repos/{owner}/{repo} et /languages via api.github.com; calcul local vérifié",
   "checksPassed": true,
@@ -8528,6 +8528,36 @@
       "archived": false,
       "starsAtTest": 0,
       "pushedAt": "2026-12-16T06:29:37Z"
+    },
+    {
+      "repository": "iunera/druid-mcp-server",
+      "url": "https://github.com/iunera/druid-mcp-server",
+      "defaultBranch": "main",
+      "primaryLanguage": "Java",
+      "primaryLanguageSharePercent": 97.16,
+      "languageBytes": {
+        "Java": 509474,
+        "Shell": 12293,
+        "Dockerfile": 2614
+      },
+      "totalLanguageBytes": 524381,
+      "archived": false,
+      "starsAtTest": 19,
+      "pushedAt": "2026-12-17T15:09:03Z"
+    },
+    {
+      "repository": "ivantkacenko892-pixel/automation-demos",
+      "url": "https://github.com/ivantkacenko892-pixel/automation-demos",
+      "defaultBranch": "main",
+      "primaryLanguage": "Python",
+      "primaryLanguageSharePercent": 100.0,
+      "languageBytes": {
+        "Python": 228272
+      },
+      "totalLanguageBytes": 228272,
+      "archived": false,
+      "starsAtTest": 0,
+      "pushedAt": "2026-12-04T10:15:25Z"
     }
   ],
   "scope": "Lecture et analyse de métadonnées GitHub, sans exécuter de code tiers."
