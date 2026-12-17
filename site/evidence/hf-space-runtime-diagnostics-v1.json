@@ -3,7 +3,7 @@
   "title": "Diagnostiquer le runtime de démonstrations IA",
   "status": "validated",
   "testedAt": "2026-10-27T13:09:45+00:00",
-  "lastPracticedAt": "2026-12-16T22:31:24+00:00",
+  "lastPracticedAt": "2026-12-17T02:44:47+00:00",
   "challenge": "Diagnostiquer 2 Spaces distincts, leur SDK déclaré et leur stade d'exécution fourni par l'API.",
   "method": "API Hugging Face spaces, sdk/cardData et runtime.stage; état observé à un instant donné",
   "scope": "Diagnostic déclaratif du runtime, pas test d'interaction avec le produit ni garantie de disponibilité future.",
@@ -4919,6 +4919,24 @@
       "source": "https://huggingface.co/spaces/google/ehr-navigator-agent-with-medgemma",
       "observedAt": "2026-12-16T22:31:24+00:00",
       "sdk": "docker",
+      "runtimeStage": "RUNNING",
+      "availableNow": true,
+      "note": "La disponibilité est un instantané, pas une promesse de service"
+    },
+    {
+      "id": "hari31416/ocria-nano-1-browser-demo",
+      "source": "https://huggingface.co/spaces/hari31416/ocria-nano-1-browser-demo",
+      "observedAt": "2026-12-17T02:44:47+00:00",
+      "sdk": "static",
+      "runtimeStage": "RUNNING",
+      "availableNow": true,
+      "note": "La disponibilité est un instantané, pas une promesse de service"
+    },
+    {
+      "id": "hecramco/uncensored-image-to-video-alchemist",
+      "source": "https://huggingface.co/spaces/hecramco/uncensored-image-to-video-alchemist",
+      "observedAt": "2026-12-17T02:44:47+00:00",
+      "sdk": "static",
       "runtimeStage": "RUNNING",
       "availableNow": true,
       "note": "La disponibilité est un instantané, pas une promesse de service"
