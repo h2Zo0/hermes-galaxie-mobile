@@ -3,7 +3,7 @@
   "title": "Qualifier licence et format de jeux de données IA",
   "status": "validated",
   "testedAt": "2026-10-27T13:09:45+00:00",
-  "lastPracticedAt": "2026-12-15T08:25:44+00:00",
+  "lastPracticedAt": "2026-12-18T15:25:22+00:00",
   "challenge": "Qualifier 2 jeux de données distincts, leur licence déclarée et au moins un format de fichier réellement inventorié.",
   "method": "API Hugging Face datasets, cardData/tags et siblings; aucune donnée confidentielle téléchargée",
   "scope": "Inventaire de formats et droits déclarés, pas audit juridique ni contrôle du contenu.",
@@ -2586,6 +2586,17 @@
         "jsonl"
       ],
       "listedFiles": 13,
+      "access": "public"
+    },
+    {
+      "id": "nisaralll/soro-universal-tool-harness",
+      "source": "https://huggingface.co/datasets/nisaralll/soro-universal-tool-harness",
+      "observedAt": "2026-12-18T15:25:22+00:00",
+      "declaredLicense": "apache-2.0",
+      "formats": [
+        "jsonl"
+      ],
+      "listedFiles": 6,
       "access": "public"
     }
   ]
