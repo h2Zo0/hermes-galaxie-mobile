@@ -1,17 +1,17 @@
 {
   "name": "NOVENS CORE — GALAXIE VIVANTE",
-  "asOf": "2026-12-18T02:37:22+00:00",
-  "polledAt": "2026-12-18T02:37:22+00:00",
-  "resourceCount": 11454,
+  "asOf": "2026-12-18T08:45:10+00:00",
+  "polledAt": "2026-12-18T08:45:10+00:00",
+  "resourceCount": 11464,
   "categoryCounts": {
     "github": 8244,
-    "models": 1390,
-    "datasets": 881,
-    "spaces": 939
+    "models": 1397,
+    "datasets": 883,
+    "spaces": 940
   },
   "verifiedSkills": 423,
   "netProfitEuro": 0.0,
-  "growth24h": 328,
+  "growth24h": 329,
   "history": [
     {
       "date": "2026-10-26T22:30:41+01:00",
@@ -1732,6 +1732,12 @@
     {
       "date": "2026-12-18T02:37:22+00:00",
       "resources": 11454,
+      "verified": 423,
+      "profit": 0.0
+    },
+    {
+      "date": "2026-12-18T08:45:10+00:00",
+      "resources": 11464,
       "verified": 423,
       "profit": 0.0
     }
@@ -6029,6 +6035,13 @@
       "firstSeen": "2026-10-27T15:37:05+00:00"
     },
     {
+      "id": "datasets:nisaralll/soro-universal-tool-harness",
+      "category": "datasets",
+      "name": "nisaralll/soro-universal-tool-harness",
+      "url": "https://huggingface.co/datasets/nisaralll/soro-universal-tool-harness",
+      "firstSeen": "2026-12-18T08:45:10+00:00"
+    },
+    {
       "id": "datasets:nitesh-sawadia/invoice_layoutlmv3",
       "category": "datasets",
       "name": "nitesh-sawadia/invoice_layoutlmv3",
@@ -7105,6 +7118,13 @@
       "name": "simscale-agentic/simscale-datasets",
       "url": "https://huggingface.co/datasets/simscale-agentic/simscale-datasets",
       "firstSeen": "2026-12-05T01:37:41+00:00"
+    },
+    {
+      "id": "datasets:SJTUniversity/toolace-cleaned",
+      "category": "datasets",
+      "name": "SJTUniversity/toolace-cleaned",
+      "url": "https://huggingface.co/datasets/SJTUniversity/toolace-cleaned",
+      "firstSeen": "2026-12-18T08:45:10+00:00"
     },
     {
       "id": "datasets:smirki/Agentic-Coding-Tessa",
@@ -66201,6 +66221,13 @@
       "firstSeen": "2026-11-05T08:36:54+00:00"
     },
     {
+      "id": "models:AjelixAI/prelude-9b-agent-GGUF",
+      "category": "models",
+      "name": "AjelixAI/prelude-9b-agent-GGUF",
+      "url": "https://huggingface.co/AjelixAI/prelude-9b-agent-GGUF",
+      "firstSeen": "2026-12-18T08:45:10+00:00"
+    },
+    {
       "id": "models:akanksha-b14/songs-transcription-2",
       "category": "models",
       "name": "akanksha-b14/songs-transcription-2",
@@ -67384,6 +67411,13 @@
       "firstSeen": "2026-11-11T12:49:31+00:00"
     },
     {
+      "id": "models:davanstrien/page-script-id-agent",
+      "category": "models",
+      "name": "davanstrien/page-script-id-agent",
+      "url": "https://huggingface.co/davanstrien/page-script-id-agent",
+      "firstSeen": "2026-12-18T08:45:10+00:00"
+    },
+    {
       "id": "models:Davidsv/CourtSide-Computer-Vision-v1",
       "category": "models",
       "name": "Davidsv/CourtSide-Computer-Vision-v1",
@@ -67739,6 +67773,13 @@
       "name": "DrHippie/qwen3.5-9b_abliterated_0x100refusal_vision_int8_convrot",
       "url": "https://huggingface.co/DrHippie/qwen3.5-9b_abliterated_0x100refusal_vision_int8_convrot",
       "firstSeen": "2026-11-07T15:03:31+00:00"
+    },
+    {
+      "id": "models:driaforall/mem-agent",
+      "category": "models",
+      "name": "driaforall/mem-agent",
+      "url": "https://huggingface.co/driaforall/mem-agent",
+      "firstSeen": "2026-12-18T08:45:10+00:00"
     },
     {
       "id": "models:driaforall/Tiny-Agent-a-3B",
@@ -71136,6 +71177,13 @@
       "firstSeen": "2026-12-16T03:52:39+00:00"
     },
     {
+      "id": "models:MohammadBeigi/Qwen3.5-0.8B-Persian-Agent-GGUF",
+      "category": "models",
+      "name": "MohammadBeigi/Qwen3.5-0.8B-Persian-Agent-GGUF",
+      "url": "https://huggingface.co/MohammadBeigi/Qwen3.5-0.8B-Persian-Agent-GGUF",
+      "firstSeen": "2026-12-18T08:45:10+00:00"
+    },
+    {
       "id": "models:MohammadGholizadeh/embeddinggemma-2-persian-speech",
       "category": "models",
       "name": "MohammadGholizadeh/embeddinggemma-2-persian-speech",
@@ -71722,6 +71770,13 @@
       "name": "newtechstudio/bge-reranker-v2-m3-onnx",
       "url": "https://huggingface.co/newtechstudio/bge-reranker-v2-m3-onnx",
       "firstSeen": "2026-12-03T19:52:50+00:00"
+    },
+    {
+      "id": "models:Nexusflow/Athene-V2-Agent",
+      "category": "models",
+      "name": "Nexusflow/Athene-V2-Agent",
+      "url": "https://huggingface.co/Nexusflow/Athene-V2-Agent",
+      "firstSeen": "2026-12-18T08:45:10+00:00"
     },
     {
       "id": "models:nezahatkorkmaz/turkce-embedding-bge-m3",
@@ -73411,6 +73466,13 @@
       "firstSeen": "2026-11-12T22:43:55+00:00"
     },
     {
+      "id": "models:ScottzillaSystems/gemma-4-12B-agentic-fable5-composer2.5-v2-3.5x-tau2-GGUF",
+      "category": "models",
+      "name": "ScottzillaSystems/gemma-4-12B-agentic-fable5-composer2.5-v2-3.5x-tau2-GGUF",
+      "url": "https://huggingface.co/ScottzillaSystems/gemma-4-12B-agentic-fable5-composer2.5-v2-3.5x-tau2-GGUF",
+      "firstSeen": "2026-12-18T08:45:10+00:00"
+    },
+    {
       "id": "models:sdadas/polish-reranker-base-mse",
       "category": "models",
       "name": "sdadas/polish-reranker-base-mse",
@@ -74781,6 +74843,13 @@
       "name": "vertox-ai/speech-text-data-aligners",
       "url": "https://huggingface.co/vertox-ai/speech-text-data-aligners",
       "firstSeen": "2026-12-13T07:54:04+00:00"
+    },
+    {
+      "id": "models:verycoololiver/Qwen4-35B-A3B-Agent-LoRA-GGUF",
+      "category": "models",
+      "name": "verycoololiver/Qwen4-35B-A3B-Agent-LoRA-GGUF",
+      "url": "https://huggingface.co/verycoololiver/Qwen4-35B-A3B-Agent-LoRA-GGUF",
+      "firstSeen": "2026-12-18T08:45:10+00:00"
     },
     {
       "id": "models:vespa-engine/embeddinggemma-2-ONNX",
@@ -77028,6 +77097,13 @@
       "name": "dino14/modelscope-text-to-video-synthesis-test-3",
       "url": "https://huggingface.co/spaces/dino14/modelscope-text-to-video-synthesis-test-3",
       "firstSeen": "2026-11-04T08:00:11+00:00"
+    },
+    {
+      "id": "spaces:DistillationAI/lmaana-documentation",
+      "category": "spaces",
+      "name": "DistillationAI/lmaana-documentation",
+      "url": "https://huggingface.co/spaces/DistillationAI/lmaana-documentation",
+      "firstSeen": "2026-12-18T08:45:10+00:00"
     },
     {
       "id": "spaces:dmatekenya/Chichewa-Automatic-Transcription",
@@ -81920,9 +81996,9 @@
   "cloud": {
     "agent": "Éclaireur NOVENS CORE",
     "execution": "GitHub Actions",
-    "lastMissionAt": "2026-12-18T02:37:22+00:00",
+    "lastMissionAt": "2026-12-18T08:45:10+00:00",
     "missionStatus": "succès",
-    "newResources": 28,
+    "newResources": 10,
     "errors": 0,
     "nextScheduled": "Toutes les 10 minutes si GitHub Actions disponible",
     "machineIndependence": true
@@ -81933,10 +82009,10 @@
       "title": "Classer des modèles IA par tâche et licence déclarée",
       "status": "validated",
       "validatedAt": "2026-10-27T13:09:45+00:00",
-      "lastPracticedAt": "2026-12-18T02:37:39+00:00",
-      "practiceCount": 392,
+      "lastPracticedAt": "2026-12-18T08:45:21+00:00",
+      "practiceCount": 394,
       "proofPath": "evidence/hf-model-task-classification-v1.json",
-      "proofSha256": "8d0e062590e34fd91b1fbfdb3c480a7996037b2578126a2857ad35c78429c124",
+      "proofSha256": "78d9cd2826870ea5316b180783861d2a60f20dc6a18a564324986fdda2a8e394",
       "resourcesTested": [
         "https://huggingface.co/agentionai/Qwen3.8-27B-AP-GGUF",
         "https://huggingface.co/agentionai/Signal-3.8-27B",
@@ -82329,7 +82405,9 @@
         "https://huggingface.co/NeuML/atto-17m-8192d-sparse-embeddings",
         "https://huggingface.co/NeuML/atto-36k-384d-embeddings",
         "https://huggingface.co/NeuML/atto-14m-384d-embeddings",
-        "https://huggingface.co/newtechstudio/bge-reranker-v2-m3-onnx"
+        "https://huggingface.co/newtechstudio/bge-reranker-v2-m3-onnx",
+        "https://huggingface.co/mustafa-can-s-tech/4th-qube-vision-laboratory-cnn-tl",
+        "https://huggingface.co/Mustafaege/Qwen3.5-0.8B-vision-LORA-16bit"
       ]
     },
     {
@@ -82577,10 +82655,10 @@
       "title": "Diagnostiquer le runtime de démonstrations IA",
       "status": "validated",
       "validatedAt": "2026-10-27T13:09:45+00:00",
-      "lastPracticedAt": "2026-12-18T02:37:39+00:00",
-      "practiceCount": 558,
+      "lastPracticedAt": "2026-12-18T08:45:21+00:00",
+      "practiceCount": 560,
       "proofPath": "evidence/hf-space-runtime-diagnostics-v1.json",
-      "proofSha256": "3f1b25ade18761ad7f5e3450d640f81709971384ccaca882c8c116e20379d0bc",
+      "proofSha256": "b52bb74b111dfb9436b9d8c44be4561dafe9aeb9f289fb4fc8a8d51f80a34640",
       "resourcesTested": [
         "https://huggingface.co/spaces/Aarya003/Financial-Analyst-Agent",
         "https://huggingface.co/spaces/AceVikings/repro-learning-human-robot-collaboration-via-heterogeneous-agent-lyapunov-policy-optimizatio",
@@ -83139,7 +83217,9 @@
         "https://huggingface.co/spaces/Ganiou45/AgentdeBG",
         "https://huggingface.co/spaces/garyuzair/Video-To-SoundFX",
         "https://huggingface.co/spaces/google/embeddinggemma-biomed-clinical-guideline-search",
-        "https://huggingface.co/spaces/google/embeddinggemma-biomed-similar-case-search"
+        "https://huggingface.co/spaces/google/embeddinggemma-biomed-similar-case-search",
+        "https://huggingface.co/spaces/gurumurthy3/Legal_Document_Assistant",
+        "https://huggingface.co/spaces/habel007/video_project"
       ]
     },
     {
@@ -91626,311 +91706,6 @@
   ],
   "capabilityTrials": [
     {
-      "date": "2026-12-09T01:43:49+00:00",
-      "skillId": "github-repository-technical-audit-v1",
-      "result": "reinforced",
-      "reportsPassed": 2,
-      "reportsRequired": 1,
-      "totalVerifiedExercises": 484,
-      "failures": [
-        {
-          "repository": "janessa2297/make-automation-projects",
-          "reason": "ValueError"
-        },
-        {
-          "repository": "janessa2297/zapier-automation-projects",
-          "reason": "ValueError"
-        },
-        {
-          "repository": "janinelurenana/banking-fraud-detection-analytics",
-          "reason": "ValueError"
-        },
-        {
-          "repository": "jarredkotzin/saddlepartners",
-          "reason": "HTTPError"
-        },
-        {
-          "repository": "jashminkrdas1985/healthcare_agent",
-          "reason": "ValueError"
-        },
-        {
-          "repository": "JasonExumeDS/ai-document-retrieval",
-          "reason": "ValueError"
-        },
-        {
-          "repository": "jasonphillip/tychon-quantum-sensing",
-          "reason": "ValueError"
-        },
-        {
-          "repository": "jasoos-labs/releases",
-          "reason": "ValueError"
-        },
-        {
-          "repository": "jaydubya818/factory-pilot",
-          "reason": "ValueError"
-        },
-        {
-          "repository": "jayeshmahawer/awesome-ai-automation-tools",
-          "reason": "ValueError"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-09T01:43:56+00:00",
-      "skillId": "hf-model-task-classification-v1",
-      "result": "reinforced",
-      "reportsPassed": 2,
-      "reportsRequired": 1,
-      "totalVerifiedExercises": 354,
-      "failures": [
-        {
-          "id": "serbog/xlm-roberta-job-skill-reranker",
-          "reason": "ValueError"
-        },
-        {
-          "id": "Seungjun/textGeneration_01",
-          "reason": "ValueError"
-        },
-        {
-          "id": "Seungjun/textGeneration_02",
-          "reason": "ValueError"
-        },
-        {
-          "id": "Seungjun/textGeneration_03",
-          "reason": "ValueError"
-        },
-        {
-          "id": "Seungjun/textGeneration_03_01",
-          "reason": "ValueError"
-        },
-        {
-          "id": "Seungjun/textGeneration_04",
-          "reason": "ValueError"
-        },
-        {
-          "id": "Seungjun/textGeneration_05",
-          "reason": "ValueError"
-        },
-        {
-          "id": "Seungjun/textGeneration_06",
-          "reason": "ValueError"
-        },
-        {
-          "id": "Seungjun/textGeneration_07",
-          "reason": "ValueError"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-09T01:43:56+00:00",
-      "skillId": "hf-dataset-usage-assessment-v1",
-      "result": "reinforced",
-      "reportsPassed": 1,
-      "reportsRequired": 1,
-      "totalVerifiedExercises": 224,
-      "failures": [
-        {
-          "id": "NLPC-UOM/document_alignment_dataset-Sinhala-Tamil-English",
-          "reason": "ValueError"
-        },
-        {
-          "id": "No-22/rwkv-agent-distill",
-          "reason": "JSONDecodeError"
-        },
-        {
-          "id": "numpy25/invoice_images",
-          "reason": "ValueError"
-        },
-        {
-          "id": "nvidia/PhysicalAI-Autonomous-Vehicles",
-          "reason": "JSONDecodeError"
-        },
-        {
-          "id": "nvidia/PhysicalAI-Autonomous-Vehicles-Foundation4D",
-          "reason": "ValueError"
-        },
-        {
-          "id": "nvidia/PhysicalAI-Autonomous-Vehicles-NCore",
-          "reason": "JSONDecodeError"
-        },
-        {
-          "id": "nvidia/PhysicalAI-Autonomous-Vehicles-NuRec",
-          "reason": "ValueError"
-        },
-        {
-          "id": "nvidia/ToolScale",
-          "reason": "ValueError"
-        },
-        {
-          "id": "NYUAD-ComNets/French_Text_False_Data",
-          "reason": "ValueError"
-        },
-        {
-          "id": "octava/indonesian-voice-transcription-1.5.9a-cv-fl-slrjv-md",
-          "reason": "ValueError"
-        },
-        {
-          "id": "odunola/bible-passage-transcription",
-          "reason": "ValueError"
-        },
-        {
-          "id": "Omegaindebt/Kisan_Call_Centre_Transcripts",
-          "reason": "ValueError"
-        },
-        {
-          "id": "Onegafer/vehicle_segmentation",
-          "reason": "ValueError"
-        },
-        {
-          "id": "open-athena/science-tool-use-conversations",
-          "reason": "ValueError"
-        },
-        {
-          "id": "open-llm-leaderboard-old/details_llm-agents__tora-13b-v1.0",
-          "reason": "ValueError"
-        },
-        {
-          "id": "open-llm-leaderboard-old/details_llm-agents__tora-70b-v1.0",
-          "reason": "ValueError"
-        },
-        {
-          "id": "open-llm-leaderboard-old/details_llm-agents__tora-7b-v1.0",
-          "reason": "ValueError"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-09T01:43:56+00:00",
-      "skillId": "hf-space-runtime-diagnostics-v1",
-      "result": "reinforced",
-      "reportsPassed": 2,
-      "reportsRequired": 1,
-      "totalVerifiedExercises": 520,
-      "failures": [
-        {
-          "id": "muddasser/Memory_Augmented_RAG",
-          "reason": "HTTPError"
-        },
-        {
-          "id": "nezuhub/ai-agent",
-          "reason": "HTTPError"
-        },
-        {
-          "id": "NITISHRG15102007/rag-context-optimizer",
-          "reason": "JSONDecodeError"
-        },
-        {
-          "id": "Princemauryabsdhsff/prince-hermes-agent",
-          "reason": "HTTPError"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-09T01:44:01+00:00",
-      "skillId": "hf-dataset-sample-ingestion-v1",
-      "result": "reinforced",
-      "reportsPassed": 1,
-      "reportsRequired": 1,
-      "failedResources": [
-        {
-          "id": "FineEnvs/data-agent-harbor-train",
-          "error": "HTTPError",
-          "detail": "HTTP Error 501: Not Implemented"
-        },
-        {
-          "id": "fox7005/tool",
-          "error": "HTTPError",
-          "detail": "HTTP Error 501: Not Implemented"
-        },
-        {
-          "id": "FreedomIntelligence/MMLU_French",
-          "error": "HTTPError",
-          "detail": "HTTP Error 501: Not Implemented"
-        },
-        {
-          "id": "french-open-data/affichage-legal-de-la-ville-et-de-l-eurometropole-de-strasbourg",
-          "error": "HTTPError",
-          "detail": "HTTP Error 501: Not Implemented"
-        },
-        {
-          "id": "french-open-data/comptes-des-associations-fichier-reformate",
-          "error": "HTTPError",
-          "detail": "HTTP Error 501: Not Implemented"
-        },
-        {
-          "id": "french-open-data/denombrement-annuel-des-usagers-des-urssaf-par-organisme-de-gestion",
-          "error": "HTTPError",
-          "detail": "HTTP Error 501: Not Implemented"
-        },
-        {
-          "id": "french-open-data/denombrement-annuel-des-usagers-des-urssaf-par-region",
-          "error": "HTTPError",
-          "detail": "HTTP Error 501: Not Implemented"
-        },
-        {
-          "id": "french-open-data/nombre-annuel-de-delais-de-paiement-octroyes-par-les-urssaf",
-          "error": "HTTPError",
-          "detail": "HTTP Error 501: Not Implemented"
-        },
-        {
-          "id": "french-open-data/resultats-de-l-activite-du-controle-et-de-prevention-par-les-urssaf",
-          "error": "HTTPError",
-          "detail": "HTTP Error 501: Not Implemented"
-        },
-        {
-          "id": "french-open-data/resultats-de-la-lutte-contre-le-travail-dissimule-par-les-urssaf",
-          "error": "HTTPError",
-          "detail": "HTTP Error 501: Not Implemented"
-        },
-        {
-          "id": "Gene829/gene-llm-agents-corpus",
-          "error": "HTTPError",
-          "detail": "HTTP Error 501: Not Implemented"
-        },
-        {
-          "id": "Gene829/gene-llm-agents-instruct",
-          "error": "HTTPError",
-          "detail": "HTTP Error 501: Not Implemented"
-        },
-        {
-          "id": "GEOcite/DocumentSegmentationDataset",
-          "error": "HTTPError",
-          "detail": "HTTP Error 501: Not Implemented"
-        },
-        {
-          "id": "gigant/african_accented_french",
-          "error": "HTTPError",
-          "detail": "HTTP Error 501: Not Implemented"
-        },
-        {
-          "id": "google/asimov_agentic",
-          "error": "HTTPError",
-          "detail": "HTTP Error 401: Unauthorized"
-        },
-        {
-          "id": "Gyubeum/AndroidFlux_Failure_Recovery_Eval_Agent",
-          "error": "ValueError",
-          "detail": "Aucune partition accessible"
-        },
-        {
-          "id": "hallucinations-leaderboard/results",
-          "error": "HTTPError",
-          "detail": "HTTP Error 501: Not Implemented"
-        },
-        {
-          "id": "hanzoai/zen-agentic-dataset",
-          "error": "ValueError",
-          "detail": "Aucune partition accessible"
-        },
-        {
-          "id": "HaomingLuo/AgentFEM-Material-Loading-Memory",
-          "error": "HTTPError",
-          "detail": "HTTP Error 501: Not Implemented"
-        }
-      ],
-      "totalVerifiedExercises": 412
-    },
-    {
       "date": "2026-12-09T13:44:16+00:00",
       "skillId": "github-repository-technical-audit-v1",
       "result": "reinforced",
@@ -96825,25 +96600,293 @@
         }
       ],
       "totalVerifiedExercises": 418
+    },
+    {
+      "date": "2026-12-18T08:45:13+00:00",
+      "skillId": "github-repository-technical-audit-v1",
+      "result": "no-new-evidence",
+      "reportsPassed": 0,
+      "reportsRequired": 1,
+      "totalVerifiedExercises": 515,
+      "failures": [
+        {
+          "repository": "IvanMukherjee/fraud_detection_SQL_project",
+          "reason": "ValueError"
+        },
+        {
+          "repository": "iwik1329/iwik1329",
+          "reason": "ValueError"
+        },
+        {
+          "repository": "J878-commits/Maincrafts-Internship-Task-1",
+          "reason": "ValueError"
+        },
+        {
+          "repository": "jacekszulcc/n8n-automations",
+          "reason": "ValueError"
+        },
+        {
+          "repository": "jagadishk112002-boop/suvarna-store",
+          "reason": "ValueError"
+        },
+        {
+          "repository": "jagathsrujan/agentic-cad-factory",
+          "reason": "ValueError"
+        },
+        {
+          "repository": "jahnavi-sh/Database_Design_Car_Rental_Business",
+          "reason": "ValueError"
+        },
+        {
+          "repository": "JaimeenMakavana/prompts-registry",
+          "reason": "ValueError"
+        },
+        {
+          "repository": "jaindik/mcpfolio",
+          "reason": "ValueError"
+        },
+        {
+          "repository": "Jakpot23/Pay-As-You-Go",
+          "reason": "ValueError"
+        },
+        {
+          "repository": "jamesh716/dropship-automation-tool",
+          "reason": "ValueError"
+        },
+        {
+          "repository": "janessa2297/make-automation-projects",
+          "reason": "ValueError"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-18T08:45:21+00:00",
+      "skillId": "hf-model-task-classification-v1",
+      "result": "reinforced",
+      "reportsPassed": 2,
+      "reportsRequired": 1,
+      "totalVerifiedExercises": 394,
+      "failures": []
+    },
+    {
+      "date": "2026-12-18T08:45:21+00:00",
+      "skillId": "hf-dataset-usage-assessment-v1",
+      "result": "no-new-evidence",
+      "reportsPassed": 0,
+      "reportsRequired": 1,
+      "totalVerifiedExercises": 228,
+      "failures": [
+        {
+          "id": "nvidia/PhysicalAI-Autonomous-Vehicles",
+          "reason": "JSONDecodeError"
+        },
+        {
+          "id": "nvidia/PhysicalAI-Autonomous-Vehicles-Foundation4D",
+          "reason": "ValueError"
+        },
+        {
+          "id": "nvidia/PhysicalAI-Autonomous-Vehicles-Halos-Scenario-Transfer",
+          "reason": "ValueError"
+        },
+        {
+          "id": "nvidia/PhysicalAI-Autonomous-Vehicles-NCore",
+          "reason": "JSONDecodeError"
+        },
+        {
+          "id": "nvidia/PhysicalAI-Autonomous-Vehicles-NuRec",
+          "reason": "ValueError"
+        },
+        {
+          "id": "nvidia/ToolScale",
+          "reason": "ValueError"
+        },
+        {
+          "id": "NYUAD-ComNets/French_Text_False_Data",
+          "reason": "ValueError"
+        },
+        {
+          "id": "octava/indonesian-voice-transcription-1.5.9a-cv-fl-slrjv-md",
+          "reason": "ValueError"
+        },
+        {
+          "id": "odunola/bible-passage-transcription",
+          "reason": "ValueError"
+        },
+        {
+          "id": "Omegaindebt/Kisan_Call_Centre_Transcripts",
+          "reason": "ValueError"
+        },
+        {
+          "id": "Onegafer/vehicle_segmentation",
+          "reason": "ValueError"
+        },
+        {
+          "id": "open-agentic-robotics/OpenAgenticRobotics-v0.1",
+          "reason": "ValueError"
+        },
+        {
+          "id": "open-athena/science-tool-use-conversations",
+          "reason": "ValueError"
+        },
+        {
+          "id": "open-llm-leaderboard-old/details_llm-agents__tora-13b-v1.0",
+          "reason": "ValueError"
+        },
+        {
+          "id": "open-llm-leaderboard-old/details_llm-agents__tora-70b-v1.0",
+          "reason": "ValueError"
+        },
+        {
+          "id": "open-llm-leaderboard-old/details_llm-agents__tora-7b-v1.0",
+          "reason": "ValueError"
+        },
+        {
+          "id": "open-llm-leaderboard-old/details_llm-agents__tora-code-13b-v1.0",
+          "reason": "ValueError"
+        },
+        {
+          "id": "open-llm-leaderboard-old/details_llm-agents__tora-code-34b-v1.0",
+          "reason": "ValueError"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-18T08:45:21+00:00",
+      "skillId": "hf-space-runtime-diagnostics-v1",
+      "result": "reinforced",
+      "reportsPassed": 2,
+      "reportsRequired": 1,
+      "totalVerifiedExercises": 560,
+      "failures": []
+    },
+    {
+      "date": "2026-12-18T08:45:27+00:00",
+      "skillId": "hf-dataset-sample-ingestion-v1",
+      "result": "no-new-evidence",
+      "reportsPassed": 0,
+      "reportsRequired": 1,
+      "failedResources": [
+        {
+          "id": "fox7005/tool",
+          "error": "HTTPError",
+          "detail": "HTTP Error 501: Not Implemented"
+        },
+        {
+          "id": "FreedomIntelligence/MMLU_French",
+          "error": "HTTPError",
+          "detail": "HTTP Error 501: Not Implemented"
+        },
+        {
+          "id": "french-open-data/affichage-legal-de-la-ville-et-de-l-eurometropole-de-strasbourg",
+          "error": "HTTPError",
+          "detail": "HTTP Error 501: Not Implemented"
+        },
+        {
+          "id": "french-open-data/comptes-des-associations-fichier-reformate",
+          "error": "HTTPError",
+          "detail": "HTTP Error 501: Not Implemented"
+        },
+        {
+          "id": "french-open-data/denombrement-annuel-des-usagers-des-urssaf-par-organisme-de-gestion",
+          "error": "HTTPError",
+          "detail": "HTTP Error 501: Not Implemented"
+        },
+        {
+          "id": "french-open-data/denombrement-annuel-des-usagers-des-urssaf-par-region",
+          "error": "HTTPError",
+          "detail": "HTTP Error 501: Not Implemented"
+        },
+        {
+          "id": "french-open-data/nombre-annuel-de-delais-de-paiement-octroyes-par-les-urssaf",
+          "error": "HTTPError",
+          "detail": "HTTP Error 501: Not Implemented"
+        },
+        {
+          "id": "french-open-data/resultats-de-l-activite-du-controle-et-de-prevention-par-les-urssaf",
+          "error": "HTTPError",
+          "detail": "HTTP Error 501: Not Implemented"
+        },
+        {
+          "id": "french-open-data/resultats-de-la-lutte-contre-le-travail-dissimule-par-les-urssaf",
+          "error": "HTTPError",
+          "detail": "HTTP Error 501: Not Implemented"
+        },
+        {
+          "id": "Gene829/gene-llm-agents-corpus",
+          "error": "HTTPError",
+          "detail": "HTTP Error 501: Not Implemented"
+        },
+        {
+          "id": "Gene829/gene-llm-agents-instruct",
+          "error": "HTTPError",
+          "detail": "HTTP Error 501: Not Implemented"
+        },
+        {
+          "id": "GEOcite/DocumentSegmentationDataset",
+          "error": "HTTPError",
+          "detail": "HTTP Error 501: Not Implemented"
+        },
+        {
+          "id": "gigant/african_accented_french",
+          "error": "HTTPError",
+          "detail": "HTTP Error 501: Not Implemented"
+        },
+        {
+          "id": "google/asimov_agentic",
+          "error": "HTTPError",
+          "detail": "HTTP Error 401: Unauthorized"
+        },
+        {
+          "id": "Gyubeum/AndroidFlux_Failure_Recovery_Eval_Agent",
+          "error": "ValueError",
+          "detail": "Aucune partition accessible"
+        },
+        {
+          "id": "hallucinations-leaderboard/results",
+          "error": "HTTPError",
+          "detail": "HTTP Error 501: Not Implemented"
+        },
+        {
+          "id": "hanzoai/zen-agentic-dataset",
+          "error": "ValueError",
+          "detail": "Aucune partition accessible"
+        },
+        {
+          "id": "HaomingLuo/AgentFEM-Material-Loading-Memory",
+          "error": "HTTPError",
+          "detail": "HTTP Error 501: Not Implemented"
+        },
+        {
+          "id": "haritzpuerto/MetaQA_Agents_Predictions",
+          "error": "HTTPError",
+          "detail": "HTTP Error 501: Not Implemented"
+        },
+        {
+          "id": "HenryYHW/Vehicle_Power_Type_Trajectory_Dataset",
+          "error": "HTTPError",
+          "detail": "HTTP Error 401: Unauthorized"
+        }
+      ],
+      "totalVerifiedExercises": 418
     }
   ],
   "lastCapabilityVerification": {
-    "date": "2026-12-18T02:37:46+00:00",
+    "date": "2026-12-18T08:45:27+00:00",
     "skillId": "hf-dataset-sample-ingestion-v1",
     "result": "no-new-evidence"
   },
   "discovery": {
-    "cursor": 279,
+    "cursor": 280,
     "capacity": 20000,
-    "lastBatch": 28,
+    "lastBatch": 10,
     "newByCategory": {
-      "github": 18,
-      "models": 9,
-      "datasets": 0,
+      "github": 0,
+      "models": 7,
+      "datasets": 2,
       "spaces": 1
     },
     "queriesLastRun": 7,
-    "totalSearchCycles": 279,
+    "totalSearchCycles": 280,
     "lastErrors": []
   },
   "approvedResources": [
