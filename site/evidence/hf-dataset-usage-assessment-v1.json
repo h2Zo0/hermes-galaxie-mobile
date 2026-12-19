@@ -3,7 +3,7 @@
   "title": "Qualifier licence et format de jeux de données IA",
   "status": "validated",
   "testedAt": "2026-10-27T13:09:45+00:00",
-  "lastPracticedAt": "2026-12-18T15:25:22+00:00",
+  "lastPracticedAt": "2026-12-19T18:41:34+00:00",
   "challenge": "Qualifier 2 jeux de données distincts, leur licence déclarée et au moins un format de fichier réellement inventorié.",
   "method": "API Hugging Face datasets, cardData/tags et siblings; aucune donnée confidentielle téléchargée",
   "scope": "Inventaire de formats et droits déclarés, pas audit juridique ni contrôle du contenu.",
@@ -2597,6 +2597,28 @@
         "jsonl"
       ],
       "listedFiles": 6,
+      "access": "public"
+    },
+    {
+      "id": "PrometheusML1256/dsh-toolsmith",
+      "source": "https://huggingface.co/datasets/PrometheusML1256/dsh-toolsmith",
+      "observedAt": "2026-12-19T18:41:34+00:00",
+      "declaredLicense": "apache-2.0",
+      "formats": [
+        "jsonl"
+      ],
+      "listedFiles": 4,
+      "access": "public"
+    },
+    {
+      "id": "Qwen/AgentWorldBench",
+      "source": "https://huggingface.co/datasets/Qwen/AgentWorldBench",
+      "observedAt": "2026-12-19T18:41:34+00:00",
+      "declaredLicense": "apache-2.0",
+      "formats": [
+        "jsonl"
+      ],
+      "listedFiles": 9,
       "access": "public"
     }
   ]

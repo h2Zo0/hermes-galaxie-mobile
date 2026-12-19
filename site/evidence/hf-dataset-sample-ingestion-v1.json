@@ -3,7 +3,7 @@
   "title": "Lire et contrôler des échantillons de datasets publics",
   "status": "validated",
   "testedAt": "2026-10-27T13:09:46+00:00",
-  "lastPracticedAt": "2026-12-19T14:29:11+00:00",
+  "lastPracticedAt": "2026-12-19T18:41:38+00:00",
   "method": "Datasets Server splits + rows; exercice réel de normalisation JSON",
   "challenge": "Lire effectivement 2 datasets, contrôler leurs schémas, calculer une empreinte sans conserver leurs données",
   "checksPassed": true,
@@ -8712,6 +8712,38 @@
       "rowCount": 3,
       "sampleSha256": "88f66976eb5b06bab00578f9b2f325a3075dd7b869058d5f220800bc2e4c798f",
       "observedAt": "2026-12-19T14:29:11+00:00",
+      "approvedFor": "read-only-dataset-sampling",
+      "limitations": "Lecture API d'échantillons, contrôles de schéma en environnement isolé; ni entraînement de modèle ni réutilisation commerciale garantie"
+    },
+    {
+      "id": "ipartzix/document",
+      "source": "https://huggingface.co/datasets/ipartzix/document",
+      "config": "default",
+      "split": "train",
+      "columns": [
+        "image",
+        "label"
+      ],
+      "rowCount": 3,
+      "sampleSha256": "b4aa197161ad5d8da967f518c1948a8b4a45882322c95146d0df0ba95d5e0e7c",
+      "observedAt": "2026-12-19T18:41:38+00:00",
+      "approvedFor": "read-only-dataset-sampling",
+      "limitations": "Lecture API d'échantillons, contrôles de schéma en environnement isolé; ni entraînement de modèle ni réutilisation commerciale garantie"
+    },
+    {
+      "id": "jadaspecialist/DeepSeek-V4.1-Flash-Agentic-Reasoning-Traces",
+      "source": "https://huggingface.co/datasets/jadaspecialist/DeepSeek-V4.1-Flash-Agentic-Reasoning-Traces",
+      "config": "default",
+      "split": "train",
+      "columns": [
+        "domain",
+        "effort",
+        "id",
+        "messages"
+      ],
+      "rowCount": 3,
+      "sampleSha256": "163014b07f79a51f2957c97fa088b93ac17e59e9d52be905a12fe8664fc01996",
+      "observedAt": "2026-12-19T18:41:38+00:00",
       "approvedFor": "read-only-dataset-sampling",
       "limitations": "Lecture API d'échantillons, contrôles de schéma en environnement isolé; ni entraînement de modèle ni réutilisation commerciale garantie"
     }
