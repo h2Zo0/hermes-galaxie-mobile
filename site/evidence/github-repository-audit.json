@@ -3,7 +3,7 @@
   "title": "Analyser techniquement un dépôt GitHub public",
   "status": "validated",
   "testedAt": "2026-10-27T12:30:54+00:00",
-  "lastPracticedAt": "2026-12-17T23:26:53+00:00",
+  "lastPracticedAt": "2026-12-19T14:28:56+00:00",
   "challenge": "Auditer plusieurs dépôts publics découverts, identifier leur langage dominant et calculer sa part réelle.",
   "method": "GET /repos/{owner}/{repo} et /languages via api.github.com; calcul local vérifié",
   "checksPassed": true,
@@ -8587,6 +8587,20 @@
       "archived": false,
       "starsAtTest": 0,
       "pushedAt": "2026-11-25T12:33:09Z"
+    },
+    {
+      "repository": "j-b-git-code/ai-process-automation",
+      "url": "https://github.com/j-b-git-code/ai-process-automation",
+      "defaultBranch": "main",
+      "primaryLanguage": "Jupyter Notebook",
+      "primaryLanguageSharePercent": 100.0,
+      "languageBytes": {
+        "Jupyter Notebook": 573547
+      },
+      "totalLanguageBytes": 573547,
+      "archived": false,
+      "starsAtTest": 0,
+      "pushedAt": "2026-12-12T04:10:46Z"
     }
   ],
   "scope": "Lecture et analyse de métadonnées GitHub, sans exécuter de code tiers."
