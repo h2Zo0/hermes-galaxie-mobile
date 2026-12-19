@@ -3,7 +3,7 @@
   "title": "Classer des modèles IA par tâche et licence déclarée",
   "status": "validated",
   "testedAt": "2026-10-27T13:09:45+00:00",
-  "lastPracticedAt": "2026-12-18T23:26:11+00:00",
+  "lastPracticedAt": "2026-12-19T02:29:43+00:00",
   "challenge": "Classer 2 modèles différents à partir de leur fiche API, avec tâche et licence déclarée vérifiées.",
   "method": "API Hugging Face models, pipeline_tag et cardData/tags; aucun chargement de poids ni inférence",
   "scope": "Qualification des métadonnées de modèles, pas exécution ni comparaison de performances.",
@@ -3590,6 +3590,24 @@
       "declaredLicense": "apache-2.0",
       "access": "public",
       "modelFiles": 14
+    },
+    {
+      "id": "naver/xprovence-reranker-bgem3-v2",
+      "source": "https://huggingface.co/naver/xprovence-reranker-bgem3-v2",
+      "observedAt": "2026-12-19T02:29:43+00:00",
+      "task": "text-ranking",
+      "declaredLicense": "cc-by-nc-nd-4.0",
+      "access": "public",
+      "modelFiles": 9
+    },
+    {
+      "id": "nomic-ai/nomic-embed-vision-v1.5",
+      "source": "https://huggingface.co/nomic-ai/nomic-embed-vision-v1.5",
+      "observedAt": "2026-12-19T02:29:43+00:00",
+      "task": "image-feature-extraction",
+      "declaredLicense": "apache-2.0",
+      "access": "public",
+      "modelFiles": 12
     }
   ]
 }
