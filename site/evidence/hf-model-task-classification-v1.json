@@ -3,7 +3,7 @@
   "title": "Classer des modèles IA par tâche et licence déclarée",
   "status": "validated",
   "testedAt": "2026-10-27T13:09:45+00:00",
-  "lastPracticedAt": "2026-12-19T18:41:34+00:00",
+  "lastPracticedAt": "2026-12-19T21:42:38+00:00",
   "challenge": "Classer 2 modèles différents à partir de leur fiche API, avec tâche et licence déclarée vérifiées.",
   "method": "API Hugging Face models, pipeline_tag et cardData/tags; aucun chargement de poids ni inférence",
   "scope": "Qualification des métadonnées de modèles, pas exécution ni comparaison de performances.",
@@ -3662,6 +3662,24 @@
       "declaredLicense": "mit",
       "access": "public",
       "modelFiles": 28
+    },
+    {
+      "id": "OliviaRossi/Qwen3.5-9B-C3SM-SDM-Agentic-Coder-GGUF",
+      "source": "https://huggingface.co/OliviaRossi/Qwen3.5-9B-C3SM-SDM-Agentic-Coder-GGUF",
+      "observedAt": "2026-12-19T21:42:38+00:00",
+      "task": "text-generation",
+      "declaredLicense": "apache-2.0",
+      "access": "public",
+      "modelFiles": 3
+    },
+    {
+      "id": "onnx-community/jina-embeddings-v5-omni-nano-ONNX",
+      "source": "https://huggingface.co/onnx-community/jina-embeddings-v5-omni-nano-ONNX",
+      "observedAt": "2026-12-19T21:42:38+00:00",
+      "task": "feature-extraction",
+      "declaredLicense": "cc-by-nc-4.0",
+      "access": "public",
+      "modelFiles": 29
     }
   ]
 }

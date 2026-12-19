@@ -3,7 +3,7 @@
   "title": "Qualifier licence et format de jeux de données IA",
   "status": "validated",
   "testedAt": "2026-10-27T13:09:45+00:00",
-  "lastPracticedAt": "2026-12-19T18:41:34+00:00",
+  "lastPracticedAt": "2026-12-19T21:42:38+00:00",
   "challenge": "Qualifier 2 jeux de données distincts, leur licence déclarée et au moins un format de fichier réellement inventorié.",
   "method": "API Hugging Face datasets, cardData/tags et siblings; aucune donnée confidentielle téléchargée",
   "scope": "Inventaire de formats et droits déclarés, pas audit juridique ni contrôle du contenu.",
@@ -2620,6 +2620,28 @@
       ],
       "listedFiles": 9,
       "access": "public"
+    },
+    {
+      "id": "ranksu/imagenet_subtask_vehicle",
+      "source": "https://huggingface.co/datasets/ranksu/imagenet_subtask_vehicle",
+      "observedAt": "2026-12-19T21:42:38+00:00",
+      "declaredLicense": "apache-2.0",
+      "formats": [
+        "zip"
+      ],
+      "listedFiles": 3,
+      "access": "public"
+    },
+    {
+      "id": "ratschlab/KPMP_virtual_spatial_transcriptomics_atlas",
+      "source": "https://huggingface.co/datasets/ratschlab/KPMP_virtual_spatial_transcriptomics_atlas",
+      "observedAt": "2026-12-19T21:42:38+00:00",
+      "declaredLicense": "cc-by-nc-sa-4.0",
+      "formats": [
+        "csv"
+      ],
+      "listedFiles": 1537,
+      "access": "restreint"
     }
   ]
 }
