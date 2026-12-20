@@ -3,7 +3,7 @@
   "title": "Lire et contrôler des échantillons de datasets publics",
   "status": "validated",
   "testedAt": "2026-10-27T13:09:46+00:00",
-  "lastPracticedAt": "2026-12-20T15:46:24+00:00",
+  "lastPracticedAt": "2026-12-20T19:38:45+00:00",
   "method": "Datasets Server splits + rows; exercice réel de normalisation JSON",
   "challenge": "Lire effectivement 2 datasets, contrôler leurs schémas, calculer une empreinte sans conserver leurs données",
   "checksPassed": true,
@@ -8857,6 +8857,45 @@
       "rowCount": 3,
       "sampleSha256": "3ba96c5698bef8d960a9cae7b955c6c98ae7bf4564986bdaa03b18ffec38bb24",
       "observedAt": "2026-12-20T15:46:24+00:00",
+      "approvedFor": "read-only-dataset-sampling",
+      "limitations": "Lecture API d'échantillons, contrôles de schéma en environnement isolé; ni entraînement de modèle ni réutilisation commerciale garantie"
+    },
+    {
+      "id": "justrunme/airlock-agent-security-corpus",
+      "source": "https://huggingface.co/datasets/justrunme/airlock-agent-security-corpus",
+      "config": "independent",
+      "split": "attack",
+      "columns": [
+        "code",
+        "kind",
+        "lang",
+        "line",
+        "listed_miss",
+        "note",
+        "triage"
+      ],
+      "rowCount": 3,
+      "sampleSha256": "b3171e93403f48ee49bfe7a350259c6ebc0776defc4e188825c5cbc25414386f",
+      "observedAt": "2026-12-20T19:38:45+00:00",
+      "approvedFor": "read-only-dataset-sampling",
+      "limitations": "Lecture API d'échantillons, contrôles de schéma en environnement isolé; ni entraînement de modèle ni réutilisation commerciale garantie"
+    },
+    {
+      "id": "KaLM-Embedding/KaLM-embedding-finetuning-data-french",
+      "source": "https://huggingface.co/datasets/KaLM-Embedding/KaLM-embedding-finetuning-data-french",
+      "config": "default",
+      "split": "train",
+      "columns": [
+        "neg",
+        "origin_neg",
+        "origin_pos",
+        "origin_query",
+        "pos",
+        "query"
+      ],
+      "rowCount": 3,
+      "sampleSha256": "96e5e2e5c07f552940f756049e81de19ffb0ddfa6d5963368c32da97dc34c3ac",
+      "observedAt": "2026-12-20T19:38:45+00:00",
       "approvedFor": "read-only-dataset-sampling",
       "limitations": "Lecture API d'échantillons, contrôles de schéma en environnement isolé; ni entraînement de modèle ni réutilisation commerciale garantie"
     }

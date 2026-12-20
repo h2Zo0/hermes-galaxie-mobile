@@ -3,7 +3,7 @@
   "title": "Diagnostiquer le runtime de démonstrations IA",
   "status": "validated",
   "testedAt": "2026-10-27T13:09:45+00:00",
-  "lastPracticedAt": "2026-12-20T15:46:21+00:00",
+  "lastPracticedAt": "2026-12-20T19:38:42+00:00",
   "challenge": "Diagnostiquer 2 Spaces distincts, leur SDK déclaré et leur stade d'exécution fourni par l'API.",
   "method": "API Hugging Face spaces, sdk/cardData et runtime.stage; état observé à un instant donné",
   "scope": "Diagnostic déclaratif du runtime, pas test d'interaction avec le produit ni garantie de disponibilité future.",
@@ -5245,6 +5245,24 @@
       "sdk": "gradio",
       "runtimeStage": "SLEEPING",
       "availableNow": false,
+      "note": "La disponibilité est un instantané, pas une promesse de service"
+    },
+    {
+      "id": "kardashevomega/x402-agent",
+      "source": "https://huggingface.co/spaces/kardashevomega/x402-agent",
+      "observedAt": "2026-12-20T19:38:42+00:00",
+      "sdk": "static",
+      "runtimeStage": "RUNNING",
+      "availableNow": true,
+      "note": "La disponibilité est un instantané, pas une promesse de service"
+    },
+    {
+      "id": "Kaviya-M/meta-agent-gym",
+      "source": "https://huggingface.co/spaces/Kaviya-M/meta-agent-gym",
+      "observedAt": "2026-12-20T19:38:42+00:00",
+      "sdk": "docker",
+      "runtimeStage": "RUNNING",
+      "availableNow": true,
       "note": "La disponibilité est un instantané, pas une promesse de service"
     }
   ]
