@@ -3,7 +3,7 @@
   "title": "Classer des modèles IA par tâche et licence déclarée",
   "status": "validated",
   "testedAt": "2026-10-27T13:09:45+00:00",
-  "lastPracticedAt": "2026-12-19T21:42:38+00:00",
+  "lastPracticedAt": "2026-12-20T00:02:09+00:00",
   "challenge": "Classer 2 modèles différents à partir de leur fiche API, avec tâche et licence déclarée vérifiées.",
   "method": "API Hugging Face models, pipeline_tag et cardData/tags; aucun chargement de poids ni inférence",
   "scope": "Qualification des métadonnées de modèles, pas exécution ni comparaison de performances.",
@@ -3680,6 +3680,24 @@
       "declaredLicense": "cc-by-nc-4.0",
       "access": "public",
       "modelFiles": 29
+    },
+    {
+      "id": "Octen/Octen-Embedding-4B-INT8",
+      "source": "https://huggingface.co/Octen/Octen-Embedding-4B-INT8",
+      "observedAt": "2026-12-20T00:02:09+00:00",
+      "task": "sentence-similarity",
+      "declaredLicense": "apache-2.0",
+      "access": "public",
+      "modelFiles": 15
+    },
+    {
+      "id": "Octen/Octen-Embedding-8B",
+      "source": "https://huggingface.co/Octen/Octen-Embedding-8B",
+      "observedAt": "2026-12-20T00:02:09+00:00",
+      "task": "sentence-similarity",
+      "declaredLicense": "apache-2.0",
+      "access": "public",
+      "modelFiles": 19
     }
   ]
 }

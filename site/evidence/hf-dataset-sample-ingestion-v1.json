@@ -3,7 +3,7 @@
   "title": "Lire et contrôler des échantillons de datasets publics",
   "status": "validated",
   "testedAt": "2026-10-27T13:09:46+00:00",
-  "lastPracticedAt": "2026-12-19T21:42:42+00:00",
+  "lastPracticedAt": "2026-12-20T00:02:12+00:00",
   "method": "Datasets Server splits + rows; exercice réel de normalisation JSON",
   "challenge": "Lire effectivement 2 datasets, contrôler leurs schémas, calculer une empreinte sans conserver leurs données",
   "checksPassed": true,
@@ -8758,6 +8758,32 @@
       "rowCount": 3,
       "sampleSha256": "520eb491663f094091a434e4acbcaa2846db51ecf120b6d8ad09a9d6df86a15c",
       "observedAt": "2026-12-19T21:42:42+00:00",
+      "approvedFor": "read-only-dataset-sampling",
+      "limitations": "Lecture API d'échantillons, contrôles de schéma en environnement isolé; ni entraînement de modèle ni réutilisation commerciale garantie"
+    },
+    {
+      "id": "jdorm/forecast-agent-bench-weather",
+      "source": "https://huggingface.co/datasets/jdorm/forecast-agent-bench-weather",
+      "config": "questions",
+      "split": "train",
+      "columns": [
+        "climatology",
+        "date",
+        "decision_time_utc",
+        "extraction",
+        "mos_based",
+        "outcome",
+        "period",
+        "qid",
+        "ssp",
+        "station",
+        "threshold_f",
+        "track",
+        "vote"
+      ],
+      "rowCount": 3,
+      "sampleSha256": "ed875208b5b4a2378e1c81019433a86458731117398b599466869bf04f82b8fd",
+      "observedAt": "2026-12-20T00:02:12+00:00",
       "approvedFor": "read-only-dataset-sampling",
       "limitations": "Lecture API d'échantillons, contrôles de schéma en environnement isolé; ni entraînement de modèle ni réutilisation commerciale garantie"
     }
