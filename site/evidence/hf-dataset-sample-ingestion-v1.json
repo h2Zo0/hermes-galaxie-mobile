@@ -3,7 +3,7 @@
   "title": "Lire et contrôler des échantillons de datasets publics",
   "status": "validated",
   "testedAt": "2026-10-27T13:09:46+00:00",
-  "lastPracticedAt": "2026-12-20T00:02:12+00:00",
+  "lastPracticedAt": "2026-12-20T10:28:12+00:00",
   "method": "Datasets Server splits + rows; exercice réel de normalisation JSON",
   "challenge": "Lire effectivement 2 datasets, contrôler leurs schémas, calculer une empreinte sans conserver leurs données",
   "checksPassed": true,
@@ -8784,6 +8784,50 @@
       "rowCount": 3,
       "sampleSha256": "ed875208b5b4a2378e1c81019433a86458731117398b599466869bf04f82b8fd",
       "observedAt": "2026-12-20T00:02:12+00:00",
+      "approvedFor": "read-only-dataset-sampling",
+      "limitations": "Lecture API d'échantillons, contrôles de schéma en environnement isolé; ni entraînement de modèle ni réutilisation commerciale garantie"
+    },
+    {
+      "id": "JevAgentHarness/AgentDecision-train",
+      "source": "https://huggingface.co/datasets/JevAgentHarness/AgentDecision-train",
+      "config": "v1",
+      "split": "train",
+      "columns": [
+        "after_error",
+        "arm",
+        "dp",
+        "episode_success",
+        "id",
+        "jevgym_seed",
+        "kind",
+        "label_source",
+        "meta",
+        "options",
+        "q_values",
+        "question",
+        "source",
+        "state",
+        "step",
+        "target"
+      ],
+      "rowCount": 3,
+      "sampleSha256": "ebb757926bdf0fabc308cd185642b62619a33513057ad932be24825d75e3dc82",
+      "observedAt": "2026-12-20T10:28:12+00:00",
+      "approvedFor": "read-only-dataset-sampling",
+      "limitations": "Lecture API d'échantillons, contrôles de schéma en environnement isolé; ni entraînement de modèle ni réutilisation commerciale garantie"
+    },
+    {
+      "id": "joelniklaus/mining_legal_arguments_agent",
+      "source": "https://huggingface.co/datasets/joelniklaus/mining_legal_arguments_agent",
+      "config": "default",
+      "split": "train",
+      "columns": [
+        "labels",
+        "tokens"
+      ],
+      "rowCount": 3,
+      "sampleSha256": "d6265baa7b339dd57f9e717aa732b10bcfd1d6cadb96456af39b80636bc3f14f",
+      "observedAt": "2026-12-20T10:28:12+00:00",
       "approvedFor": "read-only-dataset-sampling",
       "limitations": "Lecture API d'échantillons, contrôles de schéma en environnement isolé; ni entraînement de modèle ni réutilisation commerciale garantie"
     }
