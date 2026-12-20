@@ -3,7 +3,7 @@
   "title": "Diagnostiquer le runtime de démonstrations IA",
   "status": "validated",
   "testedAt": "2026-10-27T13:09:45+00:00",
-  "lastPracticedAt": "2026-12-20T00:02:09+00:00",
+  "lastPracticedAt": "2026-12-20T04:45:06+00:00",
   "challenge": "Diagnostiquer 2 Spaces distincts, leur SDK déclaré et leur stade d'exécution fourni par l'API.",
   "method": "API Hugging Face spaces, sdk/cardData et runtime.stage; état observé à un instant donné",
   "scope": "Diagnostic déclaratif du runtime, pas test d'interaction avec le produit ni garantie de disponibilité future.",
@@ -5188,6 +5188,24 @@
       "id": "ICML-2026-agent-repro/challenge",
       "source": "https://huggingface.co/spaces/ICML-2026-agent-repro/challenge",
       "observedAt": "2026-12-20T00:02:09+00:00",
+      "sdk": "static",
+      "runtimeStage": "RUNNING",
+      "availableNow": true,
+      "note": "La disponibilité est un instantané, pas une promesse de service"
+    },
+    {
+      "id": "ibm-granite/Granite-Vision-Document-Chat",
+      "source": "https://huggingface.co/spaces/ibm-granite/Granite-Vision-Document-Chat",
+      "observedAt": "2026-12-20T04:45:06+00:00",
+      "sdk": "gradio",
+      "runtimeStage": "RUNNING",
+      "availableNow": true,
+      "note": "La disponibilité est un instantané, pas une promesse de service"
+    },
+    {
+      "id": "iialonso/data-governance-audit-agent",
+      "source": "https://huggingface.co/spaces/iialonso/data-governance-audit-agent",
+      "observedAt": "2026-12-20T04:45:06+00:00",
       "sdk": "static",
       "runtimeStage": "RUNNING",
       "availableNow": true,

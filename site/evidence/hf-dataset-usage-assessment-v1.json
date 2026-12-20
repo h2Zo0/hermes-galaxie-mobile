@@ -3,7 +3,7 @@
   "title": "Qualifier licence et format de jeux de données IA",
   "status": "validated",
   "testedAt": "2026-10-27T13:09:45+00:00",
-  "lastPracticedAt": "2026-12-20T00:02:09+00:00",
+  "lastPracticedAt": "2026-12-20T04:45:06+00:00",
   "challenge": "Qualifier 2 jeux de données distincts, leur licence déclarée et au moins un format de fichier réellement inventorié.",
   "method": "API Hugging Face datasets, cardData/tags et siblings; aucune donnée confidentielle téléchargée",
   "scope": "Inventaire de formats et droits déclarés, pas audit juridique ni contrôle du contenu.",
@@ -2663,6 +2663,31 @@
         "parquet"
       ],
       "listedFiles": 541,
+      "access": "public"
+    },
+    {
+      "id": "rbtrprjkt/m12-nut-tool_fasten_nodepth",
+      "source": "https://huggingface.co/datasets/rbtrprjkt/m12-nut-tool_fasten_nodepth",
+      "observedAt": "2026-12-20T04:45:06+00:00",
+      "declaredLicense": "apache-2.0",
+      "formats": [
+        "json",
+        "parquet"
+      ],
+      "listedFiles": 61,
+      "access": "public"
+    },
+    {
+      "id": "reactive-labs/engineering-documents",
+      "source": "https://huggingface.co/datasets/reactive-labs/engineering-documents",
+      "observedAt": "2026-12-20T04:45:06+00:00",
+      "declaredLicense": "apache-2.0",
+      "formats": [
+        "csv",
+        "json",
+        "txt"
+      ],
+      "listedFiles": 2214,
       "access": "public"
     }
   ]
