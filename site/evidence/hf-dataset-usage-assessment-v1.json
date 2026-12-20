@@ -3,7 +3,7 @@
   "title": "Qualifier licence et format de jeux de données IA",
   "status": "validated",
   "testedAt": "2026-10-27T13:09:45+00:00",
-  "lastPracticedAt": "2026-12-20T10:28:08+00:00",
+  "lastPracticedAt": "2026-12-20T15:46:21+00:00",
   "challenge": "Qualifier 2 jeux de données distincts, leur licence déclarée et au moins un format de fichier réellement inventorié.",
   "method": "API Hugging Face datasets, cardData/tags et siblings; aucune donnée confidentielle téléchargée",
   "scope": "Inventaire de formats et droits déclarés, pas audit juridique ni contrôle du contenu.",
@@ -2712,6 +2712,30 @@
         "jsonl"
       ],
       "listedFiles": 3,
+      "access": "public"
+    },
+    {
+      "id": "rogue-security/coding-agent-security-benchmark",
+      "source": "https://huggingface.co/datasets/rogue-security/coding-agent-security-benchmark",
+      "observedAt": "2026-12-20T15:46:21+00:00",
+      "declaredLicense": "cc-by-nc-4.0",
+      "formats": [
+        "parquet"
+      ],
+      "listedFiles": 3,
+      "access": "public"
+    },
+    {
+      "id": "RootCauseAnalytics/synthetic-australian-medical-documents-sample",
+      "source": "https://huggingface.co/datasets/RootCauseAnalytics/synthetic-australian-medical-documents-sample",
+      "observedAt": "2026-12-20T15:46:21+00:00",
+      "declaredLicense": "cc-by-nc-4.0",
+      "formats": [
+        "csv",
+        "json",
+        "jsonl"
+      ],
+      "listedFiles": 108,
       "access": "public"
     }
   ]

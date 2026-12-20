@@ -3,7 +3,7 @@
   "title": "Lire et contrôler des échantillons de datasets publics",
   "status": "validated",
   "testedAt": "2026-10-27T13:09:46+00:00",
-  "lastPracticedAt": "2026-12-20T10:28:12+00:00",
+  "lastPracticedAt": "2026-12-20T15:46:24+00:00",
   "method": "Datasets Server splits + rows; exercice réel de normalisation JSON",
   "challenge": "Lire effectivement 2 datasets, contrôler leurs schémas, calculer une empreinte sans conserver leurs données",
   "checksPassed": true,
@@ -8828,6 +8828,35 @@
       "rowCount": 3,
       "sampleSha256": "d6265baa7b339dd57f9e717aa732b10bcfd1d6cadb96456af39b80636bc3f14f",
       "observedAt": "2026-12-20T10:28:12+00:00",
+      "approvedFor": "read-only-dataset-sampling",
+      "limitations": "Lecture API d'échantillons, contrôles de schéma en environnement isolé; ni entraînement de modèle ni réutilisation commerciale garantie"
+    },
+    {
+      "id": "JohnTan38/sparrow-invoice-v1",
+      "source": "https://huggingface.co/datasets/JohnTan38/sparrow-invoice-v1",
+      "config": "default",
+      "split": "train",
+      "columns": [
+        "text"
+      ],
+      "rowCount": 1,
+      "sampleSha256": "75b87b5a7a872e2b33bd6dcf342b4ebf2c355eb40b5f200ffe2b16e7d71ef85a",
+      "observedAt": "2026-12-20T15:46:24+00:00",
+      "approvedFor": "read-only-dataset-sampling",
+      "limitations": "Lecture API d'échantillons, contrôles de schéma en environnement isolé; ni entraînement de modèle ni réutilisation commerciale garantie"
+    },
+    {
+      "id": "JusteLeo/French-emotion",
+      "source": "https://huggingface.co/datasets/JusteLeo/French-emotion",
+      "config": "default",
+      "split": "train",
+      "columns": [
+        "label",
+        "text"
+      ],
+      "rowCount": 3,
+      "sampleSha256": "3ba96c5698bef8d960a9cae7b955c6c98ae7bf4564986bdaa03b18ffec38bb24",
+      "observedAt": "2026-12-20T15:46:24+00:00",
       "approvedFor": "read-only-dataset-sampling",
       "limitations": "Lecture API d'échantillons, contrôles de schéma en environnement isolé; ni entraînement de modèle ni réutilisation commerciale garantie"
     }
