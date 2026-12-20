@@ -3,7 +3,7 @@
   "title": "Lire et contrôler des échantillons de datasets publics",
   "status": "validated",
   "testedAt": "2026-10-27T13:09:46+00:00",
-  "lastPracticedAt": "2026-12-20T19:38:45+00:00",
+  "lastPracticedAt": "2026-12-20T22:48:45+00:00",
   "method": "Datasets Server splits + rows; exercice réel de normalisation JSON",
   "challenge": "Lire effectivement 2 datasets, contrôler leurs schémas, calculer une empreinte sans conserver leurs données",
   "checksPassed": true,
@@ -8896,6 +8896,41 @@
       "rowCount": 3,
       "sampleSha256": "96e5e2e5c07f552940f756049e81de19ffb0ddfa6d5963368c32da97dc34c3ac",
       "observedAt": "2026-12-20T19:38:45+00:00",
+      "approvedFor": "read-only-dataset-sampling",
+      "limitations": "Lecture API d'échantillons, contrôles de schéma en environnement isolé; ni entraînement de modèle ni réutilisation commerciale garantie"
+    },
+    {
+      "id": "kasys/multimodal-tip-of-the-tongue-retrieval-for-scientific-documents",
+      "source": "https://huggingface.co/datasets/kasys/multimodal-tip-of-the-tongue-retrieval-for-scientific-documents",
+      "config": "tot-queries",
+      "split": "test",
+      "columns": [
+        "metadata",
+        "negative_ids",
+        "query",
+        "query_id",
+        "relevant_ids"
+      ],
+      "rowCount": 3,
+      "sampleSha256": "782caaa65a90c6a4cd6b843235b471df9ee2bcc76045084ff9a783b41736b691",
+      "observedAt": "2026-12-20T22:48:45+00:00",
+      "approvedFor": "read-only-dataset-sampling",
+      "limitations": "Lecture API d'échantillons, contrôles de schéma en environnement isolé; ni entraînement de modèle ni réutilisation commerciale garantie"
+    },
+    {
+      "id": "kenhktsui/open-toolformer-retrieval-multi-neg-result",
+      "source": "https://huggingface.co/datasets/kenhktsui/open-toolformer-retrieval-multi-neg-result",
+      "config": "default",
+      "split": "train",
+      "columns": [
+        "meta",
+        "question",
+        "response",
+        "system_prompt"
+      ],
+      "rowCount": 3,
+      "sampleSha256": "d162d204cc4c2d2865671daf54eec8bab7e804734e44087bea11c43ab9a0d147",
+      "observedAt": "2026-12-20T22:48:45+00:00",
       "approvedFor": "read-only-dataset-sampling",
       "limitations": "Lecture API d'échantillons, contrôles de schéma en environnement isolé; ni entraînement de modèle ni réutilisation commerciale garantie"
     }
