@@ -3,7 +3,7 @@
   "title": "Qualifier licence et format de jeux de données IA",
   "status": "validated",
   "testedAt": "2026-10-27T13:09:45+00:00",
-  "lastPracticedAt": "2026-12-21T07:52:43+00:00",
+  "lastPracticedAt": "2026-12-21T17:20:22+00:00",
   "challenge": "Qualifier 2 jeux de données distincts, leur licence déclarée et au moins un format de fichier réellement inventorié.",
   "method": "API Hugging Face datasets, cardData/tags et siblings; aucune donnée confidentielle téléchargée",
   "scope": "Inventaire de formats et droits déclarés, pas audit juridique ni contrôle du contenu.",
@@ -2833,6 +2833,28 @@
         "jsonl"
       ],
       "listedFiles": 188,
+      "access": "public"
+    },
+    {
+      "id": "Tevatron/AgentIR-data",
+      "source": "https://huggingface.co/datasets/Tevatron/AgentIR-data",
+      "observedAt": "2026-12-21T17:20:22+00:00",
+      "declaredLicense": "apache-2.0",
+      "formats": [
+        "jsonl"
+      ],
+      "listedFiles": 3,
+      "access": "public"
+    },
+    {
+      "id": "th1nhng0/vietnamese-legal-documents",
+      "source": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents",
+      "observedAt": "2026-12-21T17:20:22+00:00",
+      "declaredLicense": "cc-by-4.0",
+      "formats": [
+        "parquet"
+      ],
+      "listedFiles": 25,
       "access": "public"
     }
   ]

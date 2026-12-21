@@ -3,7 +3,7 @@
   "title": "Lire et contrôler des échantillons de datasets publics",
   "status": "validated",
   "testedAt": "2026-10-27T13:09:46+00:00",
-  "lastPracticedAt": "2026-12-21T07:52:46+00:00",
+  "lastPracticedAt": "2026-12-21T17:20:26+00:00",
   "method": "Datasets Server splits + rows; exercice réel de normalisation JSON",
   "challenge": "Lire effectivement 2 datasets, contrôler leurs schémas, calculer une empreinte sans conserver leurs données",
   "checksPassed": true,
@@ -9006,6 +9006,35 @@
       "rowCount": 3,
       "sampleSha256": "64cf079aedfc330b6ca3a5c4002af562233fe26456fc3b98022ae2550f635373",
       "observedAt": "2026-12-21T07:52:46+00:00",
+      "approvedFor": "read-only-dataset-sampling",
+      "limitations": "Lecture API d'échantillons, contrôles de schéma en environnement isolé; ni entraînement de modèle ni réutilisation commerciale garantie"
+    },
+    {
+      "id": "kth8/bash-toolcalls",
+      "source": "https://huggingface.co/datasets/kth8/bash-toolcalls",
+      "config": "default",
+      "split": "train",
+      "columns": [
+        "characters",
+        "command"
+      ],
+      "rowCount": 3,
+      "sampleSha256": "b60431d3f4cc59fc2cc962fc2ede9d432da15c6f063e67b8349441f1d6457d7e",
+      "observedAt": "2026-12-21T17:20:26+00:00",
+      "approvedFor": "read-only-dataset-sampling",
+      "limitations": "Lecture API d'échantillons, contrôles de schéma en environnement isolé; ni entraînement de modèle ni réutilisation commerciale garantie"
+    },
+    {
+      "id": "kuladeepmantri/4-Security-Tools-Pentesting",
+      "source": "https://huggingface.co/datasets/kuladeepmantri/4-Security-Tools-Pentesting",
+      "config": "default",
+      "split": "train",
+      "columns": [
+        "text"
+      ],
+      "rowCount": 3,
+      "sampleSha256": "fdd3cd1113622ae74037033e687ab058381f531038ed6bdc6b649d71b2e0dfa6",
+      "observedAt": "2026-12-21T17:20:26+00:00",
       "approvedFor": "read-only-dataset-sampling",
       "limitations": "Lecture API d'échantillons, contrôles de schéma en environnement isolé; ni entraînement de modèle ni réutilisation commerciale garantie"
     }
