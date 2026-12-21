@@ -3,7 +3,7 @@
   "title": "Qualifier licence et format de jeux de données IA",
   "status": "validated",
   "testedAt": "2026-10-27T13:09:45+00:00",
-  "lastPracticedAt": "2026-12-21T01:36:56+00:00",
+  "lastPracticedAt": "2026-12-21T07:52:43+00:00",
   "challenge": "Qualifier 2 jeux de données distincts, leur licence déclarée et au moins un format de fichier réellement inventorié.",
   "method": "API Hugging Face datasets, cardData/tags et siblings; aucune donnée confidentielle téléchargée",
   "scope": "Inventaire de formats et droits déclarés, pas audit juridique ni contrôle du contenu.",
@@ -2807,6 +2807,32 @@
         "json"
       ],
       "listedFiles": 2234,
+      "access": "public"
+    },
+    {
+      "id": "sudiptaigi/invoice-extraction-benchmark",
+      "source": "https://huggingface.co/datasets/sudiptaigi/invoice-extraction-benchmark",
+      "observedAt": "2026-12-21T07:52:43+00:00",
+      "declaredLicense": "cc-by-4.0",
+      "formats": [
+        "json",
+        "jsonl",
+        "txt"
+      ],
+      "listedFiles": 385,
+      "access": "public"
+    },
+    {
+      "id": "svami-ai/svami-agentic-id",
+      "source": "https://huggingface.co/datasets/svami-ai/svami-agentic-id",
+      "observedAt": "2026-12-21T07:52:43+00:00",
+      "declaredLicense": "cc-by-4.0",
+      "formats": [
+        "csv",
+        "json",
+        "jsonl"
+      ],
+      "listedFiles": 188,
       "access": "public"
     }
   ]

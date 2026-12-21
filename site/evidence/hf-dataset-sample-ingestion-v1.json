@@ -3,7 +3,7 @@
   "title": "Lire et contrôler des échantillons de datasets publics",
   "status": "validated",
   "testedAt": "2026-10-27T13:09:46+00:00",
-  "lastPracticedAt": "2026-12-21T01:37:00+00:00",
+  "lastPracticedAt": "2026-12-21T07:52:46+00:00",
   "method": "Datasets Server splits + rows; exercice réel de normalisation JSON",
   "challenge": "Lire effectivement 2 datasets, contrôler leurs schémas, calculer une empreinte sans conserver leurs données",
   "checksPassed": true,
@@ -8964,6 +8964,48 @@
       "rowCount": 3,
       "sampleSha256": "8f80a86f349f8b4b1ff40342fad4e4571765044b498918eab1d006a04436011d",
       "observedAt": "2026-12-21T01:37:00+00:00",
+      "approvedFor": "read-only-dataset-sampling",
+      "limitations": "Lecture API d'échantillons, contrôles de schéma en environnement isolé; ni entraînement de modèle ni réutilisation commerciale garantie"
+    },
+    {
+      "id": "kirankunapuli/cpq-tooluse-verified",
+      "source": "https://huggingface.co/datasets/kirankunapuli/cpq-tooluse-verified",
+      "config": "default",
+      "split": "train",
+      "columns": [
+        "account_id",
+        "family",
+        "label",
+        "messages",
+        "task_id"
+      ],
+      "rowCount": 3,
+      "sampleSha256": "1b6af47ff40782285fa27823e9408ea4fe32195164352450b154a25b5186de4d",
+      "observedAt": "2026-12-21T07:52:46+00:00",
+      "approvedFor": "read-only-dataset-sampling",
+      "limitations": "Lecture API d'échantillons, contrôles de schéma en environnement isolé; ni entraînement de modèle ni réutilisation commerciale garantie"
+    },
+    {
+      "id": "Ko-Yin-Maung/mig-burmese-audio-transcription",
+      "source": "https://huggingface.co/datasets/Ko-Yin-Maung/mig-burmese-audio-transcription",
+      "config": "default",
+      "split": "test",
+      "columns": [
+        "age",
+        "audio",
+        "bit_rate",
+        "category",
+        "duration",
+        "sex",
+        "size",
+        "speaker",
+        "title",
+        "transcription",
+        "type"
+      ],
+      "rowCount": 3,
+      "sampleSha256": "64cf079aedfc330b6ca3a5c4002af562233fe26456fc3b98022ae2550f635373",
+      "observedAt": "2026-12-21T07:52:46+00:00",
       "approvedFor": "read-only-dataset-sampling",
       "limitations": "Lecture API d'échantillons, contrôles de schéma en environnement isolé; ni entraînement de modèle ni réutilisation commerciale garantie"
     }

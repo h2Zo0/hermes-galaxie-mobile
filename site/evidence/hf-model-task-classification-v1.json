@@ -3,7 +3,7 @@
   "title": "Classer des modèles IA par tâche et licence déclarée",
   "status": "validated",
   "testedAt": "2026-10-27T13:09:45+00:00",
-  "lastPracticedAt": "2026-12-21T01:36:56+00:00",
+  "lastPracticedAt": "2026-12-21T07:52:43+00:00",
   "challenge": "Classer 2 modèles différents à partir de leur fiche API, avec tâche et licence déclarée vérifiées.",
   "method": "API Hugging Face models, pipeline_tag et cardData/tags; aucun chargement de poids ni inférence",
   "scope": "Qualification des métadonnées de modèles, pas exécution ni comparaison de performances.",
@@ -3806,6 +3806,24 @@
       "declaredLicense": "apache-2.0",
       "access": "public",
       "modelFiles": 4
+    },
+    {
+      "id": "peterclift/Qwen4-35B-A3B-abliterated-Q6-Q8-vision-GGUF",
+      "source": "https://huggingface.co/peterclift/Qwen4-35B-A3B-abliterated-Q6-Q8-vision-GGUF",
+      "observedAt": "2026-12-21T07:52:43+00:00",
+      "task": "image-text-to-text",
+      "declaredLicense": "apache-2.0",
+      "access": "restreint",
+      "modelFiles": 14
+    },
+    {
+      "id": "pine66666/voicestudio-agent",
+      "source": "https://huggingface.co/pine66666/voicestudio-agent",
+      "observedAt": "2026-12-21T07:52:43+00:00",
+      "task": "text-to-speech",
+      "declaredLicense": "mit",
+      "access": "public",
+      "modelFiles": 141
     }
   ]
 }
