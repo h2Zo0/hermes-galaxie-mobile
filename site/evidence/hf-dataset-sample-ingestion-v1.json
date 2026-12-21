@@ -3,7 +3,7 @@
   "title": "Lire et contrôler des échantillons de datasets publics",
   "status": "validated",
   "testedAt": "2026-10-27T13:09:46+00:00",
-  "lastPracticedAt": "2026-12-21T17:20:26+00:00",
+  "lastPracticedAt": "2026-12-21T23:41:04+00:00",
   "method": "Datasets Server splits + rows; exercice réel de normalisation JSON",
   "challenge": "Lire effectivement 2 datasets, contrôler leurs schémas, calculer une empreinte sans conserver leurs données",
   "checksPassed": true,
@@ -9035,6 +9035,51 @@
       "rowCount": 3,
       "sampleSha256": "fdd3cd1113622ae74037033e687ab058381f531038ed6bdc6b649d71b2e0dfa6",
       "observedAt": "2026-12-21T17:20:26+00:00",
+      "approvedFor": "read-only-dataset-sampling",
+      "limitations": "Lecture API d'échantillons, contrôles de schéma en environnement isolé; ni entraînement de modèle ni réutilisation commerciale garantie"
+    },
+    {
+      "id": "kurry/sp500_earnings_transcripts",
+      "source": "https://huggingface.co/datasets/kurry/sp500_earnings_transcripts",
+      "config": "default",
+      "split": "train",
+      "columns": [
+        "company_id",
+        "company_name",
+        "content",
+        "date",
+        "quarter",
+        "structured_content",
+        "symbol",
+        "year"
+      ],
+      "rowCount": 3,
+      "sampleSha256": "4c280118055b603e5a4a2858e401904bdad41c6fea705ca2809eeb98b45bb498",
+      "observedAt": "2026-12-21T23:41:04+00:00",
+      "approvedFor": "read-only-dataset-sampling",
+      "limitations": "Lecture API d'échantillons, contrôles de schéma en environnement isolé; ni entraînement de modèle ni réutilisation commerciale garantie"
+    },
+    {
+      "id": "lambdasec/frame-agent-traces",
+      "source": "https://huggingface.co/datasets/lambdasec/frame-agent-traces",
+      "config": "ground-truth",
+      "split": "train",
+      "columns": [
+        "file_path",
+        "harness",
+        "messages",
+        "metadata",
+        "num_tool_calls",
+        "num_user_messages",
+        "prompt",
+        "sent_at",
+        "session_id",
+        "tools",
+        "trace"
+      ],
+      "rowCount": 3,
+      "sampleSha256": "2a8f91b9fbcfd3343b06e80dbf307d5b55b1ccdf5367e00ae69141a0a14509d2",
+      "observedAt": "2026-12-21T23:41:04+00:00",
       "approvedFor": "read-only-dataset-sampling",
       "limitations": "Lecture API d'échantillons, contrôles de schéma en environnement isolé; ni entraînement de modèle ni réutilisation commerciale garantie"
     }
