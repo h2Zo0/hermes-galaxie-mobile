@@ -3,7 +3,7 @@
   "title": "Qualifier licence et format de jeux de données IA",
   "status": "validated",
   "testedAt": "2026-10-27T13:09:45+00:00",
-  "lastPracticedAt": "2026-12-20T22:48:42+00:00",
+  "lastPracticedAt": "2026-12-21T01:36:56+00:00",
   "challenge": "Qualifier 2 jeux de données distincts, leur licence déclarée et au moins un format de fichier réellement inventorié.",
   "method": "API Hugging Face datasets, cardData/tags et siblings; aucune donnée confidentielle téléchargée",
   "scope": "Inventaire de formats et droits déclarés, pas audit juridique ni contrôle du contenu.",
@@ -2785,6 +2785,28 @@
         "jsonl"
       ],
       "listedFiles": 112,
+      "access": "public"
+    },
+    {
+      "id": "sordi-ai/toolshop-dataset",
+      "source": "https://huggingface.co/datasets/sordi-ai/toolshop-dataset",
+      "observedAt": "2026-12-21T01:36:56+00:00",
+      "declaredLicense": "mit",
+      "formats": [
+        "tsv"
+      ],
+      "listedFiles": 9,
+      "access": "public"
+    },
+    {
+      "id": "spade-rl/SPADE-Environments-ToolUse",
+      "source": "https://huggingface.co/datasets/spade-rl/SPADE-Environments-ToolUse",
+      "observedAt": "2026-12-21T01:36:56+00:00",
+      "declaredLicense": "apache-2.0",
+      "formats": [
+        "json"
+      ],
+      "listedFiles": 2234,
       "access": "public"
     }
   ]

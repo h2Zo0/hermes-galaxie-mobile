@@ -3,7 +3,7 @@
   "title": "Diagnostiquer le runtime de démonstrations IA",
   "status": "validated",
   "testedAt": "2026-10-27T13:09:45+00:00",
-  "lastPracticedAt": "2026-12-20T22:48:42+00:00",
+  "lastPracticedAt": "2026-12-21T01:36:56+00:00",
   "challenge": "Diagnostiquer 2 Spaces distincts, leur SDK déclaré et leur stade d'exécution fourni par l'API.",
   "method": "API Hugging Face spaces, sdk/cardData et runtime.stage; état observé à un instant donné",
   "scope": "Diagnostic déclaratif du runtime, pas test d'interaction avec le produit ni garantie de disponibilité future.",
@@ -5281,6 +5281,24 @@
       "sdk": "gradio",
       "runtimeStage": "SLEEPING",
       "availableNow": false,
+      "note": "La disponibilité est un instantané, pas une promesse de service"
+    },
+    {
+      "id": "LatentLoop/surya_siddhanta_rag",
+      "source": "https://huggingface.co/spaces/LatentLoop/surya_siddhanta_rag",
+      "observedAt": "2026-12-21T01:36:56+00:00",
+      "sdk": "gradio",
+      "runtimeStage": "SLEEPING",
+      "availableNow": false,
+      "note": "La disponibilité est un instantané, pas une promesse de service"
+    },
+    {
+      "id": "LevelVoid/agentkvshift-2607.21604",
+      "source": "https://huggingface.co/spaces/LevelVoid/agentkvshift-2607.21604",
+      "observedAt": "2026-12-21T01:36:56+00:00",
+      "sdk": "static",
+      "runtimeStage": "RUNNING",
+      "availableNow": true,
       "note": "La disponibilité est un instantané, pas une promesse de service"
     }
   ]
