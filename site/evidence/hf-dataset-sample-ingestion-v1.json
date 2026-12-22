@@ -3,7 +3,7 @@
   "title": "Lire et contrôler des échantillons de datasets publics",
   "status": "validated",
   "testedAt": "2026-10-27T13:09:46+00:00",
-  "lastPracticedAt": "2026-12-22T04:15:05+00:00",
+  "lastPracticedAt": "2026-12-22T11:48:04+00:00",
   "method": "Datasets Server splits + rows; exercice réel de normalisation JSON",
   "challenge": "Lire effectivement 2 datasets, contrôler leurs schémas, calculer une empreinte sans conserver leurs données",
   "checksPassed": true,
@@ -9113,6 +9113,36 @@
       "rowCount": 3,
       "sampleSha256": "df16d132268e32b8395930b127806a804ef09adda4b897f9bb5dd78ce90c0551",
       "observedAt": "2026-12-22T04:15:05+00:00",
+      "approvedFor": "read-only-dataset-sampling",
+      "limitations": "Lecture API d'échantillons, contrôles de schéma en environnement isolé; ni entraînement de modèle ni réutilisation commerciale garantie"
+    },
+    {
+      "id": "lokaspire/invoice_dataset",
+      "source": "https://huggingface.co/datasets/lokaspire/invoice_dataset",
+      "config": "default",
+      "split": "train",
+      "columns": [
+        "input",
+        "json"
+      ],
+      "rowCount": 3,
+      "sampleSha256": "83682323e790b4cebbbe62e029ae5ae764da93868d49745510b5a2951025631c",
+      "observedAt": "2026-12-22T11:48:04+00:00",
+      "approvedFor": "read-only-dataset-sampling",
+      "limitations": "Lecture API d'échantillons, contrôles de schéma en environnement isolé; ni entraînement de modèle ni réutilisation commerciale garantie"
+    },
+    {
+      "id": "Lucari053/French_game_voice",
+      "source": "https://huggingface.co/datasets/Lucari053/French_game_voice",
+      "config": "default",
+      "split": "train",
+      "columns": [
+        "audio",
+        "text"
+      ],
+      "rowCount": 3,
+      "sampleSha256": "ac4e6a67e37f5e1fc985917abdad23ab90c6d2c5f37753bd15bca47ff6bd544e",
+      "observedAt": "2026-12-22T11:48:04+00:00",
       "approvedFor": "read-only-dataset-sampling",
       "limitations": "Lecture API d'échantillons, contrôles de schéma en environnement isolé; ni entraînement de modèle ni réutilisation commerciale garantie"
     }
