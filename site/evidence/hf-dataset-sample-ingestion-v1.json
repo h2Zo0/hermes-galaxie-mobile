@@ -3,7 +3,7 @@
   "title": "Lire et contrôler des échantillons de datasets publics",
   "status": "validated",
   "testedAt": "2026-10-27T13:09:46+00:00",
-  "lastPracticedAt": "2026-12-22T11:48:04+00:00",
+  "lastPracticedAt": "2026-12-22T18:20:26+00:00",
   "method": "Datasets Server splits + rows; exercice réel de normalisation JSON",
   "challenge": "Lire effectivement 2 datasets, contrôler leurs schémas, calculer une empreinte sans conserver leurs données",
   "checksPassed": true,
@@ -9143,6 +9143,52 @@
       "rowCount": 3,
       "sampleSha256": "ac4e6a67e37f5e1fc985917abdad23ab90c6d2c5f37753bd15bca47ff6bd544e",
       "observedAt": "2026-12-22T11:48:04+00:00",
+      "approvedFor": "read-only-dataset-sampling",
+      "limitations": "Lecture API d'échantillons, contrôles de schéma en environnement isolé; ni entraînement de modèle ni réutilisation commerciale garantie"
+    },
+    {
+      "id": "manuelaschrittwieser/invoice-extraction-dataset-v2",
+      "source": "https://huggingface.co/datasets/manuelaschrittwieser/invoice-extraction-dataset-v2",
+      "config": "default",
+      "split": "train",
+      "columns": [
+        "input",
+        "instruction",
+        "output"
+      ],
+      "rowCount": 3,
+      "sampleSha256": "65c7c9a0959ae9a4c7b5024502b00e505f54a14d6aa7a854590b99ea9480d6c3",
+      "observedAt": "2026-12-22T18:20:26+00:00",
+      "approvedFor": "read-only-dataset-sampling",
+      "limitations": "Lecture API d'échantillons, contrôles de schéma en environnement isolé; ni entraînement de modèle ni réutilisation commerciale garantie"
+    },
+    {
+      "id": "MasterZhou/agentic-rl-qwen3-30b-a3b-r2e-gym-rollouts",
+      "source": "https://huggingface.co/datasets/MasterZhou/agentic-rl-qwen3-30b-a3b-r2e-gym-rollouts",
+      "config": "agent_logs_eval",
+      "split": "train",
+      "columns": [
+        "errors",
+        "framework_log",
+        "redacted",
+        "resolved",
+        "reward",
+        "session",
+        "source",
+        "steps",
+        "task_host_index",
+        "task_log",
+        "termination_reason",
+        "tests_expected",
+        "tests_parsed",
+        "timeouts",
+        "tool_calls",
+        "total_tokens",
+        "trajectory_json"
+      ],
+      "rowCount": 3,
+      "sampleSha256": "907962c7d9cc5018f55dc3e2652117b6dd121e71ed1b98e0e53ab203ef8152c2",
+      "observedAt": "2026-12-22T18:20:26+00:00",
       "approvedFor": "read-only-dataset-sampling",
       "limitations": "Lecture API d'échantillons, contrôles de schéma en environnement isolé; ni entraînement de modèle ni réutilisation commerciale garantie"
     }
