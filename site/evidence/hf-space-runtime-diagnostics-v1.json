@@ -3,7 +3,7 @@
   "title": "Diagnostiquer le runtime de démonstrations IA",
   "status": "validated",
   "testedAt": "2026-10-27T13:09:45+00:00",
-  "lastPracticedAt": "2026-12-21T23:41:01+00:00",
+  "lastPracticedAt": "2026-12-22T04:15:02+00:00",
   "challenge": "Diagnostiquer 2 Spaces distincts, leur SDK déclaré et leur stade d'exécution fourni par l'API.",
   "method": "API Hugging Face spaces, sdk/cardData et runtime.stage; état observé à un instant donné",
   "scope": "Diagnostic déclaratif du runtime, pas test d'interaction avec le produit ni garantie de disponibilité future.",
@@ -5350,6 +5350,24 @@
       "id": "Mavigal/rag1-earnings-calls",
       "source": "https://huggingface.co/spaces/Mavigal/rag1-earnings-calls",
       "observedAt": "2026-12-21T23:41:01+00:00",
+      "sdk": "gradio",
+      "runtimeStage": "RUNNING",
+      "availableNow": true,
+      "note": "La disponibilité est un instantané, pas une promesse de service"
+    },
+    {
+      "id": "Michaellllaidi/local-ai-agent-chat-code-builder-android-ready",
+      "source": "https://huggingface.co/spaces/Michaellllaidi/local-ai-agent-chat-code-builder-android-ready",
+      "observedAt": "2026-12-22T04:15:02+00:00",
+      "sdk": "static",
+      "runtimeStage": "RUNNING",
+      "availableNow": true,
+      "note": "La disponibilité est un instantané, pas une promesse de service"
+    },
+    {
+      "id": "muhamed111/ai-ml-rag-assistant",
+      "source": "https://huggingface.co/spaces/muhamed111/ai-ml-rag-assistant",
+      "observedAt": "2026-12-22T04:15:02+00:00",
       "sdk": "gradio",
       "runtimeStage": "RUNNING",
       "availableNow": true,

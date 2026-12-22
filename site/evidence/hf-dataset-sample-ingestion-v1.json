@@ -3,7 +3,7 @@
   "title": "Lire et contrôler des échantillons de datasets publics",
   "status": "validated",
   "testedAt": "2026-10-27T13:09:46+00:00",
-  "lastPracticedAt": "2026-12-21T23:41:04+00:00",
+  "lastPracticedAt": "2026-12-22T04:15:05+00:00",
   "method": "Datasets Server splits + rows; exercice réel de normalisation JSON",
   "challenge": "Lire effectivement 2 datasets, contrôler leurs schémas, calculer une empreinte sans conserver leurs données",
   "checksPassed": true,
@@ -9080,6 +9080,39 @@
       "rowCount": 3,
       "sampleSha256": "2a8f91b9fbcfd3343b06e80dbf307d5b55b1ccdf5367e00ae69141a0a14509d2",
       "observedAt": "2026-12-21T23:41:04+00:00",
+      "approvedFor": "read-only-dataset-sampling",
+      "limitations": "Lecture API d'échantillons, contrôles de schéma en environnement isolé; ni entraînement de modèle ni réutilisation commerciale garantie"
+    },
+    {
+      "id": "LegionIntel/named_entity_recognition_document_context",
+      "source": "https://huggingface.co/datasets/LegionIntel/named_entity_recognition_document_context",
+      "config": "default",
+      "split": "train",
+      "columns": [
+        "document_id",
+        "ner_tags",
+        "sentence_id",
+        "tokens"
+      ],
+      "rowCount": 3,
+      "sampleSha256": "84ddad69682dd55b9bb69e23974a482ceee6d211ce67d3269e2f79a8cc918c83",
+      "observedAt": "2026-12-22T04:15:05+00:00",
+      "approvedFor": "read-only-dataset-sampling",
+      "limitations": "Lecture API d'échantillons, contrôles de schéma en environnement isolé; ni entraînement de modèle ni réutilisation commerciale garantie"
+    },
+    {
+      "id": "leungtianle/AgentChat",
+      "source": "https://huggingface.co/datasets/leungtianle/AgentChat",
+      "config": "default",
+      "split": "train",
+      "columns": [
+        "__key__",
+        "__url__",
+        "wav"
+      ],
+      "rowCount": 3,
+      "sampleSha256": "df16d132268e32b8395930b127806a804ef09adda4b897f9bb5dd78ce90c0551",
+      "observedAt": "2026-12-22T04:15:05+00:00",
       "approvedFor": "read-only-dataset-sampling",
       "limitations": "Lecture API d'échantillons, contrôles de schéma en environnement isolé; ni entraînement de modèle ni réutilisation commerciale garantie"
     }
