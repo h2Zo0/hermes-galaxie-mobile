@@ -3,7 +3,7 @@
   "title": "Qualifier licence et format de jeux de données IA",
   "status": "validated",
   "testedAt": "2026-10-27T13:09:45+00:00",
-  "lastPracticedAt": "2026-12-23T17:35:52+00:00",
+  "lastPracticedAt": "2026-12-23T22:11:13+00:00",
   "challenge": "Qualifier 2 jeux de données distincts, leur licence déclarée et au moins un format de fichier réellement inventorié.",
   "method": "API Hugging Face datasets, cardData/tags et siblings; aucune donnée confidentielle téléchargée",
   "scope": "Inventaire de formats et droits déclarés, pas audit juridique ni contrôle du contenu.",
@@ -3041,6 +3041,30 @@
         "parquet"
       ],
       "listedFiles": 28,
+      "access": "public"
+    },
+    {
+      "id": "WithinUsAI/AgentAngel_100k",
+      "source": "https://huggingface.co/datasets/WithinUsAI/AgentAngel_100k",
+      "observedAt": "2026-12-23T22:11:13+00:00",
+      "declaredLicense": "cc0-1.0",
+      "formats": [
+        "json",
+        "jsonl"
+      ],
+      "listedFiles": 9,
+      "access": "public"
+    },
+    {
+      "id": "xlangai/computer-agent-arena",
+      "source": "https://huggingface.co/datasets/xlangai/computer-agent-arena",
+      "observedAt": "2026-12-23T22:11:13+00:00",
+      "declaredLicense": "cc-by-4.0",
+      "formats": [
+        "csv",
+        "jsonl"
+      ],
+      "listedFiles": 15,
       "access": "public"
     }
   ]

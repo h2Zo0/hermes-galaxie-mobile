@@ -3,7 +3,7 @@
   "title": "Diagnostiquer le runtime de démonstrations IA",
   "status": "validated",
   "testedAt": "2026-10-27T13:09:45+00:00",
-  "lastPracticedAt": "2026-12-23T17:35:52+00:00",
+  "lastPracticedAt": "2026-12-23T22:11:13+00:00",
   "challenge": "Diagnostiquer 2 Spaces distincts, leur SDK déclaré et leur stade d'exécution fourni par l'API.",
   "method": "API Hugging Face spaces, sdk/cardData et runtime.stage; état observé à un instant donné",
   "scope": "Diagnostic déclaratif du runtime, pas test d'interaction avec le produit ni garantie de disponibilité future.",
@@ -5477,6 +5477,24 @@
       "source": "https://huggingface.co/spaces/radit-ai/gaia-agent-code",
       "observedAt": "2026-12-23T17:35:52+00:00",
       "sdk": "static",
+      "runtimeStage": "RUNNING",
+      "availableNow": true,
+      "note": "La disponibilité est un instantané, pas une promesse de service"
+    },
+    {
+      "id": "manikandan18ramalingam/Agentic-AI-Options-Trading-App",
+      "source": "https://huggingface.co/spaces/manikandan18ramalingam/Agentic-AI-Options-Trading-App",
+      "observedAt": "2026-12-23T22:11:13+00:00",
+      "sdk": "docker",
+      "runtimeStage": "RUNNING",
+      "availableNow": true,
+      "note": "La disponibilité est un instantané, pas une promesse de service"
+    },
+    {
+      "id": "Rafii/videovoice-dramabox",
+      "source": "https://huggingface.co/spaces/Rafii/videovoice-dramabox",
+      "observedAt": "2026-12-23T22:11:13+00:00",
+      "sdk": "gradio",
       "runtimeStage": "RUNNING",
       "availableNow": true,
       "note": "La disponibilité est un instantané, pas une promesse de service"
