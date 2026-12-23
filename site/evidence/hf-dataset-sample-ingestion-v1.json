@@ -3,7 +3,7 @@
   "title": "Lire et contrôler des échantillons de datasets publics",
   "status": "validated",
   "testedAt": "2026-10-27T13:09:46+00:00",
-  "lastPracticedAt": "2026-12-22T23:21:08+00:00",
+  "lastPracticedAt": "2026-12-23T03:26:06+00:00",
   "method": "Datasets Server splits + rows; exercice réel de normalisation JSON",
   "challenge": "Lire effectivement 2 datasets, contrôler leurs schémas, calculer une empreinte sans conserver leurs données",
   "checksPassed": true,
@@ -9313,6 +9313,54 @@
       "rowCount": 3,
       "sampleSha256": "13739167e1eced8e478feea0a72276700181e917e43de3e4cdfd7576f753b797",
       "observedAt": "2026-12-22T23:21:08+00:00",
+      "approvedFor": "read-only-dataset-sampling",
+      "limitations": "Lecture API d'échantillons, contrôles de schéma en environnement isolé; ni entraînement de modèle ni réutilisation commerciale garantie"
+    },
+    {
+      "id": "MHkhan50/agent-pagination-integrity",
+      "source": "https://huggingface.co/datasets/MHkhan50/agent-pagination-integrity",
+      "config": "episodes",
+      "split": "train",
+      "columns": [
+        "episode_id",
+        "expected_total",
+        "first_cursor",
+        "page_size",
+        "pages_json",
+        "scenario",
+        "seed"
+      ],
+      "rowCount": 3,
+      "sampleSha256": "24a324591537319e93be7f2d295ed589985b05a211066cdb563b79426449e06b",
+      "observedAt": "2026-12-23T03:26:06+00:00",
+      "approvedFor": "read-only-dataset-sampling",
+      "limitations": "Lecture API d'échantillons, contrôles de schéma en environnement isolé; ni entraînement de modèle ni réutilisation commerciale garantie"
+    },
+    {
+      "id": "MHkhan50/dialysisflow-agentbench",
+      "source": "https://huggingface.co/datasets/MHkhan50/dialysisflow-agentbench",
+      "config": "policy_results",
+      "split": "train",
+      "columns": [
+        "chair_overbooked",
+        "cohort_gap",
+        "feasible",
+        "fulfilment",
+        "mean_burden",
+        "n_patients",
+        "policy",
+        "scarcity",
+        "scenario_id",
+        "severity",
+        "time_changes",
+        "transport_overbooked",
+        "travel_violations",
+        "unmet_independent",
+        "unmet_transport"
+      ],
+      "rowCount": 3,
+      "sampleSha256": "8d214246abac00ea4574020202647c11d3a5974b05c2e40f1a6b917a20061e0c",
+      "observedAt": "2026-12-23T03:26:06+00:00",
       "approvedFor": "read-only-dataset-sampling",
       "limitations": "Lecture API d'échantillons, contrôles de schéma en environnement isolé; ni entraînement de modèle ni réutilisation commerciale garantie"
     }

@@ -3,7 +3,7 @@
   "title": "Qualifier licence et format de jeux de données IA",
   "status": "validated",
   "testedAt": "2026-10-27T13:09:45+00:00",
-  "lastPracticedAt": "2026-12-22T23:21:04+00:00",
+  "lastPracticedAt": "2026-12-23T03:26:03+00:00",
   "challenge": "Qualifier 2 jeux de données distincts, leur licence déclarée et au moins un format de fichier réellement inventorié.",
   "method": "API Hugging Face datasets, cardData/tags et siblings; aucune donnée confidentielle téléchargée",
   "scope": "Inventaire de formats et droits déclarés, pas audit juridique ni contrôle du contenu.",
@@ -2968,6 +2968,32 @@
         "jsonl"
       ],
       "listedFiles": 7,
+      "access": "public"
+    },
+    {
+      "id": "xbench/AgentIF-OneDay",
+      "source": "https://huggingface.co/datasets/xbench/AgentIF-OneDay",
+      "observedAt": "2026-12-23T03:26:03+00:00",
+      "declaredLicense": "mit",
+      "formats": [
+        "csv",
+        "json",
+        "jsonl",
+        "txt",
+        "zip"
+      ],
+      "listedFiles": 180,
+      "access": "public"
+    },
+    {
+      "id": "yatin-superintelligence/Edge-Agent-Reasoning-WebSearch-260K",
+      "source": "https://huggingface.co/datasets/yatin-superintelligence/Edge-Agent-Reasoning-WebSearch-260K",
+      "observedAt": "2026-12-23T03:26:03+00:00",
+      "declaredLicense": "mit",
+      "formats": [
+        "parquet"
+      ],
+      "listedFiles": 271,
       "access": "public"
     }
   ]
