@@ -3,7 +3,7 @@
   "title": "Lire et contrôler des échantillons de datasets publics",
   "status": "validated",
   "testedAt": "2026-10-27T13:09:46+00:00",
-  "lastPracticedAt": "2026-12-24T16:39:20+00:00",
+  "lastPracticedAt": "2026-12-24T21:32:00+00:00",
   "method": "Datasets Server splits + rows; exercice réel de normalisation JSON",
   "challenge": "Lire effectivement 2 datasets, contrôler leurs schémas, calculer une empreinte sans conserver leurs données",
   "checksPassed": true,
@@ -9600,6 +9600,48 @@
       "rowCount": 3,
       "sampleSha256": "9ed6d9c7a755c4e1971bfca1d8c2d38bb775ac3312b09ec0c9f2e26fd4312e75",
       "observedAt": "2026-12-24T16:39:20+00:00",
+      "approvedFor": "read-only-dataset-sampling",
+      "limitations": "Lecture API d'échantillons, contrôles de schéma en environnement isolé; ni entraînement de modèle ni réutilisation commerciale garantie"
+    },
+    {
+      "id": "nvidia/Nemotron-RL-Agentic-Function-Calling-Pivot-v1",
+      "source": "https://huggingface.co/datasets/nvidia/Nemotron-RL-Agentic-Function-Calling-Pivot-v1",
+      "config": "default",
+      "split": "train",
+      "columns": [
+        "agent_ref",
+        "expected_action",
+        "info",
+        "responses_create_params",
+        "trajectory_id"
+      ],
+      "rowCount": 3,
+      "sampleSha256": "56e0faaaa98b13682d9704335521849cd86f9ba3b305f1918aeb2dfc05c405d1",
+      "observedAt": "2026-12-24T21:32:00+00:00",
+      "approvedFor": "read-only-dataset-sampling",
+      "limitations": "Lecture API d'échantillons, contrôles de schéma en environnement isolé; ni entraînement de modèle ni réutilisation commerciale garantie"
+    },
+    {
+      "id": "nvidia/Nemotron-RL-Agentic-SWE-Pivot-v1",
+      "source": "https://huggingface.co/datasets/nvidia/Nemotron-RL-Agentic-SWE-Pivot-v1",
+      "config": "default",
+      "split": "train",
+      "columns": [
+        "agent_ref",
+        "expected_action",
+        "info",
+        "metadata",
+        "pass_rate",
+        "pass_rate_passed",
+        "pass_rate_total",
+        "ref_message",
+        "ref_patch",
+        "responses_create_params",
+        "trajectory_id"
+      ],
+      "rowCount": 3,
+      "sampleSha256": "7481f50e6ca6a981858b910f10f1b47e30ec2e83f4cc834147bcde0bcb6e78cf",
+      "observedAt": "2026-12-24T21:32:00+00:00",
       "approvedFor": "read-only-dataset-sampling",
       "limitations": "Lecture API d'échantillons, contrôles de schéma en environnement isolé; ni entraînement de modèle ni réutilisation commerciale garantie"
     }

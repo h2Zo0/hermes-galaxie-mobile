@@ -3,7 +3,7 @@
   "title": "Qualifier licence et format de jeux de données IA",
   "status": "validated",
   "testedAt": "2026-10-27T13:09:45+00:00",
-  "lastPracticedAt": "2026-12-24T16:39:15+00:00",
+  "lastPracticedAt": "2026-12-24T21:31:52+00:00",
   "challenge": "Qualifier 2 jeux de données distincts, leur licence déclarée et au moins un format de fichier réellement inventorié.",
   "method": "API Hugging Face datasets, cardData/tags et siblings; aucune donnée confidentielle téléchargée",
   "scope": "Inventaire de formats et droits déclarés, pas audit juridique ni contrôle du contenu.",
@@ -3134,6 +3134,17 @@
         "jsonl"
       ],
       "listedFiles": 903,
+      "access": "public"
+    },
+    {
+      "id": "AgenticSearchQueryset/ASQ",
+      "source": "https://huggingface.co/datasets/AgenticSearchQueryset/ASQ",
+      "observedAt": "2026-12-24T21:31:52+00:00",
+      "declaredLicense": "mit",
+      "formats": [
+        "tsv"
+      ],
+      "listedFiles": 104,
       "access": "public"
     }
   ]
