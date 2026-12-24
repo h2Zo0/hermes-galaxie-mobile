@@ -3,7 +3,7 @@
   "title": "Analyser techniquement un dépôt GitHub public",
   "status": "validated",
   "testedAt": "2026-10-27T12:30:54+00:00",
-  "lastPracticedAt": "2026-12-22T18:20:14+00:00",
+  "lastPracticedAt": "2026-12-24T02:36:22+00:00",
   "challenge": "Auditer plusieurs dépôts publics découverts, identifier leur langage dominant et calculer sa part réelle.",
   "method": "GET /repos/{owner}/{repo} et /languages via api.github.com; calcul local vérifié",
   "checksPassed": true,
@@ -8649,6 +8649,27 @@
       "archived": false,
       "starsAtTest": 0,
       "pushedAt": "2026-12-17T04:25:20Z"
+    },
+    {
+      "repository": "JaimeRiot/wompikit",
+      "url": "https://github.com/JaimeRiot/wompikit",
+      "defaultBranch": "main",
+      "primaryLanguage": "TypeScript",
+      "primaryLanguageSharePercent": 87.27,
+      "languageBytes": {
+        "TypeScript": 1214691,
+        "CSS": 85447,
+        "PHP": 39864,
+        "Python": 32889,
+        "JavaScript": 9649,
+        "MDX": 5006,
+        "PLpgSQL": 3482,
+        "Dockerfile": 879
+      },
+      "totalLanguageBytes": 1391907,
+      "archived": false,
+      "starsAtTest": 4,
+      "pushedAt": "2026-12-23T13:21:02Z"
     }
   ],
   "scope": "Lecture et analyse de métadonnées GitHub, sans exécuter de code tiers."

@@ -3,7 +3,7 @@
   "title": "Classer des modèles IA par tâche et licence déclarée",
   "status": "validated",
   "testedAt": "2026-10-27T13:09:45+00:00",
-  "lastPracticedAt": "2026-12-23T22:11:13+00:00",
+  "lastPracticedAt": "2026-12-24T02:36:29+00:00",
   "challenge": "Classer 2 modèles différents à partir de leur fiche API, avec tâche et licence déclarée vérifiées.",
   "method": "API Hugging Face models, pipeline_tag et cardData/tags; aucun chargement de poids ni inférence",
   "scope": "Qualification des métadonnées de modèles, pas exécution ni comparaison de performances.",
@@ -4004,6 +4004,15 @@
       "declaredLicense": "mit",
       "access": "public",
       "modelFiles": 773
+    },
+    {
+      "id": "SafnasKaldeen/Sinhala-Text-to-Speech-VITS-BestInSriLanka",
+      "source": "https://huggingface.co/SafnasKaldeen/Sinhala-Text-to-Speech-VITS-BestInSriLanka",
+      "observedAt": "2026-12-24T02:36:29+00:00",
+      "task": "text-to-speech",
+      "declaredLicense": "apache-2.0",
+      "access": "public",
+      "modelFiles": 2
     }
   ]
 }
