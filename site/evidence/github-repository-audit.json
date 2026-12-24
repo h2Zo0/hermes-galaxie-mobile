@@ -3,7 +3,7 @@
   "title": "Analyser techniquement un dépôt GitHub public",
   "status": "validated",
   "testedAt": "2026-10-27T12:30:54+00:00",
-  "lastPracticedAt": "2026-12-24T02:36:22+00:00",
+  "lastPracticedAt": "2026-12-24T16:39:07+00:00",
   "challenge": "Auditer plusieurs dépôts publics découverts, identifier leur langage dominant et calculer sa part réelle.",
   "method": "GET /repos/{owner}/{repo} et /languages via api.github.com; calcul local vérifié",
   "checksPassed": true,
@@ -8670,6 +8670,23 @@
       "archived": false,
       "starsAtTest": 4,
       "pushedAt": "2026-12-23T13:21:02Z"
+    },
+    {
+      "repository": "janahavikhanvilkar/SmartBiz",
+      "url": "https://github.com/janahavikhanvilkar/SmartBiz",
+      "defaultBranch": "main",
+      "primaryLanguage": "Python",
+      "primaryLanguageSharePercent": 47.58,
+      "languageBytes": {
+        "Python": 393451,
+        "HTML": 391961,
+        "JavaScript": 28525,
+        "CSS": 13044
+      },
+      "totalLanguageBytes": 826981,
+      "archived": false,
+      "starsAtTest": 0,
+      "pushedAt": "2026-12-24T15:31:25Z"
     }
   ],
   "scope": "Lecture et analyse de métadonnées GitHub, sans exécuter de code tiers."

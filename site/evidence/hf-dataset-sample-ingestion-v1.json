@@ -3,7 +3,7 @@
   "title": "Lire et contrôler des échantillons de datasets publics",
   "status": "validated",
   "testedAt": "2026-10-27T13:09:46+00:00",
-  "lastPracticedAt": "2026-12-24T09:21:08+00:00",
+  "lastPracticedAt": "2026-12-24T16:39:20+00:00",
   "method": "Datasets Server splits + rows; exercice réel de normalisation JSON",
   "challenge": "Lire effectivement 2 datasets, contrôler leurs schémas, calculer une empreinte sans conserver leurs données",
   "checksPassed": true,
@@ -9555,6 +9555,51 @@
       "rowCount": 3,
       "sampleSha256": "dea33f67d769d03f3313c923f5be820ce488677818d8e1ec6e6c20bb788261c5",
       "observedAt": "2026-12-24T09:21:08+00:00",
+      "approvedFor": "read-only-dataset-sampling",
+      "limitations": "Lecture API d'échantillons, contrôles de schéma en environnement isolé; ni entraînement de modèle ni réutilisation commerciale garantie"
+    },
+    {
+      "id": "nex-agi/agent-sft",
+      "source": "https://huggingface.co/datasets/nex-agi/agent-sft",
+      "config": "default",
+      "split": "agentic_code",
+      "columns": [
+        "generator",
+        "messages",
+        "tools",
+        "uuid"
+      ],
+      "rowCount": 3,
+      "sampleSha256": "083ba8e84e76300bf046f9bb51a19ae03c54cd0de9d0987c748bcf5b29ec2421",
+      "observedAt": "2026-12-24T16:39:20+00:00",
+      "approvedFor": "read-only-dataset-sampling",
+      "limitations": "Lecture API d'échantillons, contrôles de schéma en environnement isolé; ni entraînement de modèle ni réutilisation commerciale garantie"
+    },
+    {
+      "id": "nisaralll/soro-universal-tool-harness",
+      "source": "https://huggingface.co/datasets/nisaralll/soro-universal-tool-harness",
+      "config": "default",
+      "split": "train",
+      "columns": [
+        "delexicalized",
+        "format",
+        "has_collision_distractor",
+        "id",
+        "intent",
+        "intent_pair",
+        "is_multi_turn",
+        "package",
+        "prior_tool",
+        "provenance",
+        "questions",
+        "server_name",
+        "source",
+        "state",
+        "view"
+      ],
+      "rowCount": 3,
+      "sampleSha256": "9ed6d9c7a755c4e1971bfca1d8c2d38bb775ac3312b09ec0c9f2e26fd4312e75",
+      "observedAt": "2026-12-24T16:39:20+00:00",
       "approvedFor": "read-only-dataset-sampling",
       "limitations": "Lecture API d'échantillons, contrôles de schéma en environnement isolé; ni entraînement de modèle ni réutilisation commerciale garantie"
     }
