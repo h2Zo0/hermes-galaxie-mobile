@@ -3,7 +3,7 @@
   "title": "Lire et contrôler des échantillons de datasets publics",
   "status": "validated",
   "testedAt": "2026-10-27T13:09:46+00:00",
-  "lastPracticedAt": "2026-12-25T15:40:54+00:00",
+  "lastPracticedAt": "2026-12-25T20:52:54+00:00",
   "method": "Datasets Server splits + rows; exercice réel de normalisation JSON",
   "challenge": "Lire effectivement 2 datasets, contrôler leurs schémas, calculer une empreinte sans conserver leurs données",
   "checksPassed": true,
@@ -9759,6 +9759,41 @@
       "rowCount": 3,
       "sampleSha256": "b440a6d5e26afd524de99e21453a1ed72928d514528d7b2ef3c72805f28a2c6b",
       "observedAt": "2026-12-25T15:40:54+00:00",
+      "approvedFor": "read-only-dataset-sampling",
+      "limitations": "Lecture API d'échantillons, contrôles de schéma en environnement isolé; ni entraînement de modèle ni réutilisation commerciale garantie"
+    },
+    {
+      "id": "open-agentic-robotics/OpenAgenticRobotics",
+      "source": "https://huggingface.co/datasets/open-agentic-robotics/OpenAgenticRobotics",
+      "config": "agent-as-policy-sim",
+      "split": "catalog",
+      "columns": [
+        "episode_file",
+        "episode_id",
+        "media_file",
+        "outcome",
+        "recording_scope",
+        "source",
+        "trajectory_events"
+      ],
+      "rowCount": 3,
+      "sampleSha256": "28c4350b3a5d1a3ab5ec1e45e397aaadcccf61f03a4d4fef5273cd512e0a3d83",
+      "observedAt": "2026-12-25T20:52:54+00:00",
+      "approvedFor": "read-only-dataset-sampling",
+      "limitations": "Lecture API d'échantillons, contrôles de schéma en environnement isolé; ni entraînement de modèle ni réutilisation commerciale garantie"
+    },
+    {
+      "id": "open-thoughts/OpenThoughts-Agent-v1-RL",
+      "source": "https://huggingface.co/datasets/open-thoughts/OpenThoughts-Agent-v1-RL",
+      "config": "default",
+      "split": "train",
+      "columns": [
+        "path",
+        "task_binary"
+      ],
+      "rowCount": 3,
+      "sampleSha256": "58b63fdba340b10748cb8353f890b0a661dd5d6a56106bc40a5e7b477865d08c",
+      "observedAt": "2026-12-25T20:52:54+00:00",
       "approvedFor": "read-only-dataset-sampling",
       "limitations": "Lecture API d'échantillons, contrôles de schéma en environnement isolé; ni entraînement de modèle ni réutilisation commerciale garantie"
     }
