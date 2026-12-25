@@ -3,7 +3,7 @@
   "title": "Lire et contrôler des échantillons de datasets publics",
   "status": "validated",
   "testedAt": "2026-10-27T13:09:46+00:00",
-  "lastPracticedAt": "2026-12-24T21:32:00+00:00",
+  "lastPracticedAt": "2026-12-25T01:41:59+00:00",
   "method": "Datasets Server splits + rows; exercice réel de normalisation JSON",
   "challenge": "Lire effectivement 2 datasets, contrôler leurs schémas, calculer une empreinte sans conserver leurs données",
   "checksPassed": true,
@@ -9642,6 +9642,45 @@
       "rowCount": 3,
       "sampleSha256": "7481f50e6ca6a981858b910f10f1b47e30ec2e83f4cc834147bcde0bcb6e78cf",
       "observedAt": "2026-12-24T21:32:00+00:00",
+      "approvedFor": "read-only-dataset-sampling",
+      "limitations": "Lecture API d'échantillons, contrôles de schéma en environnement isolé; ni entraînement de modèle ni réutilisation commerciale garantie"
+    },
+    {
+      "id": "open-athena/nemotron-gym-agentic-indirect-prompt-injection",
+      "source": "https://huggingface.co/datasets/open-athena/nemotron-gym-agentic-indirect-prompt-injection",
+      "config": "default",
+      "split": "train",
+      "columns": [
+        "path",
+        "task_binary"
+      ],
+      "rowCount": 3,
+      "sampleSha256": "04800f31eab1f861c0ff8500e3ccdeacb40493e8c6e5228fe4570eb40635a513",
+      "observedAt": "2026-12-25T01:41:59+00:00",
+      "approvedFor": "read-only-dataset-sampling",
+      "limitations": "Lecture API d'échantillons, contrôles de schéma en environnement isolé; ni entraînement de modèle ni réutilisation commerciale garantie"
+    },
+    {
+      "id": "open-thoughts/OpenThoughts-Agent-SFT-100K",
+      "source": "https://huggingface.co/datasets/open-thoughts/OpenThoughts-Agent-SFT-100K",
+      "config": "default",
+      "split": "train",
+      "columns": [
+        "agent",
+        "conversations",
+        "date",
+        "episode",
+        "model",
+        "model_provider",
+        "result",
+        "run_id",
+        "task",
+        "trace_source",
+        "trial_name"
+      ],
+      "rowCount": 3,
+      "sampleSha256": "5a3449664de8710d89e2ecd224335c09992fd0c869e6d091812fb19201a254d1",
+      "observedAt": "2026-12-25T01:41:59+00:00",
       "approvedFor": "read-only-dataset-sampling",
       "limitations": "Lecture API d'échantillons, contrôles de schéma en environnement isolé; ni entraînement de modèle ni réutilisation commerciale garantie"
     }
