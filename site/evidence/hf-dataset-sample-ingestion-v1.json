@@ -3,7 +3,7 @@
   "title": "Lire et contrôler des échantillons de datasets publics",
   "status": "validated",
   "testedAt": "2026-10-27T13:09:46+00:00",
-  "lastPracticedAt": "2026-12-25T08:07:34+00:00",
+  "lastPracticedAt": "2026-12-25T15:40:54+00:00",
   "method": "Datasets Server splits + rows; exercice réel de normalisation JSON",
   "challenge": "Lire effectivement 2 datasets, contrôler leurs schémas, calculer une empreinte sans conserver leurs données",
   "checksPassed": true,
@@ -9713,6 +9713,52 @@
       "rowCount": 3,
       "sampleSha256": "90d240de4cdcc452bf455036aae27c26b00d7acfb2495132dc5bbdc4dcbb51cb",
       "observedAt": "2026-12-25T08:07:34+00:00",
+      "approvedFor": "read-only-dataset-sampling",
+      "limitations": "Lecture API d'échantillons, contrôles de schéma en environnement isolé; ni entraînement de modèle ni réutilisation commerciale garantie"
+    },
+    {
+      "id": "open-thoughts/OpenThoughts-Agent-SFT-10K",
+      "source": "https://huggingface.co/datasets/open-thoughts/OpenThoughts-Agent-SFT-10K",
+      "config": "default",
+      "split": "train",
+      "columns": [
+        "agent",
+        "conversations",
+        "date",
+        "episode",
+        "model",
+        "model_provider",
+        "result",
+        "run_id",
+        "task",
+        "trace_source",
+        "trial_name"
+      ],
+      "rowCount": 3,
+      "sampleSha256": "96ee32a64758c1425e8f9df02b654bc78418e1fae3d6aba5c145052ac52668e7",
+      "observedAt": "2026-12-25T15:40:54+00:00",
+      "approvedFor": "read-only-dataset-sampling",
+      "limitations": "Lecture API d'échantillons, contrôles de schéma en environnement isolé; ni entraînement de modèle ni réutilisation commerciale garantie"
+    },
+    {
+      "id": "open-thoughts/OpenThoughts-Agent-v1-SFT",
+      "source": "https://huggingface.co/datasets/open-thoughts/OpenThoughts-Agent-v1-SFT",
+      "config": "default",
+      "split": "train",
+      "columns": [
+        "agent",
+        "conversations",
+        "date",
+        "episode",
+        "model",
+        "model_provider",
+        "run_id",
+        "task",
+        "trial_name"
+      ],
+      "rowCount": 3,
+      "sampleSha256": "b440a6d5e26afd524de99e21453a1ed72928d514528d7b2ef3c72805f28a2c6b",
+      "observedAt": "2026-12-25T15:40:54+00:00",
       "approvedFor": "read-only-dataset-sampling",
       "limitations": "Lecture API d'échantillons, contrôles de schéma en environnement isolé; ni entraînement de modèle ni réutilisation commerciale garantie"
     }
