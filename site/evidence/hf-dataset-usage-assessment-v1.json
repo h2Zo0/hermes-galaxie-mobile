@@ -3,7 +3,7 @@
   "title": "Qualifier licence et format de jeux de données IA",
   "status": "validated",
   "testedAt": "2026-10-27T13:09:45+00:00",
-  "lastPracticedAt": "2026-12-25T01:41:55+00:00",
+  "lastPracticedAt": "2026-12-25T08:07:29+00:00",
   "challenge": "Qualifier 2 jeux de données distincts, leur licence déclarée et au moins un format de fichier réellement inventorié.",
   "method": "API Hugging Face datasets, cardData/tags et siblings; aucune donnée confidentielle téléchargée",
   "scope": "Inventaire de formats et droits déclarés, pas audit juridique ni contrôle du contenu.",
@@ -3167,6 +3167,33 @@
         "parquet"
       ],
       "listedFiles": 64,
+      "access": "public"
+    },
+    {
+      "id": "agentscope-ai/Cowork-Gym",
+      "source": "https://huggingface.co/datasets/agentscope-ai/Cowork-Gym",
+      "observedAt": "2026-12-25T08:07:29+00:00",
+      "declaredLicense": "apache-2.0",
+      "formats": [
+        "csv",
+        "json",
+        "jsonl",
+        "parquet",
+        "txt"
+      ],
+      "listedFiles": 2116,
+      "access": "public"
+    },
+    {
+      "id": "aiteamguide/ai-agent-pricing-dataset",
+      "source": "https://huggingface.co/datasets/aiteamguide/ai-agent-pricing-dataset",
+      "observedAt": "2026-12-25T08:07:29+00:00",
+      "declaredLicense": "cc-by-4.0",
+      "formats": [
+        "csv",
+        "json"
+      ],
+      "listedFiles": 35,
       "access": "public"
     }
   ]

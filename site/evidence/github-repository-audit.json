@@ -3,7 +3,7 @@
   "title": "Analyser techniquement un dépôt GitHub public",
   "status": "validated",
   "testedAt": "2026-10-27T12:30:54+00:00",
-  "lastPracticedAt": "2026-12-24T16:39:07+00:00",
+  "lastPracticedAt": "2026-12-25T08:07:22+00:00",
   "challenge": "Auditer plusieurs dépôts publics découverts, identifier leur langage dominant et calculer sa part réelle.",
   "method": "GET /repos/{owner}/{repo} et /languages via api.github.com; calcul local vérifié",
   "checksPassed": true,
@@ -8687,6 +8687,20 @@
       "archived": false,
       "starsAtTest": 0,
       "pushedAt": "2026-12-24T15:31:25Z"
+    },
+    {
+      "repository": "jawad-ipynb/Autonomous-Multi-Agent-AI-for-Collaborative-Problem-Solving-Using-LLMs-RL",
+      "url": "https://github.com/jawad-ipynb/Autonomous-Multi-Agent-AI-for-Collaborative-Problem-Solving-Using-LLMs-RL",
+      "defaultBranch": "main",
+      "primaryLanguage": "Python",
+      "primaryLanguageSharePercent": 100.0,
+      "languageBytes": {
+        "Python": 53052
+      },
+      "totalLanguageBytes": 53052,
+      "archived": false,
+      "starsAtTest": 0,
+      "pushedAt": "2026-12-23T12:35:44Z"
     }
   ],
   "scope": "Lecture et analyse de métadonnées GitHub, sans exécuter de code tiers."

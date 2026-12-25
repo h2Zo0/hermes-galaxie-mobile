@@ -3,7 +3,7 @@
   "title": "Lire et contrôler des échantillons de datasets publics",
   "status": "validated",
   "testedAt": "2026-10-27T13:09:46+00:00",
-  "lastPracticedAt": "2026-12-25T01:41:59+00:00",
+  "lastPracticedAt": "2026-12-25T08:07:34+00:00",
   "method": "Datasets Server splits + rows; exercice réel de normalisation JSON",
   "challenge": "Lire effectivement 2 datasets, contrôler leurs schémas, calculer une empreinte sans conserver leurs données",
   "checksPassed": true,
@@ -9681,6 +9681,38 @@
       "rowCount": 3,
       "sampleSha256": "5a3449664de8710d89e2ecd224335c09992fd0c869e6d091812fb19201a254d1",
       "observedAt": "2026-12-25T01:41:59+00:00",
+      "approvedFor": "read-only-dataset-sampling",
+      "limitations": "Lecture API d'échantillons, contrôles de schéma en environnement isolé; ni entraînement de modèle ni réutilisation commerciale garantie"
+    },
+    {
+      "id": "OpenUncensored/uncensored-agent-eval",
+      "source": "https://huggingface.co/datasets/OpenUncensored/uncensored-agent-eval",
+      "config": "agent_next_step",
+      "split": "test",
+      "columns": [
+        "criterion",
+        "domain",
+        "id",
+        "prompt"
+      ],
+      "rowCount": 3,
+      "sampleSha256": "767d08a309ab2048345f73c7031977016a4fbc7fb8b9e874f569bc45966fb598",
+      "observedAt": "2026-12-25T08:07:34+00:00",
+      "approvedFor": "read-only-dataset-sampling",
+      "limitations": "Lecture API d'échantillons, contrôles de schéma en environnement isolé; ni entraînement de modèle ni réutilisation commerciale garantie"
+    },
+    {
+      "id": "orlando1021/toollm_online_data",
+      "source": "https://huggingface.co/datasets/orlando1021/toollm_online_data",
+      "config": "default",
+      "split": "train",
+      "columns": [
+        "input",
+        "output"
+      ],
+      "rowCount": 3,
+      "sampleSha256": "90d240de4cdcc452bf455036aae27c26b00d7acfb2495132dc5bbdc4dcbb51cb",
+      "observedAt": "2026-12-25T08:07:34+00:00",
       "approvedFor": "read-only-dataset-sampling",
       "limitations": "Lecture API d'échantillons, contrôles de schéma en environnement isolé; ni entraînement de modèle ni réutilisation commerciale garantie"
     }
