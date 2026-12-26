@@ -3,7 +3,7 @@
   "title": "Diagnostiquer le runtime de démonstrations IA",
   "status": "validated",
   "testedAt": "2026-10-27T13:09:45+00:00",
-  "lastPracticedAt": "2026-12-25T20:52:49+00:00",
+  "lastPracticedAt": "2026-12-26T00:42:59+00:00",
   "challenge": "Diagnostiquer 2 Spaces distincts, leur SDK déclaré et leur stade d'exécution fourni par l'API.",
   "method": "API Hugging Face spaces, sdk/cardData et runtime.stage; état observé à un instant donné",
   "scope": "Diagnostic déclaratif du runtime, pas test d'interaction avec le produit ni garantie de disponibilité future.",
@@ -5640,6 +5640,24 @@
       "observedAt": "2026-12-25T20:52:49+00:00",
       "sdk": "gradio",
       "runtimeStage": "PAUSED",
+      "availableNow": false,
+      "note": "La disponibilité est un instantané, pas une promesse de service"
+    },
+    {
+      "id": "rires-kasai/whisper-transcription",
+      "source": "https://huggingface.co/spaces/rires-kasai/whisper-transcription",
+      "observedAt": "2026-12-26T00:42:59+00:00",
+      "sdk": "gradio",
+      "runtimeStage": "RUNNING",
+      "availableNow": true,
+      "note": "La disponibilité est un instantané, pas une promesse de service"
+    },
+    {
+      "id": "RiseUpReiz/rag-doc-qa",
+      "source": "https://huggingface.co/spaces/RiseUpReiz/rag-doc-qa",
+      "observedAt": "2026-12-26T00:42:59+00:00",
+      "sdk": "gradio",
+      "runtimeStage": "SLEEPING",
       "availableNow": false,
       "note": "La disponibilité est un instantané, pas une promesse de service"
     }
