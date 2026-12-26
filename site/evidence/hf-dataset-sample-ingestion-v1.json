@@ -3,7 +3,7 @@
   "title": "Lire et contrôler des échantillons de datasets publics",
   "status": "validated",
   "testedAt": "2026-10-27T13:09:46+00:00",
-  "lastPracticedAt": "2026-12-26T18:28:57+00:00",
+  "lastPracticedAt": "2026-12-26T22:17:47+00:00",
   "method": "Datasets Server splits + rows; exercice réel de normalisation JSON",
   "challenge": "Lire effectivement 2 datasets, contrôler leurs schémas, calculer une empreinte sans conserver leurs données",
   "checksPassed": true,
@@ -10009,6 +10009,47 @@
       "rowCount": 3,
       "sampleSha256": "fc96ef4de6f7f571a05b3e800b662e3675db9e55ba52b8ac5942a70b701af0eb",
       "observedAt": "2026-12-26T18:28:57+00:00",
+      "approvedFor": "read-only-dataset-sampling",
+      "limitations": "Lecture API d'échantillons, contrôles de schéma en environnement isolé; ni entraînement de modèle ni réutilisation commerciale garantie"
+    },
+    {
+      "id": "rmems/agent-trajectory-preference-pairs",
+      "source": "https://huggingface.co/datasets/rmems/agent-trajectory-preference-pairs",
+      "config": "default",
+      "split": "train",
+      "columns": [
+        "chosen",
+        "family",
+        "license",
+        "margin_evidence",
+        "prompt",
+        "provenance",
+        "record_id",
+        "rejected"
+      ],
+      "rowCount": 3,
+      "sampleSha256": "b2b4b63b1663211fe102ebbef805d96a18d23c9c461543986194127bd83f960f",
+      "observedAt": "2026-12-26T22:17:47+00:00",
+      "approvedFor": "read-only-dataset-sampling",
+      "limitations": "Lecture API d'échantillons, contrôles de schéma en environnement isolé; ni entraînement de modèle ni réutilisation commerciale garantie"
+    },
+    {
+      "id": "RoboToolDataset/ToolDEX-Data",
+      "source": "https://huggingface.co/datasets/RoboToolDataset/ToolDEX-Data",
+      "config": "default",
+      "split": "test",
+      "columns": [
+        "action_name",
+        "deformable_object_name",
+        "episode_id",
+        "task_name",
+        "tool_mesh_name",
+        "tool_mesh_path",
+        "tool_name"
+      ],
+      "rowCount": 3,
+      "sampleSha256": "eab5f2592330990b9cbf89b8643e68565b7ec3bcf5394a166bc8c710d3e64e7e",
+      "observedAt": "2026-12-26T22:17:47+00:00",
       "approvedFor": "read-only-dataset-sampling",
       "limitations": "Lecture API d'échantillons, contrôles de schéma en environnement isolé; ni entraînement de modèle ni réutilisation commerciale garantie"
     }

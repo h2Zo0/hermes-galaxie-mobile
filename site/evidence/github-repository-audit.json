@@ -3,7 +3,7 @@
   "title": "Analyser techniquement un dépôt GitHub public",
   "status": "validated",
   "testedAt": "2026-10-27T12:30:54+00:00",
-  "lastPracticedAt": "2026-12-26T18:28:44+00:00",
+  "lastPracticedAt": "2026-12-26T22:17:35+00:00",
   "challenge": "Auditer plusieurs dépôts publics découverts, identifier leur langage dominant et calculer sa part réelle.",
   "method": "GET /repos/{owner}/{repo} et /languages via api.github.com; calcul local vérifié",
   "checksPassed": true,
@@ -8745,6 +8745,41 @@
       "archived": false,
       "starsAtTest": 1,
       "pushedAt": "2026-12-21T00:12:29Z"
+    },
+    {
+      "repository": "jaypratpsinghbhadoria/rag-platform",
+      "url": "https://github.com/jaypratpsinghbhadoria/rag-platform",
+      "defaultBranch": "main",
+      "primaryLanguage": "Python",
+      "primaryLanguageSharePercent": 78.27,
+      "languageBytes": {
+        "Python": 199631,
+        "TypeScript": 46312,
+        "JavaScript": 6294,
+        "Dockerfile": 1064,
+        "CSS": 1003,
+        "Mako": 449,
+        "HTML": 299
+      },
+      "totalLanguageBytes": 255052,
+      "archived": false,
+      "starsAtTest": 0,
+      "pushedAt": "2026-12-26T11:59:13Z"
+    },
+    {
+      "repository": "Jedimig08/Simple-RAG",
+      "url": "https://github.com/Jedimig08/Simple-RAG",
+      "defaultBranch": "main",
+      "primaryLanguage": "Python",
+      "primaryLanguageSharePercent": 99.3,
+      "languageBytes": {
+        "Python": 81565,
+        "Shell": 576
+      },
+      "totalLanguageBytes": 82141,
+      "archived": false,
+      "starsAtTest": 0,
+      "pushedAt": "2026-12-26T14:06:23Z"
     }
   ],
   "scope": "Lecture et analyse de métadonnées GitHub, sans exécuter de code tiers."

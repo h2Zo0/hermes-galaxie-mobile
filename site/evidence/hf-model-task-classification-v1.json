@@ -3,7 +3,7 @@
   "title": "Classer des modèles IA par tâche et licence déclarée",
   "status": "validated",
   "testedAt": "2026-10-27T13:09:45+00:00",
-  "lastPracticedAt": "2026-12-26T18:28:52+00:00",
+  "lastPracticedAt": "2026-12-26T22:17:42+00:00",
   "challenge": "Classer 2 modèles différents à partir de leur fiche API, avec tâche et licence déclarée vérifiées.",
   "method": "API Hugging Face models, pipeline_tag et cardData/tags; aucun chargement de poids ni inférence",
   "scope": "Qualification des métadonnées de modèles, pas exécution ni comparaison de performances.",
@@ -4121,6 +4121,24 @@
       "declaredLicense": "apache-2.0",
       "access": "public",
       "modelFiles": 9
+    },
+    {
+      "id": "sentence-transformers/embeddinggemma-300m-medical",
+      "source": "https://huggingface.co/sentence-transformers/embeddinggemma-300m-medical",
+      "observedAt": "2026-12-26T22:17:42+00:00",
+      "task": "sentence-similarity",
+      "declaredLicense": "apache-2.0",
+      "access": "public",
+      "modelFiles": 18
+    },
+    {
+      "id": "ServiceNow-AI/Apriel-Agent-26B-A4B-Preview",
+      "source": "https://huggingface.co/ServiceNow-AI/Apriel-Agent-26B-A4B-Preview",
+      "observedAt": "2026-12-26T22:17:42+00:00",
+      "task": "image-text-to-text",
+      "declaredLicense": "mit",
+      "access": "public",
+      "modelFiles": 15
     }
   ]
 }
