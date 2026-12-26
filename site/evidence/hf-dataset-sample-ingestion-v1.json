@@ -3,7 +3,7 @@
   "title": "Lire et contrôler des échantillons de datasets publics",
   "status": "validated",
   "testedAt": "2026-10-27T13:09:46+00:00",
-  "lastPracticedAt": "2026-12-26T06:43:25+00:00",
+  "lastPracticedAt": "2026-12-26T13:46:07+00:00",
   "method": "Datasets Server splits + rows; exercice réel de normalisation JSON",
   "challenge": "Lire effectivement 2 datasets, contrôler leurs schémas, calculer une empreinte sans conserver leurs données",
   "checksPassed": true,
@@ -9903,6 +9903,36 @@
       "rowCount": 3,
       "sampleSha256": "af182f84dd5d55734e1106420519ed9490efb5bc49a529653fd14545801dea8b",
       "observedAt": "2026-12-26T06:43:25+00:00",
+      "approvedFor": "read-only-dataset-sampling",
+      "limitations": "Lecture API d'échantillons, contrôles de schéma en environnement isolé; ni entraînement de modèle ni réutilisation commerciale garantie"
+    },
+    {
+      "id": "prince-canuma/accentsDB-with-transcripts",
+      "source": "https://huggingface.co/datasets/prince-canuma/accentsDB-with-transcripts",
+      "config": "default",
+      "split": "train",
+      "columns": [
+        "audio",
+        "transcription"
+      ],
+      "rowCount": 3,
+      "sampleSha256": "3064ae11498a270996db73264770d04840155f82e0306a3eb87b1b61bbcb978d",
+      "observedAt": "2026-12-26T13:46:07+00:00",
+      "approvedFor": "read-only-dataset-sampling",
+      "limitations": "Lecture API d'échantillons, contrôles de schéma en environnement isolé; ni entraînement de modèle ni réutilisation commerciale garantie"
+    },
+    {
+      "id": "PrometheusML1256/dsh-toolsmith",
+      "source": "https://huggingface.co/datasets/PrometheusML1256/dsh-toolsmith",
+      "config": "default",
+      "split": "train",
+      "columns": [
+        "messages",
+        "tools"
+      ],
+      "rowCount": 3,
+      "sampleSha256": "3c8cb9e5fa3f87c357e23ad79a567d7deaa7c502bf599b072e81535f2236e46f",
+      "observedAt": "2026-12-26T13:46:07+00:00",
       "approvedFor": "read-only-dataset-sampling",
       "limitations": "Lecture API d'échantillons, contrôles de schéma en environnement isolé; ni entraînement de modèle ni réutilisation commerciale garantie"
     }

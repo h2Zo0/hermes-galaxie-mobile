@@ -3,7 +3,7 @@
   "title": "Diagnostiquer le runtime de démonstrations IA",
   "status": "validated",
   "testedAt": "2026-10-27T13:09:45+00:00",
-  "lastPracticedAt": "2026-12-26T06:43:21+00:00",
+  "lastPracticedAt": "2026-12-26T13:46:00+00:00",
   "challenge": "Diagnostiquer 2 Spaces distincts, leur SDK déclaré et leur stade d'exécution fourni par l'API.",
   "method": "API Hugging Face spaces, sdk/cardData et runtime.stage; état observé à un instant donné",
   "scope": "Diagnostic déclaratif du runtime, pas test d'interaction avec le produit ni garantie de disponibilité future.",
@@ -5676,6 +5676,24 @@
       "observedAt": "2026-12-26T06:43:21+00:00",
       "sdk": "gradio",
       "runtimeStage": "RUNTIME_ERROR",
+      "availableNow": false,
+      "note": "La disponibilité est un instantané, pas une promesse de service"
+    },
+    {
+      "id": "Rohmsdje/ocria-nano-1-demo",
+      "source": "https://huggingface.co/spaces/Rohmsdje/ocria-nano-1-demo",
+      "observedAt": "2026-12-26T13:46:00+00:00",
+      "sdk": "static",
+      "runtimeStage": "RUNNING",
+      "availableNow": true,
+      "note": "La disponibilité est un instantané, pas une promesse de service"
+    },
+    {
+      "id": "Ron0420/EfficientNetV2_Deepfakes_Video_Detector",
+      "source": "https://huggingface.co/spaces/Ron0420/EfficientNetV2_Deepfakes_Video_Detector",
+      "observedAt": "2026-12-26T13:46:00+00:00",
+      "sdk": "gradio",
+      "runtimeStage": "BUILD_ERROR",
       "availableNow": false,
       "note": "La disponibilité est un instantané, pas une promesse de service"
     }

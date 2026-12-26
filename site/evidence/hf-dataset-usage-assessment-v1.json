@@ -3,7 +3,7 @@
   "title": "Qualifier licence et format de jeux de données IA",
   "status": "validated",
   "testedAt": "2026-10-27T13:09:45+00:00",
-  "lastPracticedAt": "2026-12-26T06:43:21+00:00",
+  "lastPracticedAt": "2026-12-26T13:46:00+00:00",
   "challenge": "Qualifier 2 jeux de données distincts, leur licence déclarée et au moins un format de fichier réellement inventorié.",
   "method": "API Hugging Face datasets, cardData/tags et siblings; aucune donnée confidentielle téléchargée",
   "scope": "Inventaire de formats et droits déclarés, pas audit juridique ni contrôle du contenu.",
@@ -3250,6 +3250,28 @@
         "parquet"
       ],
       "listedFiles": 1840,
+      "access": "public"
+    },
+    {
+      "id": "AmanPriyanshu/tool-reasoning-sft-CODING-Nemotron-Terminal-Corpus-data-cleaned-rectified",
+      "source": "https://huggingface.co/datasets/AmanPriyanshu/tool-reasoning-sft-CODING-Nemotron-Terminal-Corpus-data-cleaned-rectified",
+      "observedAt": "2026-12-26T13:46:00+00:00",
+      "declaredLicense": "cc-by-4.0",
+      "formats": [
+        "parquet"
+      ],
+      "listedFiles": 4,
+      "access": "public"
+    },
+    {
+      "id": "angeluriot/french_instruct",
+      "source": "https://huggingface.co/datasets/angeluriot/french_instruct",
+      "observedAt": "2026-12-26T13:46:00+00:00",
+      "declaredLicense": "mit",
+      "formats": [
+        "parquet"
+      ],
+      "listedFiles": 5,
       "access": "public"
     }
   ]
