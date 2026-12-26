@@ -3,7 +3,7 @@
   "title": "Lire et contrôler des échantillons de datasets publics",
   "status": "validated",
   "testedAt": "2026-10-27T13:09:46+00:00",
-  "lastPracticedAt": "2026-12-26T00:43:03+00:00",
+  "lastPracticedAt": "2026-12-26T06:43:25+00:00",
   "method": "Datasets Server splits + rows; exercice réel de normalisation JSON",
   "challenge": "Lire effectivement 2 datasets, contrôler leurs schémas, calculer une empreinte sans conserver leurs données",
   "checksPassed": true,
@@ -9859,6 +9859,50 @@
       "rowCount": 3,
       "sampleSha256": "5de9a3a5c1f3d48ecda1be8925255a6f35b5a436b70ddeeaeda7b924b721ed92",
       "observedAt": "2026-12-26T00:43:03+00:00",
+      "approvedFor": "read-only-dataset-sampling",
+      "limitations": "Lecture API d'échantillons, contrôles de schéma en environnement isolé; ni entraînement de modèle ni réutilisation commerciale garantie"
+    },
+    {
+      "id": "Pinkstack/RobloxAgent-toolreason-v1-2500",
+      "source": "https://huggingface.co/datasets/Pinkstack/RobloxAgent-toolreason-v1-2500",
+      "config": "default",
+      "split": "train",
+      "columns": [
+        "category",
+        "difficulty",
+        "exit_status",
+        "messages",
+        "metadata",
+        "place_name",
+        "task_description",
+        "task_id",
+        "trajectory"
+      ],
+      "rowCount": 3,
+      "sampleSha256": "8decb2eb938e693b1ce343467555893fae0c31a498ff8c5fc49d50d4ab1b4e95",
+      "observedAt": "2026-12-26T06:43:25+00:00",
+      "approvedFor": "read-only-dataset-sampling",
+      "limitations": "Lecture API d'échantillons, contrôles de schéma en environnement isolé; ni entraînement de modèle ni réutilisation commerciale garantie"
+    },
+    {
+      "id": "PleIAs/French-PD-Books",
+      "source": "https://huggingface.co/datasets/PleIAs/French-PD-Books",
+      "config": "default",
+      "split": "train",
+      "columns": [
+        "author",
+        "character_count",
+        "complete_text",
+        "date",
+        "file_id",
+        "ocr",
+        "page_count",
+        "title",
+        "word_count"
+      ],
+      "rowCount": 3,
+      "sampleSha256": "af182f84dd5d55734e1106420519ed9490efb5bc49a529653fd14545801dea8b",
+      "observedAt": "2026-12-26T06:43:25+00:00",
       "approvedFor": "read-only-dataset-sampling",
       "limitations": "Lecture API d'échantillons, contrôles de schéma en environnement isolé; ni entraînement de modèle ni réutilisation commerciale garantie"
     }

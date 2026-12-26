@@ -3,7 +3,7 @@
   "title": "Qualifier licence et format de jeux de données IA",
   "status": "validated",
   "testedAt": "2026-10-27T13:09:45+00:00",
-  "lastPracticedAt": "2026-12-25T20:52:49+00:00",
+  "lastPracticedAt": "2026-12-26T06:43:21+00:00",
   "challenge": "Qualifier 2 jeux de données distincts, leur licence déclarée et au moins un format de fichier réellement inventorié.",
   "method": "API Hugging Face datasets, cardData/tags et siblings; aucune donnée confidentielle téléchargée",
   "scope": "Inventaire de formats et droits déclarés, pas audit juridique ni contrôle du contenu.",
@@ -3227,6 +3227,29 @@
         "parquet"
       ],
       "listedFiles": 1891,
+      "access": "public"
+    },
+    {
+      "id": "almogtavor/agent-traces",
+      "source": "https://huggingface.co/datasets/almogtavor/agent-traces",
+      "observedAt": "2026-12-26T06:43:21+00:00",
+      "declaredLicense": "cc-by-4.0",
+      "formats": [
+        "json",
+        "jsonl"
+      ],
+      "listedFiles": 1869,
+      "access": "public"
+    },
+    {
+      "id": "alphaXiv/AgentAlphaXiv",
+      "source": "https://huggingface.co/datasets/alphaXiv/AgentAlphaXiv",
+      "observedAt": "2026-12-26T06:43:21+00:00",
+      "declaredLicense": "cc-by-4.0",
+      "formats": [
+        "parquet"
+      ],
+      "listedFiles": 1840,
       "access": "public"
     }
   ]
