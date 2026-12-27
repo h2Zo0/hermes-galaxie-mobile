@@ -3,7 +3,7 @@
   "title": "Diagnostiquer le runtime de démonstrations IA",
   "status": "validated",
   "testedAt": "2026-10-27T13:09:45+00:00",
-  "lastPracticedAt": "2026-12-27T01:41:27+00:00",
+  "lastPracticedAt": "2026-12-27T07:47:58+00:00",
   "challenge": "Diagnostiquer 2 Spaces distincts, leur SDK déclaré et leur stade d'exécution fourni par l'API.",
   "method": "API Hugging Face spaces, sdk/cardData et runtime.stage; état observé à un instant donné",
   "scope": "Diagnostic déclaratif du runtime, pas test d'interaction avec le produit ni garantie de disponibilité future.",
@@ -5746,6 +5746,24 @@
       "id": "Rudra-G-23/rudra-portfolio-rag-chatbot-api",
       "source": "https://huggingface.co/spaces/Rudra-G-23/rudra-portfolio-rag-chatbot-api",
       "observedAt": "2026-12-27T01:41:27+00:00",
+      "sdk": "docker",
+      "runtimeStage": "RUNNING",
+      "availableNow": true,
+      "note": "La disponibilité est un instantané, pas une promesse de service"
+    },
+    {
+      "id": "runemic-ai/ocr-arena",
+      "source": "https://huggingface.co/spaces/runemic-ai/ocr-arena",
+      "observedAt": "2026-12-27T07:47:58+00:00",
+      "sdk": "static",
+      "runtimeStage": "RUNNING",
+      "availableNow": true,
+      "note": "La disponibilité est un instantané, pas une promesse de service"
+    },
+    {
+      "id": "ruslanmv/agent-generator",
+      "source": "https://huggingface.co/spaces/ruslanmv/agent-generator",
+      "observedAt": "2026-12-27T07:47:58+00:00",
       "sdk": "docker",
       "runtimeStage": "RUNNING",
       "availableNow": true,
