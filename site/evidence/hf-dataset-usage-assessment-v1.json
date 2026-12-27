@@ -3,7 +3,7 @@
   "title": "Qualifier licence et format de jeux de données IA",
   "status": "validated",
   "testedAt": "2026-10-27T13:09:45+00:00",
-  "lastPracticedAt": "2026-12-27T19:14:39+00:00",
+  "lastPracticedAt": "2026-12-27T22:58:12+00:00",
   "challenge": "Qualifier 2 jeux de données distincts, leur licence déclarée et au moins un format de fichier réellement inventorié.",
   "method": "API Hugging Face datasets, cardData/tags et siblings; aucune donnée confidentielle téléchargée",
   "scope": "Inventaire de formats et droits déclarés, pas audit juridique ni contrôle du contenu.",
@@ -3409,6 +3409,30 @@
         "parquet"
       ],
       "listedFiles": 14,
+      "access": "public"
+    },
+    {
+      "id": "benikm91/synthetic-floorplans-with-furnitures-for-transcription",
+      "source": "https://huggingface.co/datasets/benikm91/synthetic-floorplans-with-furnitures-for-transcription",
+      "observedAt": "2026-12-27T22:58:12+00:00",
+      "declaredLicense": "cc-by-4.0",
+      "formats": [
+        "json",
+        "jsonl"
+      ],
+      "listedFiles": 49,
+      "access": "public"
+    },
+    {
+      "id": "bilalabic/toolcall-tr-pilot",
+      "source": "https://huggingface.co/datasets/bilalabic/toolcall-tr-pilot",
+      "observedAt": "2026-12-27T22:58:12+00:00",
+      "declaredLicense": "cc-by-4.0",
+      "formats": [
+        "json",
+        "jsonl"
+      ],
+      "listedFiles": 15,
       "access": "public"
     }
   ]
