@@ -3,7 +3,7 @@
   "title": "Qualifier licence et format de jeux de données IA",
   "status": "validated",
   "testedAt": "2026-10-27T13:09:45+00:00",
-  "lastPracticedAt": "2026-12-26T22:17:42+00:00",
+  "lastPracticedAt": "2026-12-27T01:41:27+00:00",
   "challenge": "Qualifier 2 jeux de données distincts, leur licence déclarée et au moins un format de fichier réellement inventorié.",
   "method": "API Hugging Face datasets, cardData/tags et siblings; aucune donnée confidentielle téléchargée",
   "scope": "Inventaire de formats et droits déclarés, pas audit juridique ni contrôle du contenu.",
@@ -3316,6 +3316,28 @@
         "parquet"
       ],
       "listedFiles": 271,
+      "access": "public"
+    },
+    {
+      "id": "ARTPARK-IISc/Vaani-transcription-part",
+      "source": "https://huggingface.co/datasets/ARTPARK-IISc/Vaani-transcription-part",
+      "observedAt": "2026-12-27T01:41:27+00:00",
+      "declaredLicense": "cc-by-4.0",
+      "formats": [
+        "parquet"
+      ],
+      "listedFiles": 745,
+      "access": "restreint"
+    },
+    {
+      "id": "arungovindneelan/openfoam-Agent-Dataset",
+      "source": "https://huggingface.co/datasets/arungovindneelan/openfoam-Agent-Dataset",
+      "observedAt": "2026-12-27T01:41:27+00:00",
+      "declaredLicense": "mit",
+      "formats": [
+        "jsonl"
+      ],
+      "listedFiles": 4,
       "access": "public"
     }
   ]
