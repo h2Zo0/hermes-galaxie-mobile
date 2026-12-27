@@ -3,7 +3,7 @@
   "title": "Lire et contrôler des échantillons de datasets publics",
   "status": "validated",
   "testedAt": "2026-10-27T13:09:46+00:00",
-  "lastPracticedAt": "2026-12-27T07:48:02+00:00",
+  "lastPracticedAt": "2026-12-27T14:51:52+00:00",
   "method": "Datasets Server splits + rows; exercice réel de normalisation JSON",
   "challenge": "Lire effectivement 2 datasets, contrôler leurs schémas, calculer une empreinte sans conserver leurs données",
   "checksPassed": true,
@@ -10139,6 +10139,50 @@
       "rowCount": 3,
       "sampleSha256": "7b26129eac7e1751fca736935a557461b84e358b1f562396a9a7b06e5d82e77c",
       "observedAt": "2026-12-27T07:48:02+00:00",
+      "approvedFor": "read-only-dataset-sampling",
+      "limitations": "Lecture API d'échantillons, contrôles de schéma en environnement isolé; ni entraînement de modèle ni réutilisation commerciale garantie"
+    },
+    {
+      "id": "ShaliniSrivastava/toolcall-verifier-test-set",
+      "source": "https://huggingface.co/datasets/ShaliniSrivastava/toolcall-verifier-test-set",
+      "config": "real",
+      "split": "test",
+      "columns": [
+        "candidate_call",
+        "class7_reason",
+        "class7_reason_source",
+        "conversation",
+        "domain",
+        "error_class",
+        "error_class_name",
+        "id",
+        "label",
+        "origin",
+        "synthetic",
+        "tool_schemas_text"
+      ],
+      "rowCount": 3,
+      "sampleSha256": "cfc0bf070125f96c0009e3cdd187d8a9e93acfb95730dd79c20729958d5f2658",
+      "observedAt": "2026-12-27T14:51:52+00:00",
+      "approvedFor": "read-only-dataset-sampling",
+      "limitations": "Lecture API d'échantillons, contrôles de schéma en environnement isolé; ni entraînement de modèle ni réutilisation commerciale garantie"
+    },
+    {
+      "id": "shiwake-ai/japan-invoice-registrants-monthly",
+      "source": "https://huggingface.co/datasets/shiwake-ai/japan-invoice-registrants-monthly",
+      "config": "corp_type",
+      "split": "train",
+      "columns": [
+        "active",
+        "corp_type",
+        "ended",
+        "ended_rate_pct",
+        "ever_registered",
+        "share_pct"
+      ],
+      "rowCount": 3,
+      "sampleSha256": "4f3c092319722695be3bb99c8f3e1e030d98df5be934f81425c2dfe5c4871555",
+      "observedAt": "2026-12-27T14:51:52+00:00",
       "approvedFor": "read-only-dataset-sampling",
       "limitations": "Lecture API d'échantillons, contrôles de schéma en environnement isolé; ni entraînement de modèle ni réutilisation commerciale garantie"
     }

@@ -3,7 +3,7 @@
   "title": "Qualifier licence et format de jeux de données IA",
   "status": "validated",
   "testedAt": "2026-10-27T13:09:45+00:00",
-  "lastPracticedAt": "2026-12-27T07:47:58+00:00",
+  "lastPracticedAt": "2026-12-27T14:51:46+00:00",
   "challenge": "Qualifier 2 jeux de données distincts, leur licence déclarée et au moins un format de fichier réellement inventorié.",
   "method": "API Hugging Face datasets, cardData/tags et siblings; aucune donnée confidentielle téléchargée",
   "scope": "Inventaire de formats et droits déclarés, pas audit juridique ni contrôle du contenu.",
@@ -3361,6 +3361,31 @@
         "jsonl"
       ],
       "listedFiles": 5,
+      "access": "public"
+    },
+    {
+      "id": "automatelab/mcp-servers-tool-catalog",
+      "source": "https://huggingface.co/datasets/automatelab/mcp-servers-tool-catalog",
+      "observedAt": "2026-12-27T14:51:46+00:00",
+      "declaredLicense": "cc-by-4.0",
+      "formats": [
+        "json",
+        "parquet"
+      ],
+      "listedFiles": 5,
+      "access": "public"
+    },
+    {
+      "id": "BAAI-Agents/SWITCH",
+      "source": "https://huggingface.co/datasets/BAAI-Agents/SWITCH",
+      "observedAt": "2026-12-27T14:51:46+00:00",
+      "declaredLicense": "apache-2.0",
+      "formats": [
+        "csv",
+        "json",
+        "jsonl"
+      ],
+      "listedFiles": 5500,
       "access": "public"
     }
   ]
