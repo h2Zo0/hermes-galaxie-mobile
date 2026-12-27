@@ -3,7 +3,7 @@
   "title": "Analyser techniquement un dépôt GitHub public",
   "status": "validated",
   "testedAt": "2026-10-27T12:30:54+00:00",
-  "lastPracticedAt": "2026-12-27T14:51:39+00:00",
+  "lastPracticedAt": "2026-12-27T19:14:31+00:00",
   "challenge": "Auditer plusieurs dépôts publics découverts, identifier leur langage dominant et calculer sa part réelle.",
   "method": "GET /repos/{owner}/{repo} et /languages via api.github.com; calcul local vérifié",
   "checksPassed": true,
@@ -8843,6 +8843,36 @@
       "archived": false,
       "starsAtTest": 0,
       "pushedAt": "2026-12-20T19:05:27Z"
+    },
+    {
+      "repository": "jeremylongworth-source/ChefSkills",
+      "url": "https://github.com/jeremylongworth-source/ChefSkills",
+      "defaultBranch": "main",
+      "primaryLanguage": "Python",
+      "primaryLanguageSharePercent": 99.52,
+      "languageBytes": {
+        "Python": 111387,
+        "PowerShell": 542
+      },
+      "totalLanguageBytes": 111929,
+      "archived": false,
+      "starsAtTest": 1,
+      "pushedAt": "2026-12-05T09:16:40Z"
+    },
+    {
+      "repository": "jeremypoulain/skinnyrag",
+      "url": "https://github.com/jeremypoulain/skinnyrag",
+      "defaultBranch": "main",
+      "primaryLanguage": "Python",
+      "primaryLanguageSharePercent": 99.95,
+      "languageBytes": {
+        "Python": 1033290,
+        "Makefile": 481
+      },
+      "totalLanguageBytes": 1033771,
+      "archived": false,
+      "starsAtTest": 0,
+      "pushedAt": "2026-12-22T14:54:13Z"
     }
   ],
   "scope": "Lecture et analyse de métadonnées GitHub, sans exécuter de code tiers."
