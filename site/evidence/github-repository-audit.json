@@ -3,7 +3,7 @@
   "title": "Analyser techniquement un dépôt GitHub public",
   "status": "validated",
   "testedAt": "2026-10-27T12:30:54+00:00",
-  "lastPracticedAt": "2026-12-27T22:58:05+00:00",
+  "lastPracticedAt": "2026-12-28T02:43:20+00:00",
   "challenge": "Auditer plusieurs dépôts publics découverts, identifier leur langage dominant et calculer sa part réelle.",
   "method": "GET /repos/{owner}/{repo} et /languages via api.github.com; calcul local vérifié",
   "checksPassed": true,
@@ -8904,6 +8904,41 @@
       "archived": false,
       "starsAtTest": 0,
       "pushedAt": "2026-10-29T06:37:58Z"
+    },
+    {
+      "repository": "jeromemassot/OpenFlexure-Microscope-Agents",
+      "url": "https://github.com/jeromemassot/OpenFlexure-Microscope-Agents",
+      "defaultBranch": "main",
+      "primaryLanguage": "Python",
+      "primaryLanguageSharePercent": 68.33,
+      "languageBytes": {
+        "Python": 322779,
+        "JavaScript": 83290,
+        "HTML": 56038,
+        "CSS": 10269
+      },
+      "totalLanguageBytes": 472376,
+      "archived": false,
+      "starsAtTest": 2,
+      "pushedAt": "2026-12-26T22:45:26Z"
+    },
+    {
+      "repository": "JerrettDavis/McpManager",
+      "url": "https://github.com/JerrettDavis/McpManager",
+      "defaultBranch": "main",
+      "primaryLanguage": "C#",
+      "primaryLanguageSharePercent": 72.45,
+      "languageBytes": {
+        "C#": 589618,
+        "HTML": 181265,
+        "CSS": 34339,
+        "JavaScript": 7105,
+        "Dockerfile": 1547
+      },
+      "totalLanguageBytes": 813874,
+      "archived": false,
+      "starsAtTest": 7,
+      "pushedAt": "2026-12-23T19:21:07Z"
     }
   ],
   "scope": "Lecture et analyse de métadonnées GitHub, sans exécuter de code tiers."

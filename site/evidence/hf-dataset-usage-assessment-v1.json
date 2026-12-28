@@ -3,7 +3,7 @@
   "title": "Qualifier licence et format de jeux de données IA",
   "status": "validated",
   "testedAt": "2026-10-27T13:09:45+00:00",
-  "lastPracticedAt": "2026-12-27T22:58:12+00:00",
+  "lastPracticedAt": "2026-12-28T02:43:24+00:00",
   "challenge": "Qualifier 2 jeux de données distincts, leur licence déclarée et au moins un format de fichier réellement inventorié.",
   "method": "API Hugging Face datasets, cardData/tags et siblings; aucune donnée confidentielle téléchargée",
   "scope": "Inventaire de formats et droits déclarés, pas audit juridique ni contrôle du contenu.",
@@ -3433,6 +3433,30 @@
         "jsonl"
       ],
       "listedFiles": 15,
+      "access": "public"
+    },
+    {
+      "id": "Bit-CST-Lee/AgenttackBench",
+      "source": "https://huggingface.co/datasets/Bit-CST-Lee/AgenttackBench",
+      "observedAt": "2026-12-28T02:43:24+00:00",
+      "declaredLicense": "apache-2.0",
+      "formats": [
+        "json",
+        "tsv",
+        "txt"
+      ],
+      "listedFiles": 566,
+      "access": "restreint"
+    },
+    {
+      "id": "Bitbooz/ai-tool-prices",
+      "source": "https://huggingface.co/datasets/Bitbooz/ai-tool-prices",
+      "observedAt": "2026-12-28T02:43:24+00:00",
+      "declaredLicense": "cc-by-4.0",
+      "formats": [
+        "csv"
+      ],
+      "listedFiles": 71,
       "access": "public"
     }
   ]
