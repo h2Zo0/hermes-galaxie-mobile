@@ -3,7 +3,7 @@
   "title": "Analyser techniquement un dépôt GitHub public",
   "status": "validated",
   "testedAt": "2026-10-27T12:30:54+00:00",
-  "lastPracticedAt": "2026-12-28T10:26:01+00:00",
+  "lastPracticedAt": "2026-12-28T21:00:12+00:00",
   "challenge": "Auditer plusieurs dépôts publics découverts, identifier leur langage dominant et calculer sa part réelle.",
   "method": "GET /repos/{owner}/{repo} et /languages via api.github.com; calcul local vérifié",
   "checksPassed": true,
@@ -8972,6 +8972,36 @@
       "archived": false,
       "starsAtTest": 1,
       "pushedAt": "2026-12-23T06:00:52Z"
+    },
+    {
+      "repository": "jerrylliu/rag-eval-benchmark",
+      "url": "https://github.com/jerrylliu/rag-eval-benchmark",
+      "defaultBranch": "main",
+      "primaryLanguage": "Python",
+      "primaryLanguageSharePercent": 100.0,
+      "languageBytes": {
+        "Python": 78770
+      },
+      "totalLanguageBytes": 78770,
+      "archived": false,
+      "starsAtTest": 0,
+      "pushedAt": "2026-12-22T12:20:10Z"
+    },
+    {
+      "repository": "JerryZwr/agent-memory-eval",
+      "url": "https://github.com/JerryZwr/agent-memory-eval",
+      "defaultBranch": "main",
+      "primaryLanguage": "Python",
+      "primaryLanguageSharePercent": 76.9,
+      "languageBytes": {
+        "Python": 516175,
+        "HTML": 132088,
+        "Jinja": 22977
+      },
+      "totalLanguageBytes": 671240,
+      "archived": false,
+      "starsAtTest": 1,
+      "pushedAt": "2026-10-28T03:52:07Z"
     }
   ],
   "scope": "Lecture et analyse de métadonnées GitHub, sans exécuter de code tiers."
