@@ -3,7 +3,7 @@
   "title": "Lire et contrôler des échantillons de datasets publics",
   "status": "validated",
   "testedAt": "2026-10-27T13:09:46+00:00",
-  "lastPracticedAt": "2026-12-28T02:43:28+00:00",
+  "lastPracticedAt": "2026-12-28T10:26:10+00:00",
   "method": "Datasets Server splits + rows; exercice réel de normalisation JSON",
   "challenge": "Lire effectivement 2 datasets, contrôler leurs schémas, calculer une empreinte sans conserver leurs données",
   "checksPassed": true,
@@ -10306,6 +10306,37 @@
       "rowCount": 3,
       "sampleSha256": "354c0ecb55b4fa82bf5417bbda0e237a0aa0c3ca4536c15baf34522d722c23df",
       "observedAt": "2026-12-28T02:43:28+00:00",
+      "approvedFor": "read-only-dataset-sampling",
+      "limitations": "Lecture API d'échantillons, contrôles de schéma en environnement isolé; ni entraînement de modèle ni réutilisation commerciale garantie"
+    },
+    {
+      "id": "ThisisDarkstar/friday-v11-tool-routing",
+      "source": "https://huggingface.co/datasets/ThisisDarkstar/friday-v11-tool-routing",
+      "config": "default",
+      "split": "train",
+      "columns": [
+        "messages"
+      ],
+      "rowCount": 3,
+      "sampleSha256": "c1068a2fb0a2a06f160c7cde45690ba465a3473b9e68094e4ef110643e840f6d",
+      "observedAt": "2026-12-28T10:26:10+00:00",
+      "approvedFor": "read-only-dataset-sampling",
+      "limitations": "Lecture API d'échantillons, contrôles de schéma en environnement isolé; ni entraînement de modèle ni réutilisation commerciale garantie"
+    },
+    {
+      "id": "tiny-agents/tiny-agents",
+      "source": "https://huggingface.co/datasets/tiny-agents/tiny-agents",
+      "config": "default",
+      "split": "train",
+      "columns": [
+        "config",
+        "name",
+        "prompt",
+        "readme"
+      ],
+      "rowCount": 3,
+      "sampleSha256": "f06479956f7f16bd9e72674f273a685115e634b739687b3c68d36433f7f2054b",
+      "observedAt": "2026-12-28T10:26:10+00:00",
       "approvedFor": "read-only-dataset-sampling",
       "limitations": "Lecture API d'échantillons, contrôles de schéma en environnement isolé; ni entraînement de modèle ni réutilisation commerciale garantie"
     }

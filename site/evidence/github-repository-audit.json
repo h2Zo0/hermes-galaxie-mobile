@@ -3,7 +3,7 @@
   "title": "Analyser techniquement un dépôt GitHub public",
   "status": "validated",
   "testedAt": "2026-10-27T12:30:54+00:00",
-  "lastPracticedAt": "2026-12-28T02:43:20+00:00",
+  "lastPracticedAt": "2026-12-28T10:26:01+00:00",
   "challenge": "Auditer plusieurs dépôts publics découverts, identifier leur langage dominant et calculer sa part réelle.",
   "method": "GET /repos/{owner}/{repo} et /languages via api.github.com; calcul local vérifié",
   "checksPassed": true,
@@ -8939,6 +8939,39 @@
       "archived": false,
       "starsAtTest": 7,
       "pushedAt": "2026-12-23T19:21:07Z"
+    },
+    {
+      "repository": "jerry1993-tech/Agentic-AI-Knowledge",
+      "url": "https://github.com/jerry1993-tech/Agentic-AI-Knowledge",
+      "defaultBranch": "main",
+      "primaryLanguage": "Jupyter Notebook",
+      "primaryLanguageSharePercent": 91.91,
+      "languageBytes": {
+        "Jupyter Notebook": 353116,
+        "Python": 31070
+      },
+      "totalLanguageBytes": 384186,
+      "archived": false,
+      "starsAtTest": 0,
+      "pushedAt": "2026-12-12T08:28:03Z"
+    },
+    {
+      "repository": "Jerry2d3d/css-is-awesome",
+      "url": "https://github.com/Jerry2d3d/css-is-awesome",
+      "defaultBranch": "main",
+      "primaryLanguage": "TypeScript",
+      "primaryLanguageSharePercent": 41.41,
+      "languageBytes": {
+        "TypeScript": 1161737,
+        "SCSS": 676901,
+        "JavaScript": 562069,
+        "CSS": 403317,
+        "Shell": 1656
+      },
+      "totalLanguageBytes": 2805680,
+      "archived": false,
+      "starsAtTest": 1,
+      "pushedAt": "2026-12-23T06:00:52Z"
     }
   ],
   "scope": "Lecture et analyse de métadonnées GitHub, sans exécuter de code tiers."
