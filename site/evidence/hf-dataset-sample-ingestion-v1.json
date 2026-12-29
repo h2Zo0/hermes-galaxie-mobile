@@ -3,7 +3,7 @@
   "title": "Lire et contrôler des échantillons de datasets publics",
   "status": "validated",
   "testedAt": "2026-10-27T13:09:46+00:00",
-  "lastPracticedAt": "2026-12-29T11:38:38+00:00",
+  "lastPracticedAt": "2026-12-29T19:07:32+00:00",
   "method": "Datasets Server splits + rows; exercice réel de normalisation JSON",
   "challenge": "Lire effectivement 2 datasets, contrôler leurs schémas, calculer une empreinte sans conserver leurs données",
   "checksPassed": true,
@@ -10493,6 +10493,53 @@
       "rowCount": 3,
       "sampleSha256": "8946452d41b0951d725090bc28efb74a18cd801f9aaf7ef5b55076e9a9449d72",
       "observedAt": "2026-12-29T11:38:38+00:00",
+      "approvedFor": "read-only-dataset-sampling",
+      "limitations": "Lecture API d'échantillons, contrôles de schéma en environnement isolé; ni entraînement de modèle ni réutilisation commerciale garantie"
+    },
+    {
+      "id": "usernamebetter/fable5-traces-agentic-clean",
+      "source": "https://huggingface.co/datasets/usernamebetter/fable5-traces-agentic-clean",
+      "config": "default",
+      "split": "train",
+      "columns": [
+        "assistant_turns",
+        "domain",
+        "final_assistant",
+        "first_user",
+        "is_fable5",
+        "messages",
+        "n_turns",
+        "quality_score",
+        "source_name",
+        "system",
+        "text",
+        "user_turns"
+      ],
+      "rowCount": 3,
+      "sampleSha256": "e337ccb8afe9f62cdee079d0d0be443b44bf7f79cc39696ed2e8e28de64e006e",
+      "observedAt": "2026-12-29T19:07:32+00:00",
+      "approvedFor": "read-only-dataset-sampling",
+      "limitations": "Lecture API d'échantillons, contrôles de schéma en environnement isolé; ni entraînement de modèle ni réutilisation commerciale garantie"
+    },
+    {
+      "id": "VaidikML0508/mystery-agent-cases",
+      "source": "https://huggingface.co/datasets/VaidikML0508/mystery-agent-cases",
+      "config": "default",
+      "split": "train",
+      "columns": [
+        "case_json",
+        "culprit",
+        "family_id",
+        "hop_depth",
+        "required_evidence",
+        "source_file",
+        "source_title",
+        "split",
+        "suspects"
+      ],
+      "rowCount": 3,
+      "sampleSha256": "9bb688b0cde45c723d322f2359487d93f8ce55be1daafeeb12b2d6d536d34dda",
+      "observedAt": "2026-12-29T19:07:32+00:00",
       "approvedFor": "read-only-dataset-sampling",
       "limitations": "Lecture API d'échantillons, contrôles de schéma en environnement isolé; ni entraînement de modèle ni réutilisation commerciale garantie"
     }

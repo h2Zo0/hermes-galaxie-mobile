@@ -3,7 +3,7 @@
   "title": "Analyser techniquement un dépôt GitHub public",
   "status": "validated",
   "testedAt": "2026-10-27T12:30:54+00:00",
-  "lastPracticedAt": "2026-12-29T11:38:26+00:00",
+  "lastPracticedAt": "2026-12-29T19:07:23+00:00",
   "challenge": "Auditer plusieurs dépôts publics découverts, identifier leur langage dominant et calculer sa part réelle.",
   "method": "GET /repos/{owner}/{repo} et /languages via api.github.com; calcul local vérifié",
   "checksPassed": true,
@@ -9063,6 +9063,44 @@
       "archived": false,
       "starsAtTest": 0,
       "pushedAt": "2026-09-17T05:07:17Z"
+    },
+    {
+      "repository": "Jethva-Parthiv/MediRAG_AI",
+      "url": "https://github.com/Jethva-Parthiv/MediRAG_AI",
+      "defaultBranch": "main",
+      "primaryLanguage": "Python",
+      "primaryLanguageSharePercent": 35.63,
+      "languageBytes": {
+        "Python": 18268,
+        "HTML": 11077,
+        "CSS": 10887,
+        "Jupyter Notebook": 10330,
+        "Dockerfile": 372,
+        "Shell": 269,
+        "Procfile": 74
+      },
+      "totalLanguageBytes": 51277,
+      "archived": false,
+      "starsAtTest": 0,
+      "pushedAt": "2026-11-19T05:55:38Z"
+    },
+    {
+      "repository": "JetsanRanious/simguard",
+      "url": "https://github.com/JetsanRanious/simguard",
+      "defaultBranch": "main",
+      "primaryLanguage": "Java",
+      "primaryLanguageSharePercent": 50.25,
+      "languageBytes": {
+        "Java": 19138,
+        "JavaScript": 9644,
+        "Python": 8166,
+        "Dockerfile": 770,
+        "HTML": 370
+      },
+      "totalLanguageBytes": 38088,
+      "archived": false,
+      "starsAtTest": 0,
+      "pushedAt": "2026-08-20T06:59:15Z"
     }
   ],
   "scope": "Lecture et analyse de métadonnées GitHub, sans exécuter de code tiers."
