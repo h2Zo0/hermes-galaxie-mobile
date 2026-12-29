@@ -3,7 +3,7 @@
   "title": "Analyser techniquement un dépôt GitHub public",
   "status": "validated",
   "testedAt": "2026-10-27T12:30:54+00:00",
-  "lastPracticedAt": "2026-12-28T21:00:12+00:00",
+  "lastPracticedAt": "2026-12-29T03:34:20+00:00",
   "challenge": "Auditer plusieurs dépôts publics découverts, identifier leur langage dominant et calculer sa part réelle.",
   "method": "GET /repos/{owner}/{repo} et /languages via api.github.com; calcul local vérifié",
   "checksPassed": true,
@@ -9002,6 +9002,35 @@
       "archived": false,
       "starsAtTest": 1,
       "pushedAt": "2026-10-28T03:52:07Z"
+    },
+    {
+      "repository": "Jeshmitha03/AIML_Personal-AI-Knowledge-Assistant-using-RAG",
+      "url": "https://github.com/Jeshmitha03/AIML_Personal-AI-Knowledge-Assistant-using-RAG",
+      "defaultBranch": "main",
+      "primaryLanguage": "Jupyter Notebook",
+      "primaryLanguageSharePercent": 89.51,
+      "languageBytes": {
+        "Jupyter Notebook": 776431,
+        "Python": 91013
+      },
+      "totalLanguageBytes": 867444,
+      "archived": false,
+      "starsAtTest": 0,
+      "pushedAt": "2026-11-25T13:26:17Z"
+    },
+    {
+      "repository": "jesinthkal/llm-evaluation-platform",
+      "url": "https://github.com/jesinthkal/llm-evaluation-platform",
+      "defaultBranch": "main",
+      "primaryLanguage": "Python",
+      "primaryLanguageSharePercent": 100.0,
+      "languageBytes": {
+        "Python": 33655
+      },
+      "totalLanguageBytes": 33655,
+      "archived": false,
+      "starsAtTest": 0,
+      "pushedAt": "2026-12-02T19:03:56Z"
     }
   ],
   "scope": "Lecture et analyse de métadonnées GitHub, sans exécuter de code tiers."

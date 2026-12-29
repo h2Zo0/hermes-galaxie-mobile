@@ -3,7 +3,7 @@
   "title": "Qualifier licence et format de jeux de données IA",
   "status": "validated",
   "testedAt": "2026-10-27T13:09:45+00:00",
-  "lastPracticedAt": "2026-12-28T21:00:17+00:00",
+  "lastPracticedAt": "2026-12-29T03:34:25+00:00",
   "challenge": "Qualifier 2 jeux de données distincts, leur licence déclarée et au moins un format de fichier réellement inventorié.",
   "method": "API Hugging Face datasets, cardData/tags et siblings; aucune donnée confidentielle téléchargée",
   "scope": "Inventaire de formats et droits déclarés, pas audit juridique ni contrôle du contenu.",
@@ -3507,6 +3507,28 @@
       ],
       "listedFiles": 50,
       "access": "restreint"
+    },
+    {
+      "id": "darioooooo0o/tiny-agent-qwen3.8-trajectories",
+      "source": "https://huggingface.co/datasets/darioooooo0o/tiny-agent-qwen3.8-trajectories",
+      "observedAt": "2026-12-29T03:34:25+00:00",
+      "declaredLicense": "apache-2.0",
+      "formats": [
+        "jsonl"
+      ],
+      "listedFiles": 3,
+      "access": "public"
+    },
+    {
+      "id": "darkknight25/Forensic_Toolkit_Dataset",
+      "source": "https://huggingface.co/datasets/darkknight25/Forensic_Toolkit_Dataset",
+      "observedAt": "2026-12-29T03:34:25+00:00",
+      "declaredLicense": "mit",
+      "formats": [
+        "jsonl"
+      ],
+      "listedFiles": 3,
+      "access": "public"
     }
   ]
 }
