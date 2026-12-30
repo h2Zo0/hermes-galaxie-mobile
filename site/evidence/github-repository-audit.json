@@ -3,7 +3,7 @@
   "title": "Analyser techniquement un dépôt GitHub public",
   "status": "validated",
   "testedAt": "2026-10-27T12:30:54+00:00",
-  "lastPracticedAt": "2026-12-30T07:07:11+00:00",
+  "lastPracticedAt": "2026-12-30T15:02:11+00:00",
   "challenge": "Auditer plusieurs dépôts publics découverts, identifier leur langage dominant et calculer sa part réelle.",
   "method": "GET /repos/{owner}/{repo} et /languages via api.github.com; calcul local vérifié",
   "checksPassed": true,
@@ -9169,6 +9169,21 @@
       "archived": false,
       "starsAtTest": 0,
       "pushedAt": "2026-12-24T02:14:35Z"
+    },
+    {
+      "repository": "jhondados/vertex-ai-multi-agent-framework",
+      "url": "https://github.com/jhondados/vertex-ai-multi-agent-framework",
+      "defaultBranch": "main",
+      "primaryLanguage": "HTML",
+      "primaryLanguageSharePercent": 82.07,
+      "languageBytes": {
+        "HTML": 38878,
+        "Python": 8493
+      },
+      "totalLanguageBytes": 47371,
+      "archived": false,
+      "starsAtTest": 0,
+      "pushedAt": "2026-12-29T14:16:39Z"
     }
   ],
   "scope": "Lecture et analyse de métadonnées GitHub, sans exécuter de code tiers."

@@ -3,7 +3,7 @@
   "title": "Classer des modèles IA par tâche et licence déclarée",
   "status": "validated",
   "testedAt": "2026-10-27T13:09:45+00:00",
-  "lastPracticedAt": "2026-12-30T07:07:17+00:00",
+  "lastPracticedAt": "2026-12-30T15:02:19+00:00",
   "challenge": "Classer 2 modèles différents à partir de leur fiche API, avec tâche et licence déclarée vérifiées.",
   "method": "API Hugging Face models, pipeline_tag et cardData/tags; aucun chargement de poids ni inférence",
   "scope": "Qualification des métadonnées de modèles, pas exécution ni comparaison de performances.",
@@ -4256,6 +4256,24 @@
       "declaredLicense": "mpl-2.0",
       "access": "public",
       "modelFiles": 10
+    },
+    {
+      "id": "snkii/Sori-10B-Speech",
+      "source": "https://huggingface.co/snkii/Sori-10B-Speech",
+      "observedAt": "2026-12-30T15:02:19+00:00",
+      "task": "audio-text-to-text",
+      "declaredLicense": "cc-by-nc-sa-4.0",
+      "access": "public",
+      "modelFiles": 21
+    },
+    {
+      "id": "SoAIHQ/gpt-oss-20b-VISION-v2-GGUF",
+      "source": "https://huggingface.co/SoAIHQ/gpt-oss-20b-VISION-v2-GGUF",
+      "observedAt": "2026-12-30T15:02:19+00:00",
+      "task": "text-generation",
+      "declaredLicense": "apache-2.0",
+      "access": "public",
+      "modelFiles": 8
     }
   ]
 }

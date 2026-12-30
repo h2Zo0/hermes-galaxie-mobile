@@ -3,7 +3,7 @@
   "title": "Qualifier licence et format de jeux de données IA",
   "status": "validated",
   "testedAt": "2026-10-27T13:09:45+00:00",
-  "lastPracticedAt": "2026-12-30T07:07:17+00:00",
+  "lastPracticedAt": "2026-12-30T15:02:19+00:00",
   "challenge": "Qualifier 2 jeux de données distincts, leur licence déclarée et au moins un format de fichier réellement inventorié.",
   "method": "API Hugging Face datasets, cardData/tags et siblings; aucune donnée confidentielle téléchargée",
   "scope": "Inventaire de formats et droits déclarés, pas audit juridique ni contrôle du contenu.",
@@ -3620,6 +3620,28 @@
         "jsonl"
       ],
       "listedFiles": 2069,
+      "access": "public"
+    },
+    {
+      "id": "dongsheng/ToolMaze",
+      "source": "https://huggingface.co/datasets/dongsheng/ToolMaze",
+      "observedAt": "2026-12-30T15:02:19+00:00",
+      "declaredLicense": "apache-2.0",
+      "formats": [
+        "parquet"
+      ],
+      "listedFiles": 15,
+      "access": "public"
+    },
+    {
+      "id": "DrBimmer/vehicle-classification",
+      "source": "https://huggingface.co/datasets/DrBimmer/vehicle-classification",
+      "observedAt": "2026-12-30T15:02:19+00:00",
+      "declaredLicense": "cc-by-nc-4.0",
+      "formats": [
+        "zip"
+      ],
+      "listedFiles": 5,
       "access": "public"
     }
   ]

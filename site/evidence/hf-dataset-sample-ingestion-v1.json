@@ -3,7 +3,7 @@
   "title": "Lire et contrôler des échantillons de datasets publics",
   "status": "validated",
   "testedAt": "2026-10-27T13:09:46+00:00",
-  "lastPracticedAt": "2026-12-30T07:07:22+00:00",
+  "lastPracticedAt": "2026-12-30T15:02:23+00:00",
   "method": "Datasets Server splits + rows; exercice réel de normalisation JSON",
   "challenge": "Lire effectivement 2 datasets, contrôler leurs schémas, calculer une empreinte sans conserver leurs données",
   "checksPassed": true,
@@ -10666,6 +10666,52 @@
       "rowCount": 3,
       "sampleSha256": "7a1cfecfafa152300cc25c20c8b07b1185dc5587a26b0478d82e11c5188188ba",
       "observedAt": "2026-12-30T07:07:22+00:00",
+      "approvedFor": "read-only-dataset-sampling",
+      "limitations": "Lecture API d'échantillons, contrôles de schéma en environnement isolé; ni entraînement de modèle ni réutilisation commerciale garantie"
+    },
+    {
+      "id": "zake7749/Qwen-3.6-plus-agent-tool-calling-trajectory",
+      "source": "https://huggingface.co/datasets/zake7749/Qwen-3.6-plus-agent-tool-calling-trajectory",
+      "config": "default",
+      "split": "train",
+      "columns": [
+        "domain",
+        "id",
+        "messages",
+        "num_turns",
+        "reward",
+        "score",
+        "tools"
+      ],
+      "rowCount": 3,
+      "sampleSha256": "e3b95c77fd923932cf6ae33791e836c49cab03eea85af18d61cb14eb73dd6729",
+      "observedAt": "2026-12-30T15:02:23+00:00",
+      "approvedFor": "read-only-dataset-sampling",
+      "limitations": "Lecture API d'échantillons, contrôles de schéma en environnement isolé; ni entraînement de modèle ni réutilisation commerciale garantie"
+    },
+    {
+      "id": "zake7749/Qwen4-Max-Agentic-Trajectories",
+      "source": "https://huggingface.co/datasets/zake7749/Qwen4-Max-Agentic-Trajectories",
+      "config": "awm",
+      "split": "train",
+      "columns": [
+        "id",
+        "instruction",
+        "judge_model",
+        "judge_reasoning",
+        "messages",
+        "n_trainable_turns",
+        "scenario",
+        "source_dataset",
+        "source_license",
+        "teacher_model",
+        "tools",
+        "turn_flags",
+        "verification"
+      ],
+      "rowCount": 3,
+      "sampleSha256": "57412778379dc6515529429d597a8c09958d180cd87cc458a328034416fe3f6b",
+      "observedAt": "2026-12-30T15:02:23+00:00",
       "approvedFor": "read-only-dataset-sampling",
       "limitations": "Lecture API d'échantillons, contrôles de schéma en environnement isolé; ni entraînement de modèle ni réutilisation commerciale garantie"
     }
