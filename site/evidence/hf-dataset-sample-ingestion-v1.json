@@ -3,7 +3,7 @@
   "title": "Lire et contrôler des échantillons de datasets publics",
   "status": "validated",
   "testedAt": "2026-10-27T13:09:46+00:00",
-  "lastPracticedAt": "2026-12-30T00:32:11+00:00",
+  "lastPracticedAt": "2026-12-30T07:07:22+00:00",
   "method": "Datasets Server splits + rows; exercice réel de normalisation JSON",
   "challenge": "Lire effectivement 2 datasets, contrôler leurs schémas, calculer une empreinte sans conserver leurs données",
   "checksPassed": true,
@@ -10631,6 +10631,41 @@
       "rowCount": 3,
       "sampleSha256": "dede601e7c1ea792ca15fa8a4cab38908be0a4fab9c89f1afaec38f7f6b20881",
       "observedAt": "2026-12-30T00:32:11+00:00",
+      "approvedFor": "read-only-dataset-sampling",
+      "limitations": "Lecture API d'échantillons, contrôles de schéma en environnement isolé; ni entraînement de modèle ni réutilisation commerciale garantie"
+    },
+    {
+      "id": "xlangai/computer-agent-arena",
+      "source": "https://huggingface.co/datasets/xlangai/computer-agent-arena",
+      "config": "default",
+      "split": "train",
+      "columns": [
+        "__key__",
+        "__url__",
+        "png"
+      ],
+      "rowCount": 3,
+      "sampleSha256": "395e43ba8918ba42550263d63a841399faa4b0dcbd6ba99752c9b35e66a4ff5a",
+      "observedAt": "2026-12-30T07:07:22+00:00",
+      "approvedFor": "read-only-dataset-sampling",
+      "limitations": "Lecture API d'échantillons, contrôles de schéma en environnement isolé; ni entraînement de modèle ni réutilisation commerciale garantie"
+    },
+    {
+      "id": "yale-cultural-heritage/ai-project-transcriptions",
+      "source": "https://huggingface.co/datasets/yale-cultural-heritage/ai-project-transcriptions",
+      "config": "default",
+      "split": "train",
+      "columns": [
+        "blank_page",
+        "collection",
+        "document",
+        "id",
+        "image",
+        "text"
+      ],
+      "rowCount": 3,
+      "sampleSha256": "7a1cfecfafa152300cc25c20c8b07b1185dc5587a26b0478d82e11c5188188ba",
+      "observedAt": "2026-12-30T07:07:22+00:00",
       "approvedFor": "read-only-dataset-sampling",
       "limitations": "Lecture API d'échantillons, contrôles de schéma en environnement isolé; ni entraînement de modèle ni réutilisation commerciale garantie"
     }

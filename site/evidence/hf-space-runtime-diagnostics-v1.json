@@ -3,7 +3,7 @@
   "title": "Diagnostiquer le runtime de démonstrations IA",
   "status": "validated",
   "testedAt": "2026-10-27T13:09:45+00:00",
-  "lastPracticedAt": "2026-12-30T00:32:06+00:00",
+  "lastPracticedAt": "2026-12-30T07:07:17+00:00",
   "challenge": "Diagnostiquer 2 Spaces distincts, leur SDK déclaré et leur stade d'exécution fourni par l'API.",
   "method": "API Hugging Face spaces, sdk/cardData et runtime.stage; état observé à un instant donné",
   "scope": "Diagnostic déclaratif du runtime, pas test d'interaction avec le produit ni garantie de disponibilité future.",
@@ -5944,6 +5944,24 @@
       "id": "RFTSystems/Agents_Perspective",
       "source": "https://huggingface.co/spaces/RFTSystems/Agents_Perspective",
       "observedAt": "2026-12-30T00:32:06+00:00",
+      "sdk": "gradio",
+      "runtimeStage": "RUNNING",
+      "availableNow": true,
+      "note": "La disponibilité est un instantané, pas une promesse de service"
+    },
+    {
+      "id": "Rudramani031/GAIA-Research-Agent",
+      "source": "https://huggingface.co/spaces/Rudramani031/GAIA-Research-Agent",
+      "observedAt": "2026-12-30T07:07:17+00:00",
+      "sdk": "static",
+      "runtimeStage": "RUNNING",
+      "availableNow": true,
+      "note": "La disponibilité est un instantané, pas une promesse de service"
+    },
+    {
+      "id": "Salehmsa/noortrade-agent",
+      "source": "https://huggingface.co/spaces/Salehmsa/noortrade-agent",
+      "observedAt": "2026-12-30T07:07:17+00:00",
       "sdk": "gradio",
       "runtimeStage": "RUNNING",
       "availableNow": true,
