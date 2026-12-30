@@ -3,7 +3,7 @@
   "title": "Analyser techniquement un dépôt GitHub public",
   "status": "validated",
   "testedAt": "2026-10-27T12:30:54+00:00",
-  "lastPracticedAt": "2026-12-29T19:07:23+00:00",
+  "lastPracticedAt": "2026-12-30T00:32:01+00:00",
   "challenge": "Auditer plusieurs dépôts publics découverts, identifier leur langage dominant et calculer sa part réelle.",
   "method": "GET /repos/{owner}/{repo} et /languages via api.github.com; calcul local vérifié",
   "checksPassed": true,
@@ -9101,6 +9101,40 @@
       "archived": false,
       "starsAtTest": 0,
       "pushedAt": "2026-08-20T06:59:15Z"
+    },
+    {
+      "repository": "jeyakartheesanjk/ai-software-company",
+      "url": "https://github.com/jeyakartheesanjk/ai-software-company",
+      "defaultBranch": "main",
+      "primaryLanguage": "Python",
+      "primaryLanguageSharePercent": 69.64,
+      "languageBytes": {
+        "Python": 72404,
+        "Rust": 22065,
+        "Shell": 8323,
+        "Dockerfile": 1181
+      },
+      "totalLanguageBytes": 103973,
+      "archived": false,
+      "starsAtTest": 0,
+      "pushedAt": "2026-12-16T12:35:59Z"
+    },
+    {
+      "repository": "jgbattung/agents",
+      "url": "https://github.com/jgbattung/agents",
+      "defaultBranch": "main",
+      "primaryLanguage": "JavaScript",
+      "primaryLanguageSharePercent": 95.88,
+      "languageBytes": {
+        "JavaScript": 691786,
+        "Batchfile": 12197,
+        "Shell": 11320,
+        "TypeScript": 6178
+      },
+      "totalLanguageBytes": 721481,
+      "archived": false,
+      "starsAtTest": 1,
+      "pushedAt": "2026-12-28T06:28:56Z"
     }
   ],
   "scope": "Lecture et analyse de métadonnées GitHub, sans exécuter de code tiers."

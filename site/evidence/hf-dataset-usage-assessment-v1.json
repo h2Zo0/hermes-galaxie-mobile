@@ -3,7 +3,7 @@
   "title": "Qualifier licence et format de jeux de données IA",
   "status": "validated",
   "testedAt": "2026-10-27T13:09:45+00:00",
-  "lastPracticedAt": "2026-12-29T19:07:27+00:00",
+  "lastPracticedAt": "2026-12-30T00:32:06+00:00",
   "challenge": "Qualifier 2 jeux de données distincts, leur licence déclarée et au moins un format de fichier réellement inventorié.",
   "method": "API Hugging Face datasets, cardData/tags et siblings; aucune donnée confidentielle téléchargée",
   "scope": "Inventaire de formats et droits déclarés, pas audit juridique ni contrôle du contenu.",
@@ -3575,6 +3575,30 @@
       ],
       "listedFiles": 2724,
       "access": "restreint"
+    },
+    {
+      "id": "Deltarunefan/Deltarune-Complete-Transcript-Cleaned",
+      "source": "https://huggingface.co/datasets/Deltarunefan/Deltarune-Complete-Transcript-Cleaned",
+      "observedAt": "2026-12-30T00:32:06+00:00",
+      "declaredLicense": "cc0-1.0",
+      "formats": [
+        "jsonl",
+        "parquet",
+        "txt"
+      ],
+      "listedFiles": 21,
+      "access": "public"
+    },
+    {
+      "id": "devadilbashir/vehicle-classification",
+      "source": "https://huggingface.co/datasets/devadilbashir/vehicle-classification",
+      "observedAt": "2026-12-30T00:32:06+00:00",
+      "declaredLicense": "cc-by-nc-4.0",
+      "formats": [
+        "zip"
+      ],
+      "listedFiles": 5,
+      "access": "public"
     }
   ]
 }
