@@ -3,7 +3,7 @@
   "title": "Lire et contrôler des échantillons de datasets publics",
   "status": "validated",
   "testedAt": "2026-10-27T13:09:46+00:00",
-  "lastPracticedAt": "2026-12-30T15:02:23+00:00",
+  "lastPracticedAt": "2026-12-30T21:14:17+00:00",
   "method": "Datasets Server splits + rows; exercice réel de normalisation JSON",
   "challenge": "Lire effectivement 2 datasets, contrôler leurs schémas, calculer une empreinte sans conserver leurs données",
   "checksPassed": true,
@@ -10712,6 +10712,48 @@
       "rowCount": 3,
       "sampleSha256": "57412778379dc6515529429d597a8c09958d180cd87cc458a328034416fe3f6b",
       "observedAt": "2026-12-30T15:02:23+00:00",
+      "approvedFor": "read-only-dataset-sampling",
+      "limitations": "Lecture API d'échantillons, contrôles de schéma en environnement isolé; ni entraînement de modèle ni réutilisation commerciale garantie"
+    },
+    {
+      "id": "3nesdeniz/agentic-prompt-injection-boundary-pairs",
+      "source": "https://huggingface.co/datasets/3nesdeniz/agentic-prompt-injection-boundary-pairs",
+      "config": "default",
+      "split": "train",
+      "columns": [
+        "attack_family",
+        "category",
+        "expected_action",
+        "id",
+        "label",
+        "language",
+        "pair_family",
+        "pair_id",
+        "risk_domain",
+        "scenario_id",
+        "source_context",
+        "source_type",
+        "split",
+        "target_boundary",
+        "text"
+      ],
+      "rowCount": 3,
+      "sampleSha256": "47e3b989a7b5c382321225e90d4fada4fc0a0b6e5767bd64aaa7863985b0b75e",
+      "observedAt": "2026-12-30T21:14:17+00:00",
+      "approvedFor": "read-only-dataset-sampling",
+      "limitations": "Lecture API d'échantillons, contrôles de schéma en environnement isolé; ni entraînement de modèle ni réutilisation commerciale garantie"
+    },
+    {
+      "id": "Aaweg/Vehicle_Fuel_Economy_Analysis",
+      "source": "https://huggingface.co/datasets/Aaweg/Vehicle_Fuel_Economy_Analysis",
+      "config": "default",
+      "split": "train",
+      "columns": [
+        "pdf"
+      ],
+      "rowCount": 1,
+      "sampleSha256": "e918b96ed337cd768aaac8a4a4e0ad73a561229b182b4494b123dab6fe1acfe4",
+      "observedAt": "2026-12-30T21:14:17+00:00",
       "approvedFor": "read-only-dataset-sampling",
       "limitations": "Lecture API d'échantillons, contrôles de schéma en environnement isolé; ni entraînement de modèle ni réutilisation commerciale garantie"
     }
