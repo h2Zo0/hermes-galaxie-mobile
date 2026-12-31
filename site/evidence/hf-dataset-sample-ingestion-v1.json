@@ -3,7 +3,7 @@
   "title": "Lire et contrôler des échantillons de datasets publics",
   "status": "validated",
   "testedAt": "2026-10-27T13:09:46+00:00",
-  "lastPracticedAt": "2026-12-31T16:46:21+00:00",
+  "lastPracticedAt": "2026-12-31T22:20:15+00:00",
   "method": "Datasets Server splits + rows; exercice réel de normalisation JSON",
   "challenge": "Lire effectivement 2 datasets, contrôler leurs schémas, calculer une empreinte sans conserver leurs données",
   "checksPassed": true,
@@ -10868,6 +10868,48 @@
       "rowCount": 3,
       "sampleSha256": "19aa60482ebdfcec7f38909e36b4bfc578db73ba1b52523c0c901b6bc67c9dd7",
       "observedAt": "2026-12-31T16:46:21+00:00",
+      "approvedFor": "read-only-dataset-sampling",
+      "limitations": "Lecture API d'échantillons, contrôles de schéma en environnement isolé; ni entraînement de modèle ni réutilisation commerciale garantie"
+    },
+    {
+      "id": "rbtrprjkt/m12-nut-tool_fasten_nodepth",
+      "source": "https://huggingface.co/datasets/rbtrprjkt/m12-nut-tool_fasten_nodepth",
+      "config": "default",
+      "split": "train",
+      "columns": [
+        "action",
+        "episode_index",
+        "frame_index",
+        "index",
+        "observation.state",
+        "task_index",
+        "timestamp"
+      ],
+      "rowCount": 3,
+      "sampleSha256": "b96602aa6f5d735c1886a3ab17e47da0f74d4b5b272f17b09f3e9e4d811358d6",
+      "observedAt": "2026-12-31T22:20:15+00:00",
+      "approvedFor": "read-only-dataset-sampling",
+      "limitations": "Lecture API d'échantillons, contrôles de schéma en environnement isolé; ni entraînement de modèle ni réutilisation commerciale garantie"
+    },
+    {
+      "id": "reactive-labs/beancount-hledger-accounting-close",
+      "source": "https://huggingface.co/datasets/reactive-labs/beancount-hledger-accounting-close",
+      "config": "default",
+      "split": "test",
+      "columns": [
+        "config",
+        "description",
+        "files",
+        "instruction",
+        "keywords",
+        "location",
+        "metadata",
+        "name",
+        "schema_version"
+      ],
+      "rowCount": 3,
+      "sampleSha256": "23d5c11967b9c77eff844507ac4f316765d742efc327ba8f4bfe4dc23cc7dd81",
+      "observedAt": "2026-12-31T22:20:15+00:00",
       "approvedFor": "read-only-dataset-sampling",
       "limitations": "Lecture API d'échantillons, contrôles de schéma en environnement isolé; ni entraînement de modèle ni réutilisation commerciale garantie"
     }

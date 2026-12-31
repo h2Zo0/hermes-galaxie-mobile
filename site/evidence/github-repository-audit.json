@@ -3,7 +3,7 @@
   "title": "Analyser techniquement un dépôt GitHub public",
   "status": "validated",
   "testedAt": "2026-10-27T12:30:54+00:00",
-  "lastPracticedAt": "2026-12-31T08:40:09+00:00",
+  "lastPracticedAt": "2026-12-31T22:20:03+00:00",
   "challenge": "Auditer plusieurs dépôts publics découverts, identifier leur langage dominant et calculer sa part réelle.",
   "method": "GET /repos/{owner}/{repo} et /languages via api.github.com; calcul local vérifié",
   "checksPassed": true,
@@ -9215,6 +9215,25 @@
       "archived": false,
       "starsAtTest": 0,
       "pushedAt": "2026-12-30T20:58:02Z"
+    },
+    {
+      "repository": "Jatin23K/TLDR-Shield",
+      "url": "https://github.com/Jatin23K/TLDR-Shield",
+      "defaultBranch": "master",
+      "primaryLanguage": "JavaScript",
+      "primaryLanguageSharePercent": 82.4,
+      "languageBytes": {
+        "JavaScript": 3880304,
+        "TypeScript": 418350,
+        "Python": 242478,
+        "HTML": 94443,
+        "CSS": 72673,
+        "Dockerfile": 970
+      },
+      "totalLanguageBytes": 4709218,
+      "archived": false,
+      "starsAtTest": 0,
+      "pushedAt": "2026-12-30T12:14:36Z"
     }
   ],
   "scope": "Lecture et analyse de métadonnées GitHub, sans exécuter de code tiers."
