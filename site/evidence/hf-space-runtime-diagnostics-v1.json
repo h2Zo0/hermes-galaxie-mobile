@@ -3,7 +3,7 @@
   "title": "Diagnostiquer le runtime de démonstrations IA",
   "status": "validated",
   "testedAt": "2026-10-27T13:09:45+00:00",
-  "lastPracticedAt": "2026-12-31T08:40:19+00:00",
+  "lastPracticedAt": "2026-12-31T16:46:16+00:00",
   "challenge": "Diagnostiquer 2 Spaces distincts, leur SDK déclaré et leur stade d'exécution fourni par l'API.",
   "method": "API Hugging Face spaces, sdk/cardData et runtime.stage; état observé à un instant donné",
   "scope": "Diagnostic déclaratif du runtime, pas test d'interaction avec le produit ni garantie de disponibilité future.",
@@ -6034,6 +6034,24 @@
       "id": "Gtaboss22933/MINIMAX_FAST_IMAGE-TO_VIDEO_pi-H3",
       "source": "https://huggingface.co/spaces/Gtaboss22933/MINIMAX_FAST_IMAGE-TO_VIDEO_pi-H3",
       "observedAt": "2026-12-31T08:40:19+00:00",
+      "sdk": "gradio",
+      "runtimeStage": "RUNNING",
+      "availableNow": true,
+      "note": "La disponibilité est un instantané, pas une promesse de service"
+    },
+    {
+      "id": "Bobeabo/video-face-swap",
+      "source": "https://huggingface.co/spaces/Bobeabo/video-face-swap",
+      "observedAt": "2026-12-31T16:46:16+00:00",
+      "sdk": "gradio",
+      "runtimeStage": "RUNNING",
+      "availableNow": true,
+      "note": "La disponibilité est un instantané, pas une promesse de service"
+    },
+    {
+      "id": "BrainBoomer/real-estate-rag-chatbot",
+      "source": "https://huggingface.co/spaces/BrainBoomer/real-estate-rag-chatbot",
+      "observedAt": "2026-12-31T16:46:16+00:00",
       "sdk": "gradio",
       "runtimeStage": "RUNNING",
       "availableNow": true,

@@ -3,7 +3,7 @@
   "title": "Qualifier licence et format de jeux de données IA",
   "status": "validated",
   "testedAt": "2026-10-27T13:09:45+00:00",
-  "lastPracticedAt": "2026-12-31T08:40:19+00:00",
+  "lastPracticedAt": "2026-12-31T16:46:16+00:00",
   "challenge": "Qualifier 2 jeux de données distincts, leur licence déclarée et au moins un format de fichier réellement inventorié.",
   "method": "API Hugging Face datasets, cardData/tags et siblings; aucune donnée confidentielle téléchargée",
   "scope": "Inventaire de formats et droits déclarés, pas audit juridique ni contrôle du contenu.",
@@ -3712,6 +3712,28 @@
         "parquet"
       ],
       "listedFiles": 11,
+      "access": "public"
+    },
+    {
+      "id": "bedrijf-builder/mycrewos-agent-tools",
+      "source": "https://huggingface.co/datasets/bedrijf-builder/mycrewos-agent-tools",
+      "observedAt": "2026-12-31T16:46:16+00:00",
+      "declaredLicense": "mit",
+      "formats": [
+        "txt"
+      ],
+      "listedFiles": 13,
+      "access": "public"
+    },
+    {
+      "id": "BlockRunAI/agent-money-bench",
+      "source": "https://huggingface.co/datasets/BlockRunAI/agent-money-bench",
+      "observedAt": "2026-12-31T16:46:16+00:00",
+      "declaredLicense": "cc-by-nc-4.0",
+      "formats": [
+        "jsonl"
+      ],
+      "listedFiles": 20,
       "access": "public"
     }
   ]
