@@ -3,7 +3,7 @@
   "title": "Qualifier licence et format de jeux de données IA",
   "status": "validated",
   "testedAt": "2026-10-27T13:09:45+00:00",
-  "lastPracticedAt": "2026-12-31T01:46:44+00:00",
+  "lastPracticedAt": "2026-12-31T08:40:19+00:00",
   "challenge": "Qualifier 2 jeux de données distincts, leur licence déclarée et au moins un format de fichier réellement inventorié.",
   "method": "API Hugging Face datasets, cardData/tags et siblings; aucune donnée confidentielle téléchargée",
   "scope": "Inventaire de formats et droits déclarés, pas audit juridique ni contrôle du contenu.",
@@ -3688,6 +3688,30 @@
         "jsonl"
       ],
       "listedFiles": 3,
+      "access": "public"
+    },
+    {
+      "id": "Flex1-tech/fon-french-parallel-corpus",
+      "source": "https://huggingface.co/datasets/Flex1-tech/fon-french-parallel-corpus",
+      "observedAt": "2026-12-31T08:40:19+00:00",
+      "declaredLicense": "cc-by-4.0",
+      "formats": [
+        "csv",
+        "json"
+      ],
+      "listedFiles": 12,
+      "access": "public"
+    },
+    {
+      "id": "freococo/myanmar_complex_document_layouts",
+      "source": "https://huggingface.co/datasets/freococo/myanmar_complex_document_layouts",
+      "observedAt": "2026-12-31T08:40:19+00:00",
+      "declaredLicense": "cc-by-nc-4.0",
+      "formats": [
+        "jsonl",
+        "parquet"
+      ],
+      "listedFiles": 11,
       "access": "public"
     }
   ]

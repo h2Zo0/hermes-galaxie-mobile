@@ -3,7 +3,7 @@
   "title": "Lire et contrôler des échantillons de datasets publics",
   "status": "validated",
   "testedAt": "2026-10-27T13:09:46+00:00",
-  "lastPracticedAt": "2026-12-31T01:46:50+00:00",
+  "lastPracticedAt": "2026-12-31T08:40:26+00:00",
   "method": "Datasets Server splits + rows; exercice réel de normalisation JSON",
   "challenge": "Lire effectivement 2 datasets, contrôler leurs schémas, calculer une empreinte sans conserver leurs données",
   "checksPassed": true,
@@ -10806,6 +10806,38 @@
       "rowCount": 3,
       "sampleSha256": "9bc63c9e2beef36a632c7013b6722130dbd55dfe5ea8c06e6ce15b2f7446e0f5",
       "observedAt": "2026-12-31T01:46:50+00:00",
+      "approvedFor": "read-only-dataset-sampling",
+      "limitations": "Lecture API d'échantillons, contrôles de schéma en environnement isolé; ni entraînement de modèle ni réutilisation commerciale garantie"
+    },
+    {
+      "id": "agentlans/allenai-WildChat",
+      "source": "https://huggingface.co/datasets/agentlans/allenai-WildChat",
+      "config": "en",
+      "split": "train",
+      "columns": [
+        "conversations",
+        "language",
+        "model",
+        "source"
+      ],
+      "rowCount": 3,
+      "sampleSha256": "a3b60c78bdfe69c9a0bb924576b37666b8e956c3d0c10f0c47104fc753f47003",
+      "observedAt": "2026-12-31T08:40:26+00:00",
+      "approvedFor": "read-only-dataset-sampling",
+      "limitations": "Lecture API d'échantillons, contrôles de schéma en environnement isolé; ni entraînement de modèle ni réutilisation commerciale garantie"
+    },
+    {
+      "id": "agentlans/allenai-WildChat-1M-multiturn",
+      "source": "https://huggingface.co/datasets/agentlans/allenai-WildChat-1M-multiturn",
+      "config": "All",
+      "split": "train",
+      "columns": [
+        "conversations",
+        "language"
+      ],
+      "rowCount": 3,
+      "sampleSha256": "a1e2b36c51f9a0a109cc6fa3f079ca65cd4cb984ba4076abb0d015b45217a650",
+      "observedAt": "2026-12-31T08:40:26+00:00",
       "approvedFor": "read-only-dataset-sampling",
       "limitations": "Lecture API d'échantillons, contrôles de schéma en environnement isolé; ni entraînement de modèle ni réutilisation commerciale garantie"
     }

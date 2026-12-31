@@ -3,7 +3,7 @@
   "title": "Analyser techniquement un dépôt GitHub public",
   "status": "validated",
   "testedAt": "2026-10-27T12:30:54+00:00",
-  "lastPracticedAt": "2026-12-30T21:14:05+00:00",
+  "lastPracticedAt": "2026-12-31T08:40:09+00:00",
   "challenge": "Auditer plusieurs dépôts publics découverts, identifier leur langage dominant et calculer sa part réelle.",
   "method": "GET /repos/{owner}/{repo} et /languages via api.github.com; calcul local vérifié",
   "checksPassed": true,
@@ -9198,6 +9198,23 @@
       "archived": false,
       "starsAtTest": 0,
       "pushedAt": "2026-10-21T05:49:10Z"
+    },
+    {
+      "repository": "jcperdomoybarra/kessel",
+      "url": "https://github.com/jcperdomoybarra/kessel",
+      "defaultBranch": "main",
+      "primaryLanguage": "Python",
+      "primaryLanguageSharePercent": 97.2,
+      "languageBytes": {
+        "Python": 2488123,
+        "PowerShell": 56902,
+        "QML": 10825,
+        "Shell": 4019
+      },
+      "totalLanguageBytes": 2559869,
+      "archived": false,
+      "starsAtTest": 0,
+      "pushedAt": "2026-12-30T20:58:02Z"
     }
   ],
   "scope": "Lecture et analyse de métadonnées GitHub, sans exécuter de code tiers."
