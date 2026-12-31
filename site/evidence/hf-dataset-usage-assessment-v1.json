@@ -3,7 +3,7 @@
   "title": "Qualifier licence et format de jeux de données IA",
   "status": "validated",
   "testedAt": "2026-10-27T13:09:45+00:00",
-  "lastPracticedAt": "2026-12-30T21:14:12+00:00",
+  "lastPracticedAt": "2026-12-31T01:46:44+00:00",
   "challenge": "Qualifier 2 jeux de données distincts, leur licence déclarée et au moins un format de fichier réellement inventorié.",
   "method": "API Hugging Face datasets, cardData/tags et siblings; aucune donnée confidentielle téléchargée",
   "scope": "Inventaire de formats et droits déclarés, pas audit juridique ni contrôle du contenu.",
@@ -3664,6 +3664,28 @@
       "declaredLicense": "mit",
       "formats": [
         "parquet"
+      ],
+      "listedFiles": 3,
+      "access": "public"
+    },
+    {
+      "id": "Exgentic/agent-llm-traces-v2",
+      "source": "https://huggingface.co/datasets/Exgentic/agent-llm-traces-v2",
+      "observedAt": "2026-12-31T01:46:44+00:00",
+      "declaredLicense": "cdla-permissive-2.0",
+      "formats": [
+        "parquet"
+      ],
+      "listedFiles": 12,
+      "access": "public"
+    },
+    {
+      "id": "Exody-AI/macos-ai-coding-agents-benchmark-2026",
+      "source": "https://huggingface.co/datasets/Exody-AI/macos-ai-coding-agents-benchmark-2026",
+      "observedAt": "2026-12-31T01:46:44+00:00",
+      "declaredLicense": "mit",
+      "formats": [
+        "jsonl"
       ],
       "listedFiles": 3,
       "access": "public"
