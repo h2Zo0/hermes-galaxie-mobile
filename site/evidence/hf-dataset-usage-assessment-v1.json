@@ -3,7 +3,7 @@
   "title": "Qualifier licence et format de jeux de données IA",
   "status": "validated",
   "testedAt": "2026-10-27T13:09:45+00:00",
-  "lastPracticedAt": "2026-12-31T22:20:10+00:00",
+  "lastPracticedAt": "2027-01-01T02:54:41+00:00",
   "challenge": "Qualifier 2 jeux de données distincts, leur licence déclarée et au moins un format de fichier réellement inventorié.",
   "method": "API Hugging Face datasets, cardData/tags et siblings; aucune donnée confidentielle téléchargée",
   "scope": "Inventaire de formats et droits déclarés, pas audit juridique ni contrôle du contenu.",
@@ -3756,6 +3756,29 @@
         "jsonl"
       ],
       "listedFiles": 7,
+      "access": "public"
+    },
+    {
+      "id": "AltaySec/tool-response-injection-twins",
+      "source": "https://huggingface.co/datasets/AltaySec/tool-response-injection-twins",
+      "observedAt": "2027-01-01T02:54:41+00:00",
+      "declaredLicense": "cc-by-4.0",
+      "formats": [
+        "json",
+        "jsonl"
+      ],
+      "listedFiles": 13,
+      "access": "public"
+    },
+    {
+      "id": "AmanPriyanshu/tool-reasoning-sft-TOOLS-toolace-sft-tool-use-agent-data-cleaned-rectified",
+      "source": "https://huggingface.co/datasets/AmanPriyanshu/tool-reasoning-sft-TOOLS-toolace-sft-tool-use-agent-data-cleaned-rectified",
+      "observedAt": "2027-01-01T02:54:41+00:00",
+      "declaredLicense": "apache-2.0",
+      "formats": [
+        "parquet"
+      ],
+      "listedFiles": 3,
       "access": "public"
     }
   ]
