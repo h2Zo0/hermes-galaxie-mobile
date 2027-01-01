@@ -3,7 +3,7 @@
   "title": "Diagnostiquer le runtime de démonstrations IA",
   "status": "validated",
   "testedAt": "2026-10-27T13:09:45+00:00",
-  "lastPracticedAt": "2027-01-01T02:54:41+00:00",
+  "lastPracticedAt": "2027-01-01T10:48:44+00:00",
   "challenge": "Diagnostiquer 2 Spaces distincts, leur SDK déclaré et leur stade d'exécution fourni par l'API.",
   "method": "API Hugging Face spaces, sdk/cardData et runtime.stage; état observé à un instant donné",
   "scope": "Diagnostic déclaratif du runtime, pas test d'interaction avec le produit ni garantie de disponibilité future.",
@@ -6088,6 +6088,24 @@
       "id": "alex-mindspace/gpt-agents",
       "source": "https://huggingface.co/spaces/alex-mindspace/gpt-agents",
       "observedAt": "2027-01-01T02:54:41+00:00",
+      "sdk": "gradio",
+      "runtimeStage": "RUNTIME_ERROR",
+      "availableNow": false,
+      "note": "La disponibilité est un instantané, pas une promesse de service"
+    },
+    {
+      "id": "xuyingliKepler/launch-video-maker",
+      "source": "https://huggingface.co/spaces/xuyingliKepler/launch-video-maker",
+      "observedAt": "2027-01-01T10:48:44+00:00",
+      "sdk": "docker",
+      "runtimeStage": "PAUSED",
+      "availableNow": false,
+      "note": "La disponibilité est un instantané, pas une promesse de service"
+    },
+    {
+      "id": "yadapruk/document-qa",
+      "source": "https://huggingface.co/spaces/yadapruk/document-qa",
+      "observedAt": "2027-01-01T10:48:44+00:00",
       "sdk": "gradio",
       "runtimeStage": "RUNTIME_ERROR",
       "availableNow": false,
