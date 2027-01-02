@@ -3,7 +3,7 @@
   "title": "Classer des modèles IA par tâche et licence déclarée",
   "status": "validated",
   "testedAt": "2026-10-27T13:09:45+00:00",
-  "lastPracticedAt": "2027-01-02T05:59:33+00:00",
+  "lastPracticedAt": "2027-01-02T13:22:14+00:00",
   "challenge": "Classer 2 modèles différents à partir de leur fiche API, avec tâche et licence déclarée vérifiées.",
   "method": "API Hugging Face models, pipeline_tag et cardData/tags; aucun chargement de poids ni inférence",
   "scope": "Qualification des métadonnées de modèles, pas exécution ni comparaison de performances.",
@@ -4364,6 +4364,24 @@
       "declaredLicense": "mit",
       "access": "public",
       "modelFiles": 49
+    },
+    {
+      "id": "ramachandrajoshi/Agent-Venus-35BA3B-NVFP4-Basalt",
+      "source": "https://huggingface.co/ramachandrajoshi/Agent-Venus-35BA3B-NVFP4-Basalt",
+      "observedAt": "2027-01-02T13:22:14+00:00",
+      "task": "image-text-to-text",
+      "declaredLicense": "apache-2.0",
+      "access": "public",
+      "modelFiles": 4
+    },
+    {
+      "id": "raumzeit77/lupe-multilingual-reranker-small-GGUF",
+      "source": "https://huggingface.co/raumzeit77/lupe-multilingual-reranker-small-GGUF",
+      "observedAt": "2027-01-02T13:22:14+00:00",
+      "task": "text-ranking",
+      "declaredLicense": "apache-2.0",
+      "access": "public",
+      "modelFiles": 3
     }
   ]
 }
