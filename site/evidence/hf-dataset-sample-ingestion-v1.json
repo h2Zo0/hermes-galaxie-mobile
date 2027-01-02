@@ -3,7 +3,7 @@
   "title": "Lire et contrôler des échantillons de datasets publics",
   "status": "validated",
   "testedAt": "2026-10-27T13:09:46+00:00",
-  "lastPracticedAt": "2027-01-02T00:09:47+00:00",
+  "lastPracticedAt": "2027-01-02T05:59:39+00:00",
   "method": "Datasets Server splits + rows; exercice réel de normalisation JSON",
   "challenge": "Lire effectivement 2 datasets, contrôler leurs schémas, calculer une empreinte sans conserver leurs données",
   "checksPassed": true,
@@ -11071,6 +11071,48 @@
       "rowCount": 3,
       "sampleSha256": "1c92984b1e186abcd77d1dec0d24bd71a51a07ce1edf8e02fcd67c65b691ec78",
       "observedAt": "2027-01-02T00:09:47+00:00",
+      "approvedFor": "read-only-dataset-sampling",
+      "limitations": "Lecture API d'échantillons, contrôles de schéma en environnement isolé; ni entraînement de modèle ni réutilisation commerciale garantie"
+    },
+    {
+      "id": "PersianML/persian-document-corpus",
+      "source": "https://huggingface.co/datasets/PersianML/persian-document-corpus",
+      "config": "default",
+      "split": "train",
+      "columns": [
+        "file_name",
+        "text"
+      ],
+      "rowCount": 3,
+      "sampleSha256": "13fd2b3755803076f348a501b4c466b9be4d22f868a7e44c7e3732b5c20704f8",
+      "observedAt": "2027-01-02T05:59:39+00:00",
+      "approvedFor": "read-only-dataset-sampling",
+      "limitations": "Lecture API d'échantillons, contrôles de schéma en environnement isolé; ni entraînement de modèle ni réutilisation commerciale garantie"
+    },
+    {
+      "id": "PleIAs/French-Science-Commons",
+      "source": "https://huggingface.co/datasets/PleIAs/French-Science-Commons",
+      "config": "default",
+      "split": "train",
+      "columns": [
+        "author",
+        "discipline",
+        "doi",
+        "id",
+        "language",
+        "license",
+        "page",
+        "publication_date",
+        "source",
+        "supra",
+        "terms",
+        "text",
+        "title",
+        "word_count"
+      ],
+      "rowCount": 3,
+      "sampleSha256": "cc3b6f1d96d34480d29bac36391ba2d38e823df684811a34e41576560ac8b7b8",
+      "observedAt": "2027-01-02T05:59:39+00:00",
       "approvedFor": "read-only-dataset-sampling",
       "limitations": "Lecture API d'échantillons, contrôles de schéma en environnement isolé; ni entraînement de modèle ni réutilisation commerciale garantie"
     }
